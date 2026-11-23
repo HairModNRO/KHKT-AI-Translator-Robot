@@ -7,15 +7,21 @@
 Robot nghe người nói tiếng Việt hoặc tiếng Anh, tự nhận ra ngôn ngữ, dịch sang tiếng còn lại và đọc to bản dịch qua
 loa. Người dùng chỉ cần giữ nút khi nói và thả ra khi nói xong, không cần chọn chiều dịch hay cầm điện thoại.
 
-Hệ thống gồm hai phần:
+Hệ thống gồm ba phần:
 
 - **Robot (ESP32)**: thu âm bằng micro I2S, nén âm thanh, gửi lên máy chủ qua WiFi (WebSocket) và phát bản dịch ra loa.
-- **Máy chủ trung gian (C# .NET 10)**: nhận âm thanh, nhận dạng giọng nói, dịch, tổng hợp giọng đọc rồi gửi âm thanh
-  về robot. Máy chủ còn nhớ ngữ cảnh 20 câu gần nhất, lưu lịch sử hội thoại và có chế độ chạy khi mất Internet.
+  WiFi và địa chỉ máy chủ cài được từ điện thoại qua Bluetooth, không cần nạp lại code.
+- **Máy chủ trung gian (C# .NET 10)**: chạy trên VPS Windows dạng service. Nhận âm thanh, nhận dạng giọng nói, dịch,
+  tổng hợp giọng đọc rồi gửi âm thanh về robot. Máy chủ nhớ ngữ cảnh 20 câu gần nhất, lưu lịch sử hội thoại, gửi thông
+  báo đẩy qua Firebase và có chế độ chạy khi mất Internet.
+- **Ứng dụng iPhone (Flutter)**: xem robot và hội thoại trực tiếp, nghe lại lịch sử, chỉnh âm lượng và chiều dịch,
+  gõ câu cho robot đọc, nhận thông báo, cài WiFi cho robot qua Bluetooth.
 
 ```
-Micro INMP441 ─I2S─> ESP32 ──WiFi/WebSocket──> Máy chủ C# :8000 ──> Gemini (nghe + dịch + đọc)
-Loa <─ MAX98357A <─I2S─ ESP32 <──────────────── âm thanh bản dịch   └─> Sidecar offline :8100 (Whisper, NLLB, Piper)
+Micro INMP441 ─I2S─> ESP32 ──WiFi/WebSocket──> Máy chủ C# (VPS) ──> OpenRouter / Gemini (nghe + dịch + đọc)
+Loa <─ MAX98357A <─I2S─ ESP32 <──────────────── âm thanh bản dịch   ├─> Firebase Cloud Messaging ──> iPhone
+                         ^                                           └─> Sidecar offline (Whisper, NLLB, Piper)
+                         └──── Bluetooth (cài WiFi) ──── App iPhone ──HTTP/WebSocket──> Máy chủ C#
 ```
 
 ### Phần cứng
@@ -35,6 +41,7 @@ Sơ đồ đấu nối chi tiết: `docs/so-do-ket-noi.md`, sơ đồ nguyên l�
 - Xanh sáng: sẵn sàng hoặc đang phát bản dịch. Xanh nháy: đang dịch.
 - Đỏ sáng: đang thu âm.
 - Cả hai nháy: mất kết nối với máy chủ.
+- Đỏ và xanh nháy luân phiên: đang ở chế độ cài WiFi qua Bluetooth (giữ nút nói 3 giây lúc cắm điện để vào).
 
 ## Chức năng từng module
 
