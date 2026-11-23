@@ -56,7 +56,8 @@ if ($existing) {
 }
 if (Test-Path $old) { Remove-Item $old -Recurse -Force -ErrorAction Continue }
 $exe = Join-Path $publish "TranslatorProxy.exe"
-$binPath = "$exe --Urls=http://0.0.0.0:$Port --OpenRouter:Enabled=true --Gemini:Enabled=true --History:Enabled=true"
+$firebase = if (Test-Path (Join-Path $server "secrets\firebase.json")) { " --Firebase:Enabled=true" } else { "" }
+$binPath = "$exe --Urls=http://0.0.0.0:$Port --OpenRouter:Enabled=true --Gemini:Enabled=true --History:Enabled=true$firebase"
 New-Service -Name $Name -BinaryPathName $binPath -DisplayName "Robot phien dich server" -StartupType Automatic | Out-Null
 sc.exe failure $Name reset= 86400 actions= restart/5000/restart/5000/restart/30000 | Out-Null
 $rule = "Robot server TCP $Port"

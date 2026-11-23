@@ -2,11 +2,13 @@ import 'package:flutter/material.dart';
 
 import '../api/api_client.dart';
 import '../api/models.dart';
+import '../push/push_settings.dart';
 
 class ControlScreen extends StatefulWidget {
-  const ControlScreen({super.key, required this.api});
+  const ControlScreen({super.key, required this.api, this.push});
 
   final ApiClient api;
+  final PushSettings? push;
 
   @override
   State<ControlScreen> createState() => _ControlScreenState();
@@ -55,6 +57,16 @@ class _ControlScreenState extends State<ControlScreen> {
     } on ApiException catch (e) {
       _show(e.message);
     }
+  }
+
+  Future<void> _setPush(bool value) async {
+    var ok = false;
+    try {
+      ok = await widget.push!.setPerSentence(value, defaultRobotId);
+    } on Exception {
+      ok = false;
+    }
+    if (!ok) _show('Không đổi được thông báo');
   }
 
   Future<void> _say() async {
@@ -110,6 +122,20 @@ class _ControlScreenState extends State<ControlScreen> {
           selected: {_direction},
           onSelectionChanged: (s) => _apply(direction: s.first),
         ),
+        if (widget.push != null) ...[
+          const SizedBox(height: 16),
+          ListenableBuilder(
+            listenable: widget.push!,
+            builder: (context, _) => SwitchListTile(
+              key: const Key('push-per-sentence'),
+              contentPadding: EdgeInsets.zero,
+              title: const Text('Thông báo từng câu'),
+              subtitle: const Text('Báo robot mất kết nối luôn bật'),
+              value: widget.push!.perSentence,
+              onChanged: _setPush,
+            ),
+          ),
+        ],
         const SizedBox(height: 24),
         Text('Cho robot nói', style: title),
         const SizedBox(height: 8),

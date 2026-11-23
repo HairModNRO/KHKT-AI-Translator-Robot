@@ -2,17 +2,20 @@ import 'package:flutter/material.dart';
 
 import '../api/api_client.dart';
 import '../api/connection.dart';
+import '../api/models.dart';
 import '../audio/history_player.dart';
 import '../live/live_events.dart';
+import '../push/push_settings.dart';
 import 'control_screen.dart';
 import 'history_screen.dart';
 import 'live_screen.dart';
 
 class HomeScreen extends StatefulWidget {
-  const HomeScreen({super.key, required this.connection, required this.onDisconnect});
+  const HomeScreen({super.key, required this.connection, required this.onDisconnect, this.push});
 
   final Connection connection;
   final VoidCallback onDisconnect;
+  final PushSettings? push;
 
   @override
   State<HomeScreen> createState() => _HomeScreenState();
@@ -25,6 +28,12 @@ class _HomeScreenState extends State<HomeScreen> {
   late final LiveEvents _live = LiveEvents(widget.connection)..start();
   late final HistoryPlayer _player = HistoryPlayer(_api);
   int _tab = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    widget.push?.apply(defaultRobotId);
+  }
 
   @override
   void dispose() {
@@ -48,7 +57,7 @@ class _HomeScreenState extends State<HomeScreen> {
         children: [
           LiveScreen(live: _live),
           HistoryScreen(api: _api, play: _player.play),
-          ControlScreen(api: _api),
+          ControlScreen(api: _api, push: widget.push),
         ],
       ),
       bottomNavigationBar: NavigationBar(

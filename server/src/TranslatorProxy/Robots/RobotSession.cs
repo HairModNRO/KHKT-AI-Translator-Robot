@@ -69,6 +69,7 @@ public sealed class RobotSession(
         _settings = (stored ?? RobotSettings.Default).Clamp(options.MaxVolume);
         await SafeAsync(() => store.SetOnlineAsync(robotId, true, null));
         events.Online(robotId, true);
+        await SafeAsync(() => notifier.NotifyOnlineAsync(robotId, true));
         await using var watch = WatchSettingsSafely();
         var heartbeat = HeartbeatAsync(_ct);
         try
@@ -88,6 +89,7 @@ public sealed class RobotSession(
             catch (Exception ex) { log.LogDebug(ex, "Cau dang xu ly bi huy"); }
             await SafeAsync(() => store.SetOnlineAsync(robotId, false, null));
             events.Online(robotId, false);
+            await SafeAsync(() => notifier.NotifyOnlineAsync(robotId, false));
         }
     }
 

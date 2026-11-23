@@ -314,6 +314,30 @@ public class RobotSocketTests
             inner.WatchSettings(robotId, onChange);
     }
 
+    sealed class RecordingNotifier : INotifier
+    {
+        public readonly List<bool> Online = new();
+        public Task NotifyUtteranceAsync(string robotId, Utterance utterance) => Task.CompletedTask;
+        public Task NotifyOnlineAsync(string robotId, bool online)
+        {
+            lock (Online) Online.Add(online);
+            return Task.CompletedTask;
+        }
+    }
+
+    [Fact]
+    public async Task Session_ReportsOnlineThenOffline_ToNotifier()
+    {
+        var notifier = new RecordingNotifier();
+        await using var f = new WebApplicationFactory<Program>().WithWebHostBuilder(b =>
+            b.ConfigureTestServices(s => s.AddSingleton<INotifier>(notifier)));
+        var c = await ConnectAndHelloAsync(f);
+        await c.CloseAsync();
+        await c.DisposeAsync();
+        for (int i = 0; i < 50 && !notifier.Online.Contains(false); i++) await Task.Delay(100);
+        Assert.Equal([true, false], notifier.Online);
+    }
+
     sealed class HangingNotifier : INotifier
     {
         public Task NotifyUtteranceAsync(string robotId, Utterance utterance) => new TaskCompletionSource().Task;

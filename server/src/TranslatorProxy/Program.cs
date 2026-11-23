@@ -182,12 +182,30 @@ if (offline.Enabled)
 }
 builder.Services.AddSingleton<TranslationPipeline>();
 builder.Services.AddSingleton<IRobotStore, InMemoryRobotStore>();
-builder.Services.AddSingleton<INotifier, NullNotifier>();
+var push = builder.Configuration.GetSection("Firebase").Get<PushOptions>() ?? new PushOptions();
+if (push.Enabled)
+{
+    var credentials = push.CredentialsPath(builder.Environment.ContentRootPath);
+    if (!File.Exists(credentials))
+        throw new InvalidOperationException($"Firebase:Enabled=true nhung thieu file khoa {credentials}");
+    builder.Services.AddSingleton<IPushSender>(_ => new FcmPushSender(credentials));
+    builder.Services.AddSingleton<INotifier>(sp => new PushNotifier(sp.GetRequiredService<IPushSender>(),
+        TimeSpan.FromSeconds(push.OfflineAlertSeconds), TimeProvider.System, sp.GetRequiredService<ILogger<PushNotifier>>()));
+}
+else
+{
+    builder.Services.AddSingleton<INotifier, NullNotifier>();
+}
 builder.Services.AddSingleton<AppEvents>();
 builder.Services.AddSingleton<RobotSocketHandler>();
 builder.Services.AddSingleton<AppSocketHandler>();
 
 var app = builder.Build();
+if (push.Enabled)
+{
+    try { app.Services.GetRequiredService<INotifier>(); }
+    catch (Exception ex) { throw new InvalidOperationException($"File khoa Firebase {push.CredentialsPath(app.Environment.ContentRootPath)} khong hop le: {ex.Message}", ex); }
+}
 var robotOptions = app.Services.GetRequiredService<IOptions<RobotOptions>>().Value;
 RobotOptions.RequireFileKey(Microsoft.Extensions.Hosting.WindowsServices.WindowsServiceHelpers.IsWindowsService(), robotKeyLoaded, robotOptions.KeyFilePath(app.Environment.ContentRootPath));
 app.UseWebSockets(new WebSocketOptions

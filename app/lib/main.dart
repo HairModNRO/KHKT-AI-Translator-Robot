@@ -1,16 +1,31 @@
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 
 import 'api/connection.dart';
+import 'push/push_settings.dart';
+import 'push/push_topics.dart';
 import 'screens/connect_screen.dart';
 import 'screens/home_screen.dart';
 import 'storage/connection_store.dart';
 
-void main() => runApp(TranslatorApp(store: ConnectionStore()));
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  PushSettings? push;
+  try {
+    await Firebase.initializeApp();
+    push = PushSettings(FirebasePushTopics());
+    await push.load();
+  } on Exception {
+    push = null;
+  }
+  runApp(TranslatorApp(store: ConnectionStore(), push: push));
+}
 
 class TranslatorApp extends StatefulWidget {
-  const TranslatorApp({super.key, required this.store});
+  const TranslatorApp({super.key, required this.store, this.push});
 
   final ConnectionStore store;
+  final PushSettings? push;
 
   @override
   State<TranslatorApp> createState() => _TranslatorAppState();
@@ -51,7 +66,7 @@ class _TranslatorAppState extends State<TranslatorApp> {
           ? const Scaffold(body: Center(child: CircularProgressIndicator()))
           : connection == null
               ? ConnectScreen(store: widget.store, onConnected: (c) => setState(() => _connection = c))
-              : HomeScreen(connection: connection, onDisconnect: _disconnect),
+              : HomeScreen(connection: connection, onDisconnect: _disconnect, push: widget.push),
     );
   }
 }

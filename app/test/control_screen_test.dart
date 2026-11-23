@@ -1,10 +1,12 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
+import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:translator/api/api_client.dart';
+import 'package:translator/push/push_settings.dart';
 import 'package:translator/screens/control_screen.dart';
 
 import 'helpers.dart';
@@ -74,5 +76,28 @@ void main() {
     await tester.tap(find.byKey(const Key('say')));
     await tester.pumpAndSettle();
     expect(find.text('Robot đang ngoại tuyến'), findsOneWidget);
+  });
+
+  testWidgets('hides the notification switch without push', (tester) async {
+    final api = ApiClient(testConnection, client: MockClient((r) async => jsonResponse(robotJson())));
+    await tester.pumpWidget(MaterialApp(home: Scaffold(body: ControlScreen(api: api))));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('push-per-sentence')), findsNothing);
+  });
+
+  testWidgets('switch turns sentence notifications off', (tester) async {
+    FlutterSecureStorage.setMockInitialValues({});
+    final topics = FakePushTopics();
+    final push = PushSettings(topics);
+    await push.load();
+    final api = ApiClient(testConnection, client: MockClient((r) async => jsonResponse(robotJson())));
+    await tester.pumpWidget(MaterialApp(home: Scaffold(body: ControlScreen(api: api, push: push))));
+    await tester.pumpAndSettle();
+    final sw = find.byKey(const Key('push-per-sentence'));
+    await tester.ensureVisible(sw);
+    await tester.tap(sw);
+    await tester.pumpAndSettle();
+    expect(push.perSentence, isFalse);
+    expect(topics.calls.last, '-robot-01-cau');
   });
 }

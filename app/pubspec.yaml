@@ -38,6 +38,8 @@ dependencies:
   web_socket_channel: ^3.0.3
   flutter_secure_storage: ^11.2.0
   just_audio: ^0.10.6
+  firebase_core: ^5.2.0
+  firebase_messaging: ^17.1.0
 
 dev_dependencies:
   flutter_test:

@@ -4,6 +4,7 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 import 'package:translator/api/connection.dart';
 import 'package:translator/live/live_events.dart';
+import 'package:translator/push/push_topics.dart';
 
 const testConnection = Connection('http://vps:14445', 'k1');
 
@@ -43,5 +44,31 @@ class FakeConnector {
     return LiveSocket(controller.stream, Future<void>.value(), () async {
       closed++;
     });
+  }
+}
+
+class FakePushTopics implements PushTopics {
+  FakePushTopics({this.granted = true});
+
+  final bool granted;
+  final calls = <String>[];
+  bool fail = false;
+
+  @override
+  Future<bool> requestPermission() async {
+    calls.add('permission');
+    return granted;
+  }
+
+  @override
+  Future<void> subscribe(String topic) async {
+    if (fail) throw Exception('offline');
+    calls.add('+$topic');
+  }
+
+  @override
+  Future<void> unsubscribe(String topic) async {
+    if (fail) throw Exception('offline');
+    calls.add('-$topic');
   }
 }
