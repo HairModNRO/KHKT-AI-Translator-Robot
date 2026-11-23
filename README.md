@@ -105,7 +105,6 @@ Sơ đồ nguyên lý: `docs/so-do-nguyen-ly.pdf`.
 ### Công cụ (`server/tools/`)
 
 - `FakeRobot`: giả lập robot gửi file WAV lên máy chủ để thử mà không cần phần cứng.
-- `make_connected_clip.py`: tạo câu "Đã kết nối thành công" nạp sẵn vào firmware.
 - `vps/install-service.ps1`, `vps/update.ps1`: cài và cập nhật máy chủ thành Windows Service trên VPS, tự quay về bản cũ nếu bản mới lỗi.
 
 ## Cách chạy
