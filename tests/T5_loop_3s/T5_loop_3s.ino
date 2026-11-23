@@ -29,7 +29,6 @@ int32_t peak24 = 0;
 int spikes = 0;
 
 void record() {
-
   for (int i = 0; i < 8; i++) readMicChunk();
 
   digitalWrite(LED_RED, HIGH);

@@ -30,7 +30,6 @@ void setup() {
 
   Serial.println();
   Serial.println("===== T1: LED + NUT NHAN =====");
-
   for (int i = 0; i < 3; i++) {
     digitalWrite(LED_RED, HIGH);
     digitalWrite(LED_GREEN, HIGH);

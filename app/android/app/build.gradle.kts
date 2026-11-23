@@ -1,6 +1,5 @@
 plugins {
     id("com.android.application")
-
     id("dev.flutter.flutter-gradle-plugin")
 }
 
@@ -15,19 +14,15 @@ android {
     }
 
     defaultConfig {
-
         applicationId = "com.hairmod.translator"
-
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
-
         versionCode = flutter.versionCode
         versionName = flutter.versionName
     }
 
     buildTypes {
         release {
-
             signingConfig = signingConfigs.getByName("debug")
         }
     }
