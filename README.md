@@ -34,7 +34,7 @@ Loa <─ MAX98357A <─I2S─ ESP32 <──────────────�
 | 2 nút nhấn | Giữ để nói | GPIO 26, 27 |
 | LED đỏ / xanh | Đang thu / sẵn sàng, đang dịch | GPIO 16, 17 |
 
-Sơ đồ đấu nối chi tiết: `docs/so-do-ket-noi.md`, sơ đồ nguyên lý: `docs/so-do-nguyen-ly.pdf`.
+Sơ đồ nguyên lý: `docs/so-do-nguyen-ly.pdf`.
 
 ### Đèn báo
 
@@ -120,7 +120,7 @@ cd server
 dotnet run --project src/TranslatorProxy --no-launch-profile -- --OpenRouter:Enabled=true --Gemini:Enabled=true --History:Enabled=true
 ```
 
-Máy chủ nghe ở cổng 8000. Chạy trên VPS Windows (dạng service, khởi động cùng máy): xem `docs/vps-deploy.md`.
+Máy chủ nghe ở cổng 8000. Chạy trên VPS Windows dạng service (khởi động cùng máy): `server/tools/vps/install-service.ps1` để cài, `update.ps1` để cập nhật.
 Đặt `SERVER_HOST` / `SERVER_PORT` trong `secrets.h` của robot là IP và cổng của VPS.
 
 Chạy kiểm thử: `dotnet test tests/TranslatorProxy.Tests`.
@@ -135,7 +135,7 @@ Links2004 và ArduinoJson 7, rồi nạp vào bo.
 ### 3. Ứng dụng iPhone
 
 Cần Mac có Xcode và Flutter 3.44 trở lên. Chép `GoogleService-Info.plist` của project Firebase vào `app/ios/Runner/`
-(xem `docs/push-setup.md`), rồi chạy `cd app && flutter run`, chọn Team ký ứng dụng trong Xcode. Mở app, nhập địa chỉ
+của project Firebase, rồi chạy `cd app && flutter run`, chọn Team ký ứng dụng trong Xcode. Mở app, nhập địa chỉ
 máy chủ (ví dụ `http://<IP>:<cổng>`) và khoá app trong `server/secrets/app.txt`.
 
 ### 4. Chế độ offline (tuỳ chọn)
