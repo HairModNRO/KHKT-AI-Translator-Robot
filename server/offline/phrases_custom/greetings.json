@@ -1,0 +1,1897 @@
+[
+ {
+  "topic": "greetings",
+  "vi": "Xin chào!",
+  "en": "Hello!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào bạn!",
+  "en": "Hi there!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào các bạn!",
+  "en": "Hello, everyone!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào mọi người!",
+  "en": "Hi, everyone!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào anh chị!",
+  "en": "Hello to you both!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi sáng!",
+  "en": "Good morning!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi trưa!",
+  "en": "Good noon!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi chiều!",
+  "en": "Good afternoon!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi tối!",
+  "en": "Good evening!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc ngủ ngon!",
+  "en": "Good night!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc một ngày tốt lành!",
+  "en": "Have a nice day!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc bạn một ngày vui vẻ!",
+  "en": "Have a great day!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc bạn một buổi tối vui vẻ!",
+  "en": "Have a lovely evening!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hẹn gặp lại!",
+  "en": "See you again!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hẹn gặp lại ngày mai!",
+  "en": "See you tomorrow!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hẹn gặp lại sau nhé!",
+  "en": "See you later!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tạm biệt!",
+  "en": "Goodbye!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tạm biệt nhé!",
+  "en": "Bye now!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào nhé!",
+  "en": "Bye for now!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn khỏe không?",
+  "en": "How are you?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi khỏe, cảm ơn bạn.",
+  "en": "I'm fine, thank you."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi khỏe, còn bạn thì sao?",
+  "en": "I'm well, and you?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi cũng khỏe.",
+  "en": "I'm fine too."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tạm ổn, cảm ơn.",
+  "en": "Not bad, thanks."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hôm nay bạn thế nào?",
+  "en": "How are you today?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Dạo này bạn thế nào?",
+  "en": "How have you been lately?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Dạo này bạn có khỏe không?",
+  "en": "Have you been well lately?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Dạo này làm ăn thế nào?",
+  "en": "How is business these days?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Dạo này buôn bán cũng ổn.",
+  "en": "Business has been okay lately."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Rất vui được gặp bạn.",
+  "en": "Nice to meet you."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Rất hân hạnh được gặp bạn.",
+  "en": "It's a pleasure to meet you."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi cũng rất vui được gặp bạn.",
+  "en": "Nice to meet you too."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Rất vui được làm quen với bạn.",
+  "en": "Pleased to make your acquaintance."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn tên là gì?",
+  "en": "What is your name?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tên bạn là gì vậy?",
+  "en": "What's your name?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tên tôi là Lan.",
+  "en": "My name is Lan."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi tên là Nam.",
+  "en": "My name is Nam."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi là chủ gian hàng này.",
+  "en": "I am the owner of this stall."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Đây là gian hàng của tôi.",
+  "en": "This is my stall."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Đây là gian hàng của gia đình tôi.",
+  "en": "This is my family's stall."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào mừng bạn đến với chợ của chúng tôi.",
+  "en": "Welcome to our market."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào mừng bạn đến Việt Nam!",
+  "en": "Welcome to Vietnam!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào mừng bạn đến gian hàng của tôi.",
+  "en": "Welcome to my stall."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Mời bạn vào xem hàng.",
+  "en": "Please come in and look around."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Mời bạn xem thoải mái.",
+  "en": "Feel free to browse."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn cứ xem tự nhiên nhé.",
+  "en": "Just take a look, no pressure."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ đâu?",
+  "en": "Where are you from?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi là người Việt Nam.",
+  "en": "I'm Vietnamese."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi là khách du lịch.",
+  "en": "I'm a tourist."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Đây là lần đầu tiên tôi đến Việt Nam.",
+  "en": "This is my first time in Vietnam."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Đây là lần đầu bạn đến đây à?",
+  "en": "Is this your first time here?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến Việt Nam bao lâu rồi?",
+  "en": "How long have you been in Vietnam?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi mới đến hôm qua.",
+  "en": "I just arrived yesterday."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi ở đây một tuần.",
+  "en": "I'm here for one week."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn ở đây bao lâu?",
+  "en": "How long are you staying here?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn có nói được tiếng Anh không?",
+  "en": "Can you speak English?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi nói được một chút tiếng Anh.",
+  "en": "I can speak a little English."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi không nói được tiếng Anh.",
+  "en": "I can't speak English."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi nói tiếng Việt không giỏi.",
+  "en": "I don't speak Vietnamese well."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đang học tiếng Việt.",
+  "en": "I'm learning Vietnamese."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn nói tiếng Việt giỏi quá!",
+  "en": "You speak Vietnamese so well!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Đây là robot phiên dịch.",
+  "en": "This is a translation robot."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Robot này sẽ giúp chúng ta nói chuyện.",
+  "en": "This robot will help us talk."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hãy nói vào robot, nó sẽ dịch cho bạn.",
+  "en": "Speak to the robot and it will translate for you."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn cứ nói tiếng Anh, robot sẽ dịch sang tiếng Việt.",
+  "en": "Just speak English and the robot will translate to Vietnamese."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi nói tiếng Việt, robot sẽ dịch sang tiếng Anh.",
+  "en": "I speak Vietnamese and the robot translates into English."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Xin bạn nói chậm một chút.",
+  "en": "Please speak a bit slower."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Xin bạn nhắc lại một lần nữa.",
+  "en": "Please say that once more."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Mời bạn ngồi.",
+  "en": "Please have a seat."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Mời bạn uống nước.",
+  "en": "Please have some water."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Mời bạn uống trà.",
+  "en": "Please have some tea."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn có muốn uống nước không?",
+  "en": "Would you like something to drink?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Trời nóng quá, bạn vào đây cho mát.",
+  "en": "It's so hot, come in where it's cooler."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hôm nay trời đẹp quá.",
+  "en": "The weather is lovely today."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hôm nay trời nóng quá.",
+  "en": "It's very hot today."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hôm nay trời mưa.",
+  "en": "It's raining today."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hôm nay chợ đông quá.",
+  "en": "The market is very crowded today."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hôm nay chợ vắng quá.",
+  "en": "The market is so quiet today."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đi một mình hay đi với gia đình?",
+  "en": "Are you traveling alone or with family?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đi với bạn bè à?",
+  "en": "Are you here with friends?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn có thích Việt Nam không?",
+  "en": "Do you like Vietnam?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi rất thích Việt Nam.",
+  "en": "I really like Vietnam."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Việt Nam đẹp lắm.",
+  "en": "Vietnam is very beautiful."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Người Việt Nam rất thân thiện.",
+  "en": "Vietnamese people are very friendly."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Cảm ơn bạn đã ghé qua.",
+  "en": "Thank you for stopping by."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Cảm ơn bạn đã ủng hộ.",
+  "en": "Thank you for your support."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Cảm ơn bạn rất nhiều.",
+  "en": "Thank you very much."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Cảm ơn vì đã đến.",
+  "en": "Thanks for coming."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hẹn gặp lại bạn lần sau.",
+  "en": "Hope to see you next time."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc bạn có chuyến đi vui vẻ.",
+  "en": "Have a pleasant trip."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc bạn đi đường bình an.",
+  "en": "Safe travels."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc bạn nhiều sức khỏe.",
+  "en": "Wishing you good health."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc mừng năm mới!",
+  "en": "Happy New Year!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc mừng sinh nhật!",
+  "en": "Happy birthday!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc mừng!",
+  "en": "Congratulations!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc may mắn!",
+  "en": "Good luck!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc bạn mọi điều tốt đẹp.",
+  "en": "Wishing you all the best."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc bạn mua sắm vui vẻ.",
+  "en": "Enjoy your shopping."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Lâu quá không gặp!",
+  "en": "Long time no see!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn có nhớ tôi không?",
+  "en": "Do you remember me?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi nhớ bạn, hôm qua bạn đã đến đây.",
+  "en": "I remember you, you came here yesterday."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn lại đến à?",
+  "en": "You're back again?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Rất vui được gặp lại bạn.",
+  "en": "Nice to see you again."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn thích gì cứ nói với tôi.",
+  "en": "Tell me what you like."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đang tìm gì vậy?",
+  "en": "What are you looking for?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn cần tôi giúp gì không?",
+  "en": "Can I help you with anything?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi có thể giúp gì cho bạn?",
+  "en": "How can I help you?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn muốn xem gì?",
+  "en": "What would you like to see?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn muốn mua gì?",
+  "en": "What would you like to buy?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi chỉ xem thôi.",
+  "en": "I'm just looking."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi chỉ đi dạo thôi, cảm ơn.",
+  "en": "I'm just browsing, thanks."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Để tôi xem trước đã.",
+  "en": "Let me look first."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi sẽ quay lại sau.",
+  "en": "I'll come back later."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Xin phép bạn nhé.",
+  "en": "Excuse me, please."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Gia đình bạn khỏe không?",
+  "en": "Is your family well?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn có con chưa?",
+  "en": "Do you have children?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Đây là con gái tôi.",
+  "en": "This is my daughter."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Đây là con trai tôi.",
+  "en": "This is my son."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Đây là vợ tôi.",
+  "en": "This is my wife."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Đây là chồng tôi.",
+  "en": "This is my husband."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Đây là bạn tôi.",
+  "en": "This is my friend."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Rất vui khi bạn ghé thăm.",
+  "en": "Glad you stopped by."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đã ăn sáng chưa?",
+  "en": "Have you had breakfast yet?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đã ăn trưa chưa?",
+  "en": "Have you had lunch yet?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đã ăn tối chưa?",
+  "en": "Have you had dinner yet?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi sáng, hôm nay bạn muốn xem gì?",
+  "en": "Good morning, what would you like to see today?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi chiều, mời bạn xem hàng.",
+  "en": "Good afternoon, please take a look at the goods."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi tối, chợ đêm vui lắm.",
+  "en": "Good evening, the night market is a lot of fun."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Xin chào, tôi có thể giúp gì không?",
+  "en": "Hello, may I help you?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Xin chào quý khách.",
+  "en": "Hello, dear customer."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Kính chào quý khách.",
+  "en": "Welcome, valued customer."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hân hạnh phục vụ quý khách.",
+  "en": "Happy to serve you."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào bạn, bạn từ xa đến à?",
+  "en": "Hi, have you come from far away?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào bạn, hôm nay bạn khỏe không?",
+  "en": "Hi, how are you feeling today?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào, bạn tìm gì thế?",
+  "en": "Hi, what are you looking for?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Này bạn ơi, mời bạn xem thử.",
+  "en": "Hey friend, please have a look."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Xin lỗi, bạn có thể giúp tôi không?",
+  "en": "Excuse me, could you help me?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Xin lỗi, cho tôi hỏi một chút.",
+  "en": "Excuse me, may I ask something?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn làm nghề gì?",
+  "en": "What do you do for a living?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi bán hàng ở chợ này đã mười năm.",
+  "en": "I've sold at this market for ten years."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Gian hàng này của nhà tôi mở từ lâu rồi.",
+  "en": "Our family has had this stall for a long time."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đi chợ một mình à?",
+  "en": "Are you shopping here alone?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc bạn ngon miệng!",
+  "en": "Enjoy your meal!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc bạn tận hưởng kỳ nghỉ.",
+  "en": "Enjoy your vacation."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc bạn có một kỳ nghỉ tuyệt vời.",
+  "en": "Have a wonderful holiday."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hẹn gặp bạn vào lần tới nhé.",
+  "en": "See you next time."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn nhớ quay lại nhé.",
+  "en": "Be sure to come back."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn cứ ghé lại bất cứ lúc nào.",
+  "en": "Feel free to drop by anytime."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Rất vui được trò chuyện với bạn.",
+  "en": "It was nice talking with you."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi phải đi rồi, hẹn gặp lại.",
+  "en": "I have to go now, see you again."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào bạn, tôi là chủ quán.",
+  "en": "Hello, I'm the shop owner."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Xin chào, tôi có thể xem một chút không?",
+  "en": "Hello, may I take a look?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Xin chào, bạn bán gì ở đây?",
+  "en": "Hello, what do you sell here?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào, cho tôi hỏi giá một chút.",
+  "en": "Hi, may I ask about the price?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào bạn, tôi muốn mua quà lưu niệm.",
+  "en": "Hi, I'd like to buy some souvenirs."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào bạn, tôi đang tìm quà cho gia đình.",
+  "en": "Hi, I'm looking for gifts for my family."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào bạn, bạn có nói tiếng Anh không?",
+  "en": "Hi, do you speak English?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào bạn, mình dùng robot dịch nhé.",
+  "en": "Hi, let's use the translation robot."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn cười đẹp quá.",
+  "en": "You have a lovely smile."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn trông rất vui.",
+  "en": "You look very happy."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Gặp bạn thật vui.",
+  "en": "It's great to meet you."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn khỏe thì tốt rồi.",
+  "en": "Glad to hear you're well."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Dạo này tôi hơi bận.",
+  "en": "I've been a little busy lately."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hôm nay tôi hơi mệt.",
+  "en": "I'm a bit tired today."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Ngày mai tôi vẫn bán ở đây.",
+  "en": "I'll be selling here again tomorrow."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Sáng mai bạn lại ghé nhé.",
+  "en": "Come by again tomorrow morning."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chợ mở cửa từ sáu giờ sáng.",
+  "en": "The market opens at six in the morning."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Gian hàng mở cửa đến chín giờ tối.",
+  "en": "The stall is open until nine in the evening."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn chụp ảnh với tôi được không?",
+  "en": "Can we take a photo together?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi chụp ảnh gian hàng được không?",
+  "en": "May I take a photo of the stall?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Được chứ, bạn cứ chụp.",
+  "en": "Sure, go ahead and take it."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Xin chào anh!",
+  "en": "Hello, sir!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Xin chào chị!",
+  "en": "Hello, ma'am!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Xin chào em!",
+  "en": "Hello!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Xin chào bạn!",
+  "en": "Hello, my friend!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Xin chào cô!",
+  "en": "Hello, miss!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Xin chào chú!",
+  "en": "Hello, sir!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Xin chào bác!",
+  "en": "Hello, sir!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Xin chào ông!",
+  "en": "Hello, sir!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Xin chào bà!",
+  "en": "Hello, ma'am!"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào anh, anh khỏe không?",
+  "en": "Hi, sir, how are you?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào chị, chị khỏe không?",
+  "en": "Hi, ma'am, how are you?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào em, em khỏe không?",
+  "en": "Hi, how are you?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào bạn, bạn khỏe không?",
+  "en": "Hi, my friend, how are you?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào cô, cô khỏe không?",
+  "en": "Hi, miss, how are you?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào chú, chú khỏe không?",
+  "en": "Hi, sir, how are you?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào bác, bác khỏe không?",
+  "en": "Hi, sir, how are you?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào ông, ông khỏe không?",
+  "en": "Hi, sir, how are you?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào bà, bà khỏe không?",
+  "en": "Hi, ma'am, how are you?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi sáng anh.",
+  "en": "Good morning, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi sáng chị.",
+  "en": "Good morning, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi sáng em.",
+  "en": "Good morning."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi sáng bạn.",
+  "en": "Good morning, my friend."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi sáng cô.",
+  "en": "Good morning, miss."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi sáng chú.",
+  "en": "Good morning, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi sáng bác.",
+  "en": "Good morning, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi sáng ông.",
+  "en": "Good morning, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi sáng bà.",
+  "en": "Good morning, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi chiều anh.",
+  "en": "Good afternoon, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi chiều chị.",
+  "en": "Good afternoon, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi chiều em.",
+  "en": "Good afternoon."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi chiều bạn.",
+  "en": "Good afternoon, my friend."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi chiều cô.",
+  "en": "Good afternoon, miss."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi chiều chú.",
+  "en": "Good afternoon, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi chiều bác.",
+  "en": "Good afternoon, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi chiều ông.",
+  "en": "Good afternoon, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi chiều bà.",
+  "en": "Good afternoon, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi tối anh.",
+  "en": "Good evening, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi tối chị.",
+  "en": "Good evening, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi tối em.",
+  "en": "Good evening."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi tối bạn.",
+  "en": "Good evening, my friend."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi tối cô.",
+  "en": "Good evening, miss."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi tối chú.",
+  "en": "Good evening, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi tối bác.",
+  "en": "Good evening, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi tối ông.",
+  "en": "Good evening, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào buổi tối bà.",
+  "en": "Good evening, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hẹn gặp lại anh.",
+  "en": "See you again, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hẹn gặp lại chị.",
+  "en": "See you again, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hẹn gặp lại em.",
+  "en": "See you again."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hẹn gặp lại bạn.",
+  "en": "See you again, my friend."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hẹn gặp lại cô.",
+  "en": "See you again, miss."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hẹn gặp lại chú.",
+  "en": "See you again, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hẹn gặp lại bác.",
+  "en": "See you again, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hẹn gặp lại ông.",
+  "en": "See you again, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Hẹn gặp lại bà.",
+  "en": "See you again, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tạm biệt anh.",
+  "en": "Goodbye, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tạm biệt chị.",
+  "en": "Goodbye, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tạm biệt em.",
+  "en": "Goodbye."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tạm biệt bạn.",
+  "en": "Goodbye, my friend."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tạm biệt cô.",
+  "en": "Goodbye, miss."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tạm biệt chú.",
+  "en": "Goodbye, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tạm biệt bác.",
+  "en": "Goodbye, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tạm biệt ông.",
+  "en": "Goodbye, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tạm biệt bà.",
+  "en": "Goodbye, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào mừng anh đến gian hàng của tôi.",
+  "en": "Welcome to my stall, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào mừng chị đến gian hàng của tôi.",
+  "en": "Welcome to my stall, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào mừng em đến gian hàng của tôi.",
+  "en": "Welcome to my stall."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào mừng cô đến gian hàng của tôi.",
+  "en": "Welcome to my stall, miss."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào mừng chú đến gian hàng của tôi.",
+  "en": "Welcome to my stall, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào mừng bác đến gian hàng của tôi.",
+  "en": "Welcome to my stall, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào mừng ông đến gian hàng của tôi.",
+  "en": "Welcome to my stall, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chào mừng bà đến gian hàng của tôi.",
+  "en": "Welcome to my stall, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Anh đến từ đâu vậy?",
+  "en": "Where are you from, sir?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chị đến từ đâu vậy?",
+  "en": "Where are you from, ma'am?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Em đến từ đâu vậy?",
+  "en": "Where are you from?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ đâu vậy?",
+  "en": "Where are you from, my friend?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Cô đến từ đâu vậy?",
+  "en": "Where are you from, miss?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chú đến từ đâu vậy?",
+  "en": "Where are you from, sir?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bác đến từ đâu vậy?",
+  "en": "Where are you from, sir?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Ông đến từ đâu vậy?",
+  "en": "Where are you from, sir?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bà đến từ đâu vậy?",
+  "en": "Where are you from, ma'am?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Rất vui được gặp anh.",
+  "en": "Nice to meet you, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Rất vui được gặp chị.",
+  "en": "Nice to meet you, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Rất vui được gặp em.",
+  "en": "Nice to meet you."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Rất vui được gặp cô.",
+  "en": "Nice to meet you, miss."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Rất vui được gặp chú.",
+  "en": "Nice to meet you, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Rất vui được gặp bác.",
+  "en": "Nice to meet you, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Rất vui được gặp ông.",
+  "en": "Nice to meet you, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Rất vui được gặp bà.",
+  "en": "Nice to meet you, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Cảm ơn anh đã ghé qua.",
+  "en": "Thank you for stopping by, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Cảm ơn chị đã ghé qua.",
+  "en": "Thank you for stopping by, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Cảm ơn em đã ghé qua.",
+  "en": "Thank you for stopping by."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Cảm ơn cô đã ghé qua.",
+  "en": "Thank you for stopping by, miss."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Cảm ơn chú đã ghé qua.",
+  "en": "Thank you for stopping by, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Cảm ơn bác đã ghé qua.",
+  "en": "Thank you for stopping by, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Cảm ơn ông đã ghé qua.",
+  "en": "Thank you for stopping by, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Cảm ơn bà đã ghé qua.",
+  "en": "Thank you for stopping by, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Anh ăn cơm chưa?",
+  "en": "Have you eaten yet, sir?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chị ăn cơm chưa?",
+  "en": "Have you eaten yet, ma'am?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Em ăn cơm chưa?",
+  "en": "Have you eaten yet?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn ăn cơm chưa?",
+  "en": "Have you eaten yet, my friend?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Cô ăn cơm chưa?",
+  "en": "Have you eaten yet, miss?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chú ăn cơm chưa?",
+  "en": "Have you eaten yet, sir?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bác ăn cơm chưa?",
+  "en": "Have you eaten yet, sir?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Ông ăn cơm chưa?",
+  "en": "Have you eaten yet, sir?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bà ăn cơm chưa?",
+  "en": "Have you eaten yet, ma'am?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Lâu rồi không gặp anh.",
+  "en": "Long time no see, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Lâu rồi không gặp chị.",
+  "en": "Long time no see, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Lâu rồi không gặp em.",
+  "en": "Long time no see."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Lâu rồi không gặp bạn.",
+  "en": "Long time no see, my friend."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Lâu rồi không gặp cô.",
+  "en": "Long time no see, miss."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Lâu rồi không gặp chú.",
+  "en": "Long time no see, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Lâu rồi không gặp bác.",
+  "en": "Long time no see, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Lâu rồi không gặp ông.",
+  "en": "Long time no see, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Lâu rồi không gặp bà.",
+  "en": "Long time no see, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Mời anh vào xem hàng.",
+  "en": "Please come in and take a look, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Mời chị vào xem hàng.",
+  "en": "Please come in and take a look, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Mời em vào xem hàng.",
+  "en": "Please come in and take a look."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Mời cô vào xem hàng.",
+  "en": "Please come in and take a look, miss."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Mời chú vào xem hàng.",
+  "en": "Please come in and take a look, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Mời bác vào xem hàng.",
+  "en": "Please come in and take a look, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Mời ông vào xem hàng.",
+  "en": "Please come in and take a look, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Mời bà vào xem hàng.",
+  "en": "Please come in and take a look, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Anh cần giúp gì không?",
+  "en": "Do you need any help, sir?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chị cần giúp gì không?",
+  "en": "Do you need any help, ma'am?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Em cần giúp gì không?",
+  "en": "Do you need any help?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn cần giúp gì không?",
+  "en": "Do you need any help, my friend?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Cô cần giúp gì không?",
+  "en": "Do you need any help, miss?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chú cần giúp gì không?",
+  "en": "Do you need any help, sir?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bác cần giúp gì không?",
+  "en": "Do you need any help, sir?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Ông cần giúp gì không?",
+  "en": "Do you need any help, sir?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bà cần giúp gì không?",
+  "en": "Do you need any help, ma'am?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Anh muốn mua gì hôm nay?",
+  "en": "What would you like to buy today, sir?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chị muốn mua gì hôm nay?",
+  "en": "What would you like to buy today, ma'am?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Em muốn mua gì hôm nay?",
+  "en": "What would you like to buy today?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn muốn mua gì hôm nay?",
+  "en": "What would you like to buy today, my friend?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Cô muốn mua gì hôm nay?",
+  "en": "What would you like to buy today, miss?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chú muốn mua gì hôm nay?",
+  "en": "What would you like to buy today, sir?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bác muốn mua gì hôm nay?",
+  "en": "What would you like to buy today, sir?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Ông muốn mua gì hôm nay?",
+  "en": "What would you like to buy today, sir?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bà muốn mua gì hôm nay?",
+  "en": "What would you like to buy today, ma'am?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc anh một ngày vui vẻ.",
+  "en": "Have a nice day, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc chị một ngày vui vẻ.",
+  "en": "Have a nice day, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc em một ngày vui vẻ.",
+  "en": "Have a nice day."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc cô một ngày vui vẻ.",
+  "en": "Have a nice day, miss."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc chú một ngày vui vẻ.",
+  "en": "Have a nice day, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc bác một ngày vui vẻ.",
+  "en": "Have a nice day, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc ông một ngày vui vẻ.",
+  "en": "Have a nice day, sir."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Chúc bà một ngày vui vẻ.",
+  "en": "Have a nice day, ma'am."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Mỹ.",
+  "en": "I'm from the United States."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Mỹ phải không?",
+  "en": "Are you from the United States?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Anh.",
+  "en": "I'm from England."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Anh phải không?",
+  "en": "Are you from England?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Úc.",
+  "en": "I'm from Australia."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Úc phải không?",
+  "en": "Are you from Australia?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Canada.",
+  "en": "I'm from Canada."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Canada phải không?",
+  "en": "Are you from Canada?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Pháp.",
+  "en": "I'm from France."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Pháp phải không?",
+  "en": "Are you from France?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Đức.",
+  "en": "I'm from Germany."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Đức phải không?",
+  "en": "Are you from Germany?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Nhật Bản.",
+  "en": "I'm from Japan."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Nhật Bản phải không?",
+  "en": "Are you from Japan?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Hàn Quốc.",
+  "en": "I'm from South Korea."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Hàn Quốc phải không?",
+  "en": "Are you from South Korea?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Trung Quốc.",
+  "en": "I'm from China."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Trung Quốc phải không?",
+  "en": "Are you from China?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Ấn Độ.",
+  "en": "I'm from India."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Ấn Độ phải không?",
+  "en": "Are you from India?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Nga.",
+  "en": "I'm from Russia."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Nga phải không?",
+  "en": "Are you from Russia?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Ý.",
+  "en": "I'm from Italy."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Ý phải không?",
+  "en": "Are you from Italy?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Tây Ban Nha.",
+  "en": "I'm from Spain."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Tây Ban Nha phải không?",
+  "en": "Are you from Spain?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Hà Lan.",
+  "en": "I'm from the Netherlands."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Hà Lan phải không?",
+  "en": "Are you from the Netherlands?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Thụy Điển.",
+  "en": "I'm from Sweden."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Thụy Điển phải không?",
+  "en": "Are you from Sweden?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ New Zealand.",
+  "en": "I'm from New Zealand."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ New Zealand phải không?",
+  "en": "Are you from New Zealand?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Singapore.",
+  "en": "I'm from Singapore."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Singapore phải không?",
+  "en": "Are you from Singapore?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Thái Lan.",
+  "en": "I'm from Thailand."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Thái Lan phải không?",
+  "en": "Are you from Thailand?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Malaysia.",
+  "en": "I'm from Malaysia."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Malaysia phải không?",
+  "en": "Are you from Malaysia?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Philippines.",
+  "en": "I'm from the Philippines."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Philippines phải không?",
+  "en": "Are you from the Philippines?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Brazil.",
+  "en": "I'm from Brazil."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Brazil phải không?",
+  "en": "Are you from Brazil?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Mexico.",
+  "en": "I'm from Mexico."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Mexico phải không?",
+  "en": "Are you from Mexico?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Thụy Sĩ.",
+  "en": "I'm from Switzerland."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Thụy Sĩ phải không?",
+  "en": "Are you from Switzerland?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Ireland.",
+  "en": "I'm from Ireland."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Ireland phải không?",
+  "en": "Are you from Ireland?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Đài Loan.",
+  "en": "I'm from Taiwan."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Đài Loan phải không?",
+  "en": "Are you from Taiwan?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Indonesia.",
+  "en": "I'm from Indonesia."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Indonesia phải không?",
+  "en": "Are you from Indonesia?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Na Uy.",
+  "en": "I'm from Norway."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Na Uy phải không?",
+  "en": "Are you from Norway?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Đan Mạch.",
+  "en": "I'm from Denmark."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Đan Mạch phải không?",
+  "en": "Are you from Denmark?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Ba Lan.",
+  "en": "I'm from Poland."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Ba Lan phải không?",
+  "en": "Are you from Poland?"
+ },
+ {
+  "topic": "greetings",
+  "vi": "Tôi đến từ Bồ Đào Nha.",
+  "en": "I'm from Portugal."
+ },
+ {
+  "topic": "greetings",
+  "vi": "Bạn đến từ Bồ Đào Nha phải không?",
+  "en": "Are you from Portugal?"
+ }
+]

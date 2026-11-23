@@ -1,0 +1,2772 @@
+[
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là mấy giờ?",
+  "en": "What time is it now?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mấy giờ rồi?",
+  "en": "What time is it?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là ba giờ chiều.",
+  "en": "It is three in the afternoon."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là mười hai giờ trưa.",
+  "en": "It is twelve noon now."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Đã muộn rồi.",
+  "en": "It is already late."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Còn sớm mà.",
+  "en": "It is still early."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Anh làm ơn cho tôi biết giờ.",
+  "en": "Could you tell me the time, please?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Đồng hồ của tôi bị chậm.",
+  "en": "My watch is slow."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Đồng hồ của tôi bị nhanh.",
+  "en": "My watch is fast."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là thứ mấy?",
+  "en": "What day is today?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là thứ hai.",
+  "en": "Today is Monday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là thứ sáu.",
+  "en": "Today is Friday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là chủ nhật.",
+  "en": "Today is Sunday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Ngày mai là thứ mấy?",
+  "en": "What day is tomorrow?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày bao nhiêu?",
+  "en": "What is the date today?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày mấy?",
+  "en": "What date is it today?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm qua là thứ mấy?",
+  "en": "What day was yesterday?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Ngày mai tôi sẽ quay lại.",
+  "en": "I will come back tomorrow."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Ngày kia tôi đi rồi.",
+  "en": "I leave the day after tomorrow."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tuần sau tôi về nước.",
+  "en": "I go home next week."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tuần trước tôi mới đến.",
+  "en": "I arrived last week."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng sau tôi sẽ quay lại.",
+  "en": "I will come back next month."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Năm ngoái tôi cũng đến đây.",
+  "en": "I also came here last year."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Năm nay tôi đi du lịch.",
+  "en": "This year I am travelling."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cuối tuần này bạn có rảnh không?",
+  "en": "Are you free this weekend?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cuối tuần chợ đông lắm.",
+  "en": "The market is very busy on weekends."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Sáng nay chợ rất đông.",
+  "en": "The market is very busy this morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chiều nay tôi rảnh.",
+  "en": "I am free this afternoon."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tối nay bạn có đi chợ đêm không?",
+  "en": "Are you going to the night market tonight?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Sáng mai tôi đến sớm.",
+  "en": "I will come early tomorrow morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hàng ngày tôi bán từ sáng đến tối.",
+  "en": "I sell every day from morning to evening."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mỗi ngày tôi dậy lúc năm giờ sáng.",
+  "en": "I get up at five every morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chợ mở cửa mấy giờ?",
+  "en": "What time does the market open?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chợ đóng cửa mấy giờ?",
+  "en": "What time does the market close?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chợ mở cửa lúc sáu giờ sáng.",
+  "en": "The market opens at six in the morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chợ đóng cửa lúc chín giờ tối.",
+  "en": "The market closes at nine in the evening."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Quán mở cửa mấy giờ vậy?",
+  "en": "What time does the shop open?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Quán đóng cửa mấy giờ vậy?",
+  "en": "What time does the shop close?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cửa hàng có mở cửa chủ nhật không?",
+  "en": "Is the shop open on Sunday?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay cửa hàng có mở không?",
+  "en": "Is the shop open today?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay chúng tôi đóng cửa sớm.",
+  "en": "We close early today."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Ngày mai chúng tôi nghỉ.",
+  "en": "We are closed tomorrow."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chúng tôi mở cửa mỗi ngày.",
+  "en": "We are open every day."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chúng tôi mở cửa từ sáng đến tối.",
+  "en": "We are open from morning until night."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Giờ mở cửa là từ bảy giờ đến năm giờ.",
+  "en": "Opening hours are from seven to five."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Giờ nghỉ trưa từ mười hai giờ đến một giờ.",
+  "en": "Lunch break is from twelve to one."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chợ đêm bắt đầu lúc mấy giờ?",
+  "en": "What time does the night market start?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chợ đêm bắt đầu lúc sáu giờ tối.",
+  "en": "The night market starts at six in the evening."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chợ đêm kết thúc lúc nào?",
+  "en": "When does the night market end?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bao lâu thì xong?",
+  "en": "How long will it take?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất bao lâu?",
+  "en": "How long does it take?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất khoảng mười phút.",
+  "en": "It takes about ten minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất khoảng nửa tiếng.",
+  "en": "It takes about half an hour."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất khoảng một tiếng.",
+  "en": "It takes about an hour."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất khoảng hai tiếng.",
+  "en": "It takes about two hours."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất một ngày.",
+  "en": "It takes one day."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Đợi bao lâu thì có?",
+  "en": "How long until it is ready?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Phải đợi bao lâu?",
+  "en": "How long do I have to wait?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Đợi khoảng năm phút nhé.",
+  "en": "Please wait about five minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chờ tôi mười phút nhé.",
+  "en": "Wait for me ten minutes, please."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Sắp xong rồi.",
+  "en": "It is almost done."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Gần xong rồi, đợi một chút.",
+  "en": "Almost done, wait a moment."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tôi đến muộn mười phút.",
+  "en": "I am ten minutes late."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tôi đến sớm mười phút.",
+  "en": "I am ten minutes early."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bạn đến đây lúc mấy giờ?",
+  "en": "What time did you get here?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tôi đến đây lúc tám giờ.",
+  "en": "I got here at eight o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bạn sẽ ở đây đến mấy giờ?",
+  "en": "Until what time will you be here?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tôi ở đây đến năm giờ chiều.",
+  "en": "I am here until five in the afternoon."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bạn ở đây bao lâu rồi?",
+  "en": "How long have you been here?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tôi ở đây ba ngày rồi.",
+  "en": "I have been here three days."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tôi sẽ ở đây một tuần.",
+  "en": "I will stay here one week."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tôi sẽ ở đây hai tuần.",
+  "en": "I will stay here two weeks."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bạn sẽ ở lại bao lâu?",
+  "en": "How long will you stay?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tôi ở đây một tháng.",
+  "en": "I am here for a month."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bạn có hẹn gặp ai không?",
+  "en": "Are you meeting someone?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hẹn gặp lại lúc mấy giờ?",
+  "en": "What time shall we meet again?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hẹn gặp lại lúc ba giờ nhé.",
+  "en": "See you again at three o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mấy giờ thì tiện cho bạn?",
+  "en": "What time is convenient for you?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mấy giờ cũng được.",
+  "en": "Any time is fine."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Lúc nào cũng được.",
+  "en": "Any time is fine."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chừng nào bạn rảnh?",
+  "en": "When are you free?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Khi nào anh quay lại?",
+  "en": "When will you come back?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Khi nào hàng về?",
+  "en": "When does the stock arrive?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hàng về vào buổi sáng.",
+  "en": "Goods arrive in the morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bao giờ có hàng mới?",
+  "en": "When will there be new goods?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Ngày mai có hàng mới.",
+  "en": "There will be new goods tomorrow."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Đã bao lâu rồi?",
+  "en": "How long has it been?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Lâu quá rồi.",
+  "en": "It has been so long."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Nhanh lên, sắp muộn rồi.",
+  "en": "Hurry, we are getting late."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Từ từ thôi, không vội.",
+  "en": "Slowly, there is no hurry."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tôi đang vội.",
+  "en": "I am in a hurry."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tôi không vội đâu.",
+  "en": "I am not in a hurry."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Còn bao nhiêu phút nữa?",
+  "en": "How many minutes are left?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Còn mười phút nữa.",
+  "en": "Ten minutes left."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Còn bao nhiêu ngày nữa?",
+  "en": "How many days are left?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Còn ba ngày nữa.",
+  "en": "Three days left."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hạn sử dụng đến khi nào?",
+  "en": "When does the expiry date end?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hạn sử dụng đến tháng sáu.",
+  "en": "It expires in June."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Món này làm hôm nay.",
+  "en": "This was made today."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Món này làm sáng nay.",
+  "en": "This was made this morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cái này để được bao lâu?",
+  "en": "How long does this keep?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Để được khoảng một tuần.",
+  "en": "It keeps for about a week."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Để tủ lạnh được ba ngày.",
+  "en": "It keeps three days in the fridge."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bao nhiêu tuổi?",
+  "en": "How old?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tôi ba mươi tuổi.",
+  "en": "I am thirty years old."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bạn bao nhiêu tuổi?",
+  "en": "How old are you?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Đếm từ một đến mười.",
+  "en": "Count from one to ten."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Một, hai, ba, bốn, năm.",
+  "en": "One, two, three, four, five."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Sáu, bảy, tám, chín, mười.",
+  "en": "Six, seven, eight, nine, ten."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "1, 2, 3, 4, 5.",
+  "en": "1, 2, 3, 4, 5."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "6, 7, 8, 9, 10.",
+  "en": "6, 7, 8, 9, 10."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Một, hai, ba.",
+  "en": "One, two, three."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Một hai ba, bắt đầu!",
+  "en": "One, two, three, go!"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số điện thoại của bạn là gì?",
+  "en": "What is your phone number?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số điện thoại của tôi là không chín không.",
+  "en": "My phone number is zero nine zero."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số nhà của bạn là bao nhiêu?",
+  "en": "What is your house number?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Phòng số mấy?",
+  "en": "Which room number?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số này là số mấy?",
+  "en": "What number is this?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Xin nhắc lại số đó.",
+  "en": "Please repeat that number."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Nói lại số đó chậm hơn được không?",
+  "en": "Can you say that number more slowly?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bạn viết số ra giúp tôi được không?",
+  "en": "Can you write the number down for me?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có bao nhiêu cái?",
+  "en": "How many are there?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có tất cả bao nhiêu?",
+  "en": "How many are there in total?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tôi cần một nửa.",
+  "en": "I need half."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi một nửa thôi.",
+  "en": "Just give me half."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi một phần tư.",
+  "en": "Give me a quarter."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi gấp đôi.",
+  "en": "Give me double."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi một cặp.",
+  "en": "Give me a pair."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi một tá.",
+  "en": "Give me a dozen."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Một trăm.",
+  "en": "One hundred."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Một nghìn.",
+  "en": "One thousand."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Một triệu.",
+  "en": "One million."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Nhiều hơn một chút.",
+  "en": "A little more."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Ít hơn một chút.",
+  "en": "A little less."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bao nhiêu người?",
+  "en": "How many people?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Đi mấy người?",
+  "en": "How many people are going?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chúng tôi đi hai người.",
+  "en": "There are two of us."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chúng tôi đi bốn người.",
+  "en": "There are four of us."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chỉ có một mình tôi.",
+  "en": "It is just me."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mỗi người một cái.",
+  "en": "One each."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Lần đầu tiên.",
+  "en": "The first time."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Lần thứ hai.",
+  "en": "The second time."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Lần cuối cùng.",
+  "en": "The last time."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bạn đến đây lần đầu à?",
+  "en": "Is this your first time here?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Đây là lần đầu tôi đến Việt Nam.",
+  "en": "This is my first time in Vietnam."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Đây là lần thứ hai tôi đến đây.",
+  "en": "This is my second time here."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Không.",
+  "en": "Zero."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Một.",
+  "en": "One."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 1.",
+  "en": "Number 1."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 1 cái.",
+  "en": "Give me 1."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hai.",
+  "en": "Two."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 2.",
+  "en": "Number 2."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 2 cái.",
+  "en": "Give me 2."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Ba.",
+  "en": "Three."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 3.",
+  "en": "Number 3."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 3 cái.",
+  "en": "Give me 3."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bốn.",
+  "en": "Four."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 4.",
+  "en": "Number 4."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 4 cái.",
+  "en": "Give me 4."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Năm.",
+  "en": "Five."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 5.",
+  "en": "Number 5."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 5 cái.",
+  "en": "Give me 5."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Sáu.",
+  "en": "Six."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 6.",
+  "en": "Number 6."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 6 cái.",
+  "en": "Give me 6."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bảy.",
+  "en": "Seven."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 7.",
+  "en": "Number 7."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 7 cái.",
+  "en": "Give me 7."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tám.",
+  "en": "Eight."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 8.",
+  "en": "Number 8."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 8 cái.",
+  "en": "Give me 8."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chín.",
+  "en": "Nine."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 9.",
+  "en": "Number 9."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 9 cái.",
+  "en": "Give me 9."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mười.",
+  "en": "Ten."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 10.",
+  "en": "Number 10."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 10 cái.",
+  "en": "Give me 10."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mười một.",
+  "en": "Eleven."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 11.",
+  "en": "Number 11."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 11 cái.",
+  "en": "Give me 11."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mười hai.",
+  "en": "Twelve."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 12.",
+  "en": "Number 12."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 12 cái.",
+  "en": "Give me 12."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mười ba.",
+  "en": "Thirteen."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 13.",
+  "en": "Number 13."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 13 cái.",
+  "en": "Give me 13."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mười bốn.",
+  "en": "Fourteen."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 14.",
+  "en": "Number 14."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 14 cái.",
+  "en": "Give me 14."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mười lăm.",
+  "en": "Fifteen."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 15.",
+  "en": "Number 15."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 15 cái.",
+  "en": "Give me 15."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mười sáu.",
+  "en": "Sixteen."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 16.",
+  "en": "Number 16."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 16 cái.",
+  "en": "Give me 16."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mười bảy.",
+  "en": "Seventeen."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 17.",
+  "en": "Number 17."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 17 cái.",
+  "en": "Give me 17."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mười tám.",
+  "en": "Eighteen."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 18.",
+  "en": "Number 18."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 18 cái.",
+  "en": "Give me 18."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mười chín.",
+  "en": "Nineteen."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 19.",
+  "en": "Number 19."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 19 cái.",
+  "en": "Give me 19."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hai mươi.",
+  "en": "Twenty."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 20.",
+  "en": "Number 20."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 20 cái.",
+  "en": "Give me 20."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hai mươi hai.",
+  "en": "Twenty-two."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hai mươi lăm.",
+  "en": "Twenty-five."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Ba mươi.",
+  "en": "Thirty."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 30.",
+  "en": "Number 30."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 30 cái.",
+  "en": "Give me 30."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Ba mươi ba.",
+  "en": "Thirty-three."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Ba mươi lăm.",
+  "en": "Thirty-five."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bốn mươi.",
+  "en": "Forty."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 40.",
+  "en": "Number 40."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 40 cái.",
+  "en": "Give me 40."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bốn mươi bốn.",
+  "en": "Forty-four."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bốn mươi lăm.",
+  "en": "Forty-five."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Năm mươi.",
+  "en": "Fifty."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 50.",
+  "en": "Number 50."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 50 cái.",
+  "en": "Give me 50."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Năm mươi lăm.",
+  "en": "Fifty-five."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Sáu mươi.",
+  "en": "Sixty."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 60.",
+  "en": "Number 60."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 60 cái.",
+  "en": "Give me 60."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Sáu mươi lăm.",
+  "en": "Sixty-five."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Sáu mươi sáu.",
+  "en": "Sixty-six."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bảy mươi.",
+  "en": "Seventy."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 70.",
+  "en": "Number 70."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 70 cái.",
+  "en": "Give me 70."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bảy mươi lăm.",
+  "en": "Seventy-five."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bảy mươi bảy.",
+  "en": "Seventy-seven."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tám mươi.",
+  "en": "Eighty."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 80.",
+  "en": "Number 80."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 80 cái.",
+  "en": "Give me 80."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tám mươi lăm.",
+  "en": "Eighty-five."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tám mươi tám.",
+  "en": "Eighty-eight."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chín mươi.",
+  "en": "Ninety."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 90.",
+  "en": "Number 90."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 90 cái.",
+  "en": "Give me 90."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chín mươi lăm.",
+  "en": "Ninety-five."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chín mươi chín.",
+  "en": "Ninety-nine."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Số 100.",
+  "en": "Number 100."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 100 cái.",
+  "en": "Give me 100."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "1 người.",
+  "en": "1 person."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có một người.",
+  "en": "There is one person."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất một phút.",
+  "en": "It takes one minute."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "2 người.",
+  "en": "2 people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có hai người.",
+  "en": "There are two people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất hai phút.",
+  "en": "It takes two minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "3 người.",
+  "en": "3 people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có ba người.",
+  "en": "There are three people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất ba phút.",
+  "en": "It takes three minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "4 người.",
+  "en": "4 people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có bốn người.",
+  "en": "There are four people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất bốn phút.",
+  "en": "It takes four minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "5 người.",
+  "en": "5 people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có năm người.",
+  "en": "There are five people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất năm phút.",
+  "en": "It takes five minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "6 người.",
+  "en": "6 people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có sáu người.",
+  "en": "There are six people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất sáu phút.",
+  "en": "It takes six minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "7 người.",
+  "en": "7 people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có bảy người.",
+  "en": "There are seven people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất bảy phút.",
+  "en": "It takes seven minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "8 người.",
+  "en": "8 people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có tám người.",
+  "en": "There are eight people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất tám phút.",
+  "en": "It takes eight minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "9 người.",
+  "en": "9 people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có chín người.",
+  "en": "There are nine people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất chín phút.",
+  "en": "It takes nine minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "10 người.",
+  "en": "10 people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có mười người.",
+  "en": "There are ten people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất mười phút.",
+  "en": "It takes ten minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "11 người.",
+  "en": "11 people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có mười một người.",
+  "en": "There are eleven people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất mười một phút.",
+  "en": "It takes eleven minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "12 người.",
+  "en": "12 people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có mười hai người.",
+  "en": "There are twelve people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất mười hai phút.",
+  "en": "It takes twelve minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "13 người.",
+  "en": "13 people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có mười ba người.",
+  "en": "There are thirteen people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất mười ba phút.",
+  "en": "It takes thirteen minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "14 người.",
+  "en": "14 people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có mười bốn người.",
+  "en": "There are fourteen people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất mười bốn phút.",
+  "en": "It takes fourteen minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "15 người.",
+  "en": "15 people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có mười lăm người.",
+  "en": "There are fifteen people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất mười lăm phút.",
+  "en": "It takes fifteen minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "16 người.",
+  "en": "16 people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có mười sáu người.",
+  "en": "There are sixteen people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất mười sáu phút.",
+  "en": "It takes sixteen minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "17 người.",
+  "en": "17 people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có mười bảy người.",
+  "en": "There are seventeen people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất mười bảy phút.",
+  "en": "It takes seventeen minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "18 người.",
+  "en": "18 people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có mười tám người.",
+  "en": "There are eighteen people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất mười tám phút.",
+  "en": "It takes eighteen minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "19 người.",
+  "en": "19 people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có mười chín người.",
+  "en": "There are nineteen people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất mười chín phút.",
+  "en": "It takes nineteen minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "20 người.",
+  "en": "20 people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Có hai mươi người.",
+  "en": "There are twenty people."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mất hai mươi phút.",
+  "en": "It takes twenty minutes."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi hai mươi lăm gram.",
+  "en": "Give me twenty-five grams."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "25 gram.",
+  "en": "25 grams."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi ba mươi gram.",
+  "en": "Give me thirty grams."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "30 gram.",
+  "en": "30 grams."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi bốn mươi gram.",
+  "en": "Give me forty grams."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "40 gram.",
+  "en": "40 grams."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi năm mươi gram.",
+  "en": "Give me fifty grams."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "50 gram.",
+  "en": "50 grams."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi sáu mươi gram.",
+  "en": "Give me sixty grams."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "60 gram.",
+  "en": "60 grams."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi bảy mươi lăm gram.",
+  "en": "Give me seventy-five grams."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "75 gram.",
+  "en": "75 grams."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi tám mươi gram.",
+  "en": "Give me eighty grams."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "80 gram.",
+  "en": "80 grams."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi chín mươi gram.",
+  "en": "Give me ninety grams."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "90 gram.",
+  "en": "90 grams."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi một trăm gram.",
+  "en": "Give me one hundred grams."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "100 gram.",
+  "en": "100 grams."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 1 ký.",
+  "en": "Give me 1 kilo."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi một cái.",
+  "en": "Give me one piece."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 2 ký.",
+  "en": "Give me 2 kilos."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi hai cái.",
+  "en": "Give me two pieces."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 3 ký.",
+  "en": "Give me 3 kilos."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi ba cái.",
+  "en": "Give me three pieces."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mua ba tặng một.",
+  "en": "Buy three, get one free."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 4 ký.",
+  "en": "Give me 4 kilos."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi bốn cái.",
+  "en": "Give me four pieces."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mua bốn tặng một.",
+  "en": "Buy four, get one free."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 5 ký.",
+  "en": "Give me 5 kilos."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi năm cái.",
+  "en": "Give me five pieces."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mua năm tặng một.",
+  "en": "Buy five, get one free."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 6 ký.",
+  "en": "Give me 6 kilos."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi sáu cái.",
+  "en": "Give me six pieces."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mua sáu tặng một.",
+  "en": "Buy six, get one free."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 7 ký.",
+  "en": "Give me 7 kilos."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi bảy cái.",
+  "en": "Give me seven pieces."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mua bảy tặng một.",
+  "en": "Buy seven, get one free."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 8 ký.",
+  "en": "Give me 8 kilos."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi tám cái.",
+  "en": "Give me eight pieces."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mua tám tặng một.",
+  "en": "Buy eight, get one free."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 9 ký.",
+  "en": "Give me 9 kilos."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi chín cái.",
+  "en": "Give me nine pieces."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mua chín tặng một.",
+  "en": "Buy nine, get one free."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi 10 ký.",
+  "en": "Give me 10 kilos."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Cho tôi mười cái.",
+  "en": "Give me ten pieces."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mua mười tặng một.",
+  "en": "Buy ten, get one free."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là một giờ chiều.",
+  "en": "It is one in the afternoon."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là 1 giờ.",
+  "en": "It is 1 o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Một giờ rưỡi.",
+  "en": "Half past one."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Một giờ mười lăm phút.",
+  "en": "A quarter past one."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Một giờ kém mười lăm.",
+  "en": "A quarter to one."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hẹn gặp lúc một giờ.",
+  "en": "See you at one o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là hai giờ chiều.",
+  "en": "It is two in the afternoon."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là 2 giờ.",
+  "en": "It is 2 o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hai giờ rưỡi.",
+  "en": "Half past two."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hai giờ mười lăm phút.",
+  "en": "A quarter past two."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hai giờ kém mười lăm.",
+  "en": "A quarter to two."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hẹn gặp lúc hai giờ.",
+  "en": "See you at two o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là ba giờ sáng.",
+  "en": "It is three in the morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là 3 giờ.",
+  "en": "It is 3 o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Ba giờ rưỡi.",
+  "en": "Half past three."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Ba giờ mười lăm phút.",
+  "en": "A quarter past three."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Ba giờ kém mười lăm.",
+  "en": "A quarter to three."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hẹn gặp lúc ba giờ.",
+  "en": "See you at three o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là bốn giờ sáng.",
+  "en": "It is four in the morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là bốn giờ chiều.",
+  "en": "It is four in the afternoon."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là 4 giờ.",
+  "en": "It is 4 o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bốn giờ rưỡi.",
+  "en": "Half past four."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bốn giờ mười lăm phút.",
+  "en": "A quarter past four."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bốn giờ kém mười lăm.",
+  "en": "A quarter to four."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hẹn gặp lúc bốn giờ.",
+  "en": "See you at four o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là năm giờ sáng.",
+  "en": "It is five in the morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là năm giờ chiều.",
+  "en": "It is five in the afternoon."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là 5 giờ.",
+  "en": "It is 5 o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Năm giờ rưỡi.",
+  "en": "Half past five."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Năm giờ mười lăm phút.",
+  "en": "A quarter past five."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Năm giờ kém mười lăm.",
+  "en": "A quarter to five."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hẹn gặp lúc năm giờ.",
+  "en": "See you at five o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mở cửa lúc năm giờ sáng.",
+  "en": "Opens at five in the morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là sáu giờ sáng.",
+  "en": "It is six in the morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là sáu giờ chiều.",
+  "en": "It is six in the afternoon."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là sáu giờ tối.",
+  "en": "It is six in the evening."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là 6 giờ.",
+  "en": "It is 6 o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Sáu giờ rưỡi.",
+  "en": "Half past six."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Sáu giờ mười lăm phút.",
+  "en": "A quarter past six."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Sáu giờ kém mười lăm.",
+  "en": "A quarter to six."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hẹn gặp lúc sáu giờ.",
+  "en": "See you at six o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mở cửa lúc sáu giờ sáng.",
+  "en": "Opens at six in the morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Đóng cửa lúc sáu giờ tối.",
+  "en": "Closes at six in the evening."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là bảy giờ sáng.",
+  "en": "It is seven in the morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là bảy giờ tối.",
+  "en": "It is seven in the evening."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là 7 giờ.",
+  "en": "It is 7 o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bảy giờ rưỡi.",
+  "en": "Half past seven."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bảy giờ mười lăm phút.",
+  "en": "A quarter past seven."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bảy giờ kém mười lăm.",
+  "en": "A quarter to seven."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hẹn gặp lúc bảy giờ.",
+  "en": "See you at seven o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mở cửa lúc bảy giờ sáng.",
+  "en": "Opens at seven in the morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Đóng cửa lúc bảy giờ tối.",
+  "en": "Closes at seven in the evening."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là tám giờ sáng.",
+  "en": "It is eight in the morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là tám giờ tối.",
+  "en": "It is eight in the evening."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là 8 giờ.",
+  "en": "It is 8 o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tám giờ rưỡi.",
+  "en": "Half past eight."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tám giờ mười lăm phút.",
+  "en": "A quarter past eight."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tám giờ kém mười lăm.",
+  "en": "A quarter to eight."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hẹn gặp lúc tám giờ.",
+  "en": "See you at eight o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mở cửa lúc tám giờ sáng.",
+  "en": "Opens at eight in the morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Đóng cửa lúc tám giờ tối.",
+  "en": "Closes at eight in the evening."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là chín giờ sáng.",
+  "en": "It is nine in the morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là chín giờ tối.",
+  "en": "It is nine in the evening."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là 9 giờ.",
+  "en": "It is 9 o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chín giờ rưỡi.",
+  "en": "Half past nine."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chín giờ mười lăm phút.",
+  "en": "A quarter past nine."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chín giờ kém mười lăm.",
+  "en": "A quarter to nine."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hẹn gặp lúc chín giờ.",
+  "en": "See you at nine o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mở cửa lúc chín giờ sáng.",
+  "en": "Opens at nine in the morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Đóng cửa lúc chín giờ tối.",
+  "en": "Closes at nine in the evening."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là mười giờ sáng.",
+  "en": "It is ten in the morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là mười giờ tối.",
+  "en": "It is ten in the evening."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là 10 giờ.",
+  "en": "It is 10 o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mười giờ rưỡi.",
+  "en": "Half past ten."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mười giờ mười lăm phút.",
+  "en": "A quarter past ten."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mười giờ kém mười lăm.",
+  "en": "A quarter to ten."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hẹn gặp lúc mười giờ.",
+  "en": "See you at ten o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mở cửa lúc mười giờ sáng.",
+  "en": "Opens at ten in the morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Đóng cửa lúc mười giờ tối.",
+  "en": "Closes at ten in the evening."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là mười một giờ sáng.",
+  "en": "It is eleven in the morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là mười một giờ tối.",
+  "en": "It is eleven in the evening."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là 11 giờ.",
+  "en": "It is 11 o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mười một giờ rưỡi.",
+  "en": "Half past eleven."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mười một giờ mười lăm phút.",
+  "en": "A quarter past eleven."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mười một giờ kém mười lăm.",
+  "en": "A quarter to eleven."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hẹn gặp lúc mười một giờ.",
+  "en": "See you at eleven o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mở cửa lúc mười một giờ sáng.",
+  "en": "Opens at eleven in the morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Đóng cửa lúc mười một giờ tối.",
+  "en": "Closes at eleven in the evening."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là mười hai giờ sáng.",
+  "en": "It is twelve in the morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là mười hai giờ tối.",
+  "en": "It is twelve in the evening."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là 12 giờ.",
+  "en": "It is 12 o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mười hai giờ rưỡi.",
+  "en": "Half past twelve."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mười hai giờ mười lăm phút.",
+  "en": "A quarter past twelve."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mười hai giờ kém mười lăm.",
+  "en": "A quarter to twelve."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hẹn gặp lúc mười hai giờ.",
+  "en": "See you at twelve o'clock."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Mở cửa lúc mười hai giờ sáng.",
+  "en": "Opens at twelve in the morning."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Đóng cửa lúc mười hai giờ tối.",
+  "en": "Closes at twelve in the evening."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Thứ hai.",
+  "en": "Monday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Ngày mai là thứ hai.",
+  "en": "Tomorrow is Monday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chợ mở cửa vào thứ hai không?",
+  "en": "Is the market open on Monday?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chúng tôi nghỉ vào thứ hai.",
+  "en": "We are closed on Monday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tôi sẽ quay lại vào thứ hai.",
+  "en": "I will come back on Monday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Thứ ba.",
+  "en": "Tuesday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là thứ ba.",
+  "en": "Today is Tuesday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Ngày mai là thứ ba.",
+  "en": "Tomorrow is Tuesday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chợ mở cửa vào thứ ba không?",
+  "en": "Is the market open on Tuesday?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chúng tôi nghỉ vào thứ ba.",
+  "en": "We are closed on Tuesday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tôi sẽ quay lại vào thứ ba.",
+  "en": "I will come back on Tuesday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Thứ tư.",
+  "en": "Wednesday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là thứ tư.",
+  "en": "Today is Wednesday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Ngày mai là thứ tư.",
+  "en": "Tomorrow is Wednesday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chợ mở cửa vào thứ tư không?",
+  "en": "Is the market open on Wednesday?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chúng tôi nghỉ vào thứ tư.",
+  "en": "We are closed on Wednesday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tôi sẽ quay lại vào thứ tư.",
+  "en": "I will come back on Wednesday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Thứ năm.",
+  "en": "Thursday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là thứ năm.",
+  "en": "Today is Thursday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Ngày mai là thứ năm.",
+  "en": "Tomorrow is Thursday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chợ mở cửa vào thứ năm không?",
+  "en": "Is the market open on Thursday?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chúng tôi nghỉ vào thứ năm.",
+  "en": "We are closed on Thursday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tôi sẽ quay lại vào thứ năm.",
+  "en": "I will come back on Thursday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Thứ sáu.",
+  "en": "Friday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Ngày mai là thứ sáu.",
+  "en": "Tomorrow is Friday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chợ mở cửa vào thứ sáu không?",
+  "en": "Is the market open on Friday?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chúng tôi nghỉ vào thứ sáu.",
+  "en": "We are closed on Friday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tôi sẽ quay lại vào thứ sáu.",
+  "en": "I will come back on Friday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Thứ bảy.",
+  "en": "Saturday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là thứ bảy.",
+  "en": "Today is Saturday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Ngày mai là thứ bảy.",
+  "en": "Tomorrow is Saturday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chợ mở cửa vào thứ bảy không?",
+  "en": "Is the market open on Saturday?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chúng tôi nghỉ vào thứ bảy.",
+  "en": "We are closed on Saturday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tôi sẽ quay lại vào thứ bảy.",
+  "en": "I will come back on Saturday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chủ nhật.",
+  "en": "Sunday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Ngày mai là chủ nhật.",
+  "en": "Tomorrow is Sunday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chợ mở cửa vào chủ nhật không?",
+  "en": "Is the market open on Sunday?"
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Chúng tôi nghỉ vào chủ nhật.",
+  "en": "We are closed on Sunday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tôi sẽ quay lại vào chủ nhật.",
+  "en": "I will come back on Sunday."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng 1.",
+  "en": "January."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng một.",
+  "en": "January."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là tháng một.",
+  "en": "It is January now."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng 2.",
+  "en": "February."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng hai.",
+  "en": "February."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là tháng hai.",
+  "en": "It is February now."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng 3.",
+  "en": "March."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng ba.",
+  "en": "March."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là tháng ba.",
+  "en": "It is March now."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng 4.",
+  "en": "April."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng bốn.",
+  "en": "April."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là tháng bốn.",
+  "en": "It is April now."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng 5.",
+  "en": "May."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng năm.",
+  "en": "May."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là tháng năm.",
+  "en": "It is May now."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng 6.",
+  "en": "June."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng sáu.",
+  "en": "June."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là tháng sáu.",
+  "en": "It is June now."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng 7.",
+  "en": "July."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng bảy.",
+  "en": "July."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là tháng bảy.",
+  "en": "It is July now."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng 8.",
+  "en": "August."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng tám.",
+  "en": "August."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là tháng tám.",
+  "en": "It is August now."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng 9.",
+  "en": "September."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng chín.",
+  "en": "September."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là tháng chín.",
+  "en": "It is September now."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng 10.",
+  "en": "October."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng mười.",
+  "en": "October."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là tháng mười.",
+  "en": "It is October now."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng 11.",
+  "en": "November."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng mười một.",
+  "en": "November."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là tháng mười một.",
+  "en": "It is November now."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng 12.",
+  "en": "December."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Tháng mười hai.",
+  "en": "December."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Bây giờ là tháng mười hai.",
+  "en": "It is December now."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 1 tháng 6.",
+  "en": "Today is June 1."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 2 tháng 11.",
+  "en": "Today is November 2."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 3 tháng 4.",
+  "en": "Today is April 3."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 4 tháng 9.",
+  "en": "Today is September 4."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 5 tháng 2.",
+  "en": "Today is February 5."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 6 tháng 7.",
+  "en": "Today is July 6."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 7 tháng 12.",
+  "en": "Today is December 7."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 8 tháng 5.",
+  "en": "Today is May 8."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 9 tháng 10.",
+  "en": "Today is October 9."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 10 tháng 3.",
+  "en": "Today is March 10."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 11 tháng 8.",
+  "en": "Today is August 11."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 12 tháng 1.",
+  "en": "Today is January 12."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 13 tháng 6.",
+  "en": "Today is June 13."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 14 tháng 11.",
+  "en": "Today is November 14."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 15 tháng 4.",
+  "en": "Today is April 15."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 16 tháng 9.",
+  "en": "Today is September 16."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 17 tháng 2.",
+  "en": "Today is February 17."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 18 tháng 7.",
+  "en": "Today is July 18."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 19 tháng 12.",
+  "en": "Today is December 19."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 20 tháng 5.",
+  "en": "Today is May 20."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 21 tháng 10.",
+  "en": "Today is October 21."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 22 tháng 3.",
+  "en": "Today is March 22."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 23 tháng 8.",
+  "en": "Today is August 23."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 24 tháng 1.",
+  "en": "Today is January 24."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 25 tháng 6.",
+  "en": "Today is June 25."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 26 tháng 11.",
+  "en": "Today is November 26."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 27 tháng 4.",
+  "en": "Today is April 27."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 28 tháng 9.",
+  "en": "Today is September 28."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 29 tháng 2.",
+  "en": "Today is February 29."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 30 tháng 7.",
+  "en": "Today is July 30."
+ },
+ {
+  "topic": "numbers_time",
+  "vi": "Hôm nay là ngày 31 tháng 12.",
+  "en": "Today is December 31."
+ }
+]

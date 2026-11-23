@@ -1,0 +1,170 @@
+using TranslatorProxy.Audio;
+using TranslatorProxy.History;
+using TranslatorProxy.Notify;
+using Microsoft.Extensions.Options;
+using TranslatorProxy.Pipeline;
+using TranslatorProxy.Pipeline.Azure;
+using TranslatorProxy.Pipeline.Gemini;
+using TranslatorProxy.Pipeline.Google;
+using TranslatorProxy.Pipeline.Offline;
+using TranslatorProxy.Robots;
+
+var builder = WebApplication.CreateBuilder(args);
+builder.Services.Configure<RobotOptions>(builder.Configuration.GetSection("Robot"));
+builder.Services.Configure<AudioOptions>(builder.Configuration.GetSection("Audio"));
+var history = builder.Configuration.GetSection("History").Get<HistoryOptions>() ?? new HistoryOptions();
+builder.Services.AddSingleton(Options.Create(history));
+builder.Services.AddSingleton<ConversationContext>();
+builder.Services.AddSingleton<IAudioPreprocessor, SpeechPreprocessor>();
+builder.Services.AddSingleton<UtteranceDump>();
+var azure = builder.Configuration.GetSection("Azure").Get<AzureOptions>() ?? new AzureOptions();
+var google = builder.Configuration.GetSection("Google").Get<GoogleOptions>() ?? new GoogleOptions();
+var gemini = builder.Configuration.GetSection("Gemini").Get<GeminiOptions>() ?? new GeminiOptions();
+var offline = builder.Configuration.GetSection("Offline").Get<OfflineOptions>() ?? new OfflineOptions();
+HistoryDb? historyDb = null;
+if (history.Enabled)
+{
+    var historyLog = LoggerFactory.Create(b => b.AddConsole()).CreateLogger<HistoryDb>();
+    try
+    {
+        historyDb = new HistoryDb(history.Db, historyLog);
+        historyLog.LogInformation("Lich su: {Path}", historyDb.Path);
+    }
+    catch (Exception ex)
+    {
+        historyLog.LogWarning("Khong mo duoc lich su {Path} ({Message}) -> chay khong luu", history.Db, ex.Message);
+    }
+}
+if (historyDb is not null)
+{
+    builder.Services.AddSingleton(_ => historyDb);
+    builder.Services.AddSingleton(sp => new TtsCache(historyDb, lang => lang == "en" ? gemini.VoiceEn : gemini.VoiceVi,
+        sp.GetRequiredService<ILogger<TtsCache>>()));
+}
+if (offline.Enabled && (azure.Enabled || google.Enabled))
+    throw new InvalidOperationException("Offline:Enabled chi dung chung duoc voi Gemini, khong dung voi Azure/Google");
+if ((azure.Enabled ? 1 : 0) + (google.Enabled ? 1 : 0) + (gemini.Enabled ? 1 : 0) > 1)
+    throw new InvalidOperationException("Chi bat 1 trong Azure:Enabled / Google:Enabled / Gemini:Enabled");
+if (azure.Enabled)
+{
+    if (!azure.ResolveCredentials(builder.Environment.ContentRootPath))
+        throw new InvalidOperationException(
+            $"Azure:Enabled=true nhung thieu key/region (dat Azure:Key + Azure:Region hoac tao file {azure.KeyFile} 2 dong: key, region)");
+    builder.Services.AddSingleton(Options.Create(azure));
+    builder.Services.AddSingleton<AzureSpeechTranslator>();
+    builder.Services.AddSingleton<ISpeechToText>(sp => sp.GetRequiredService<AzureSpeechTranslator>());
+    builder.Services.AddSingleton<ITranslator>(sp => sp.GetRequiredService<AzureSpeechTranslator>());
+    builder.Services.AddSingleton<ITextToSpeech, AzureTextToSpeech>();
+}
+else if (google.Enabled)
+{
+    if (!google.ResolveCredentials(builder.Environment.ContentRootPath))
+        throw new InvalidOperationException(
+            $"Google:Enabled=true nhung thieu API key (dat Google:ApiKey hoac tao file {google.KeyFile} 1 dong: key)");
+    builder.Services.AddSingleton(Options.Create(google));
+    builder.Services.AddSingleton<ISpeechToText, GoogleSpeechToText>();
+    builder.Services.AddSingleton<ITranslator, GoogleTranslator>();
+    builder.Services.AddSingleton<ITextToSpeech, GoogleTextToSpeech>();
+}
+else if (gemini.Enabled)
+{
+    if (!gemini.ResolveCredentials(builder.Environment.ContentRootPath))
+        throw new InvalidOperationException(
+            $"Gemini:Enabled=true nhung thieu API key (dat Gemini:ApiKey hoac tao file {gemini.KeyFile} 1 dong: key)");
+    builder.Services.AddSingleton(Options.Create(gemini));
+    builder.Services.AddHttpClient<GeminiClient>();
+    builder.Services.AddSingleton<GeminiSpeechTranslator>();
+    builder.Services.AddSingleton<GeminiTextToSpeech>();
+    if (!offline.Enabled)
+    {
+        builder.Services.AddSingleton<ISpeechToText>(sp => sp.GetRequiredService<GeminiSpeechTranslator>());
+        builder.Services.AddSingleton<ITranslator>(sp => sp.GetRequiredService<GeminiSpeechTranslator>());
+        builder.Services.AddSingleton<ITextToSpeech>(sp => sp.GetRequiredService<GeminiTextToSpeech>());
+    }
+}
+else if (!offline.Enabled)
+{
+    builder.Services.AddSingleton<ISpeechToText, MockSpeechToText>();
+    builder.Services.AddSingleton<ITranslator, MockTranslator>();
+    builder.Services.AddSingleton<ITextToSpeech, MockTextToSpeech>();
+}
+if (offline.Enabled)
+{
+    builder.Services.AddSingleton(Options.Create(offline));
+    builder.Services.AddSingleton(TimeProvider.System);
+    builder.Services.AddSingleton<OnlineGate>();
+    builder.Services.AddHttpClient<IOfflineSpeech, OfflineClient>(c => c.Timeout = TimeSpan.FromSeconds(offline.TimeoutSeconds));
+    builder.Services.AddSingleton<IPhraseBook>(sp =>
+    {
+        var log = sp.GetRequiredService<ILogger<PhraseBook>>();
+        IPhraseBook book;
+        if (!File.Exists(offline.PhraseDb))
+        {
+            log.LogWarning("Khong thay DB cau {Path} -> bo qua buoc tra DB", offline.PhraseDb);
+            book = new EmptyPhraseBook();
+        }
+        else
+        {
+            try
+            {
+                var main = new PhraseBook(offline.PhraseDb, offline.MatchThreshold);
+                log.LogInformation("DB cau: {Count} cap tu {Path}", main.Count, offline.PhraseDb);
+                book = main;
+            }
+            catch (Exception ex)
+            {
+                log.LogWarning("DB cau {Path} hong ({Message}) -> bo qua buoc tra DB", offline.PhraseDb, ex.Message);
+                book = new EmptyPhraseBook();
+            }
+        }
+        return book;
+    });
+    builder.Services.AddSingleton(sp =>
+    {
+        IPhraseBook? learned = null;
+        if (historyDb is not null)
+        {
+            try
+            {
+                learned = new PhraseBook(historyDb.Path, offline.MatchThreshold);
+            }
+            catch (Exception ex)
+            {
+                sp.GetRequiredService<ILogger<PhraseBook>>().LogWarning("Khong doc duoc cau da hoc ({Message})", ex.Message);
+            }
+        }
+        return new HybridSpeechTranslator(
+            sp.GetRequiredService<IOfflineSpeech>(),
+            sp.GetRequiredService<IPhraseBook>(),
+            gemini.Enabled ? sp.GetRequiredService<GeminiSpeechTranslator>() : null,
+            gemini.Enabled ? sp.GetRequiredService<GeminiSpeechTranslator>() : null,
+            sp.GetRequiredService<OnlineGate>(),
+            sp.GetRequiredService<IOptions<OfflineOptions>>(),
+            sp.GetRequiredService<ILogger<HybridSpeechTranslator>>(),
+            learned);
+    });
+    builder.Services.AddSingleton<ISpeechToText>(sp => sp.GetRequiredService<HybridSpeechTranslator>());
+    builder.Services.AddSingleton<ITranslator>(sp => sp.GetRequiredService<HybridSpeechTranslator>());
+    builder.Services.AddSingleton<ITextToSpeech>(sp => new HybridTextToSpeech(
+        gemini.Enabled ? sp.GetRequiredService<GeminiTextToSpeech>() : null,
+        sp.GetRequiredService<IOfflineSpeech>(),
+        sp.GetRequiredService<OnlineGate>(),
+        sp.GetRequiredService<IOptions<OfflineOptions>>(),
+        sp.GetRequiredService<ILogger<HybridTextToSpeech>>()));
+}
+builder.Services.AddSingleton<TranslationPipeline>();
+builder.Services.AddSingleton<IRobotStore, InMemoryRobotStore>();
+builder.Services.AddSingleton<INotifier, NullNotifier>();
+builder.Services.AddSingleton<RobotSocketHandler>();
+
+var app = builder.Build();
+app.UseWebSockets(new WebSocketOptions
+{
+    KeepAliveInterval = TimeSpan.FromSeconds(10),
+    KeepAliveTimeout = TimeSpan.FromSeconds(30),
+});
+app.MapGet("/health", () => Results.Json(new { ok = true }));
+app.Map("/ws/robot", (HttpContext ctx, RobotSocketHandler handler) => handler.HandleAsync(ctx));
+app.Run();
+
+public partial class Program;

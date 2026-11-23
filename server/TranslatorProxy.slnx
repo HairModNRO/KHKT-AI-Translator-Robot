@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TranslatorProxy/TranslatorProxy.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TranslatorProxy.Tests/TranslatorProxy.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/FakeRobot/FakeRobot.csproj" />
+  </Folder>
+</Solution>

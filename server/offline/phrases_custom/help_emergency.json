@@ -1,0 +1,2292 @@
+[
+ {
+  "topic": "help_emergency",
+  "vi": "Giúp tôi với!",
+  "en": "Help me!"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cứu tôi với!",
+  "en": "Save me!"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Làm ơn giúp tôi.",
+  "en": "Please help me."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi cần giúp đỡ.",
+  "en": "I need help."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thể giúp tôi không?",
+  "en": "Can you help me?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Có ai nói tiếng Anh không?",
+  "en": "Does anyone speak English?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ở đây có ai nói được tiếng Anh không?",
+  "en": "Does anyone here speak English?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi không nói được tiếng Việt.",
+  "en": "I cannot speak Vietnamese."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi chỉ biết một ít tiếng Việt.",
+  "en": "I only know a little Vietnamese."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi không hiểu.",
+  "en": "I do not understand."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi không hiểu bạn nói gì.",
+  "en": "I do not understand what you say."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi hiểu rồi.",
+  "en": "I understand now."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn nói gì vậy?",
+  "en": "What did you say?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Xin nói chậm lại.",
+  "en": "Please speak more slowly."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Nói chậm lại một chút được không?",
+  "en": "Can you speak a bit more slowly?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Nói to lên một chút được không?",
+  "en": "Can you speak a bit louder?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Xin nhắc lại.",
+  "en": "Please repeat that."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn nhắc lại được không?",
+  "en": "Can you repeat that?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Nói lại lần nữa giúp tôi nhé.",
+  "en": "Please say it once more."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi nghe không rõ.",
+  "en": "I cannot hear clearly."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ở đây ồn quá, tôi nghe không rõ.",
+  "en": "It is so noisy here, I cannot hear."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn viết ra giấy được không?",
+  "en": "Can you write it on paper?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn chỉ cho tôi được không?",
+  "en": "Can you show me?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chỉ giúp tôi trên bản đồ nhé.",
+  "en": "Show me on the map, please."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cái đó có nghĩa là gì?",
+  "en": "What does that mean?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Từ đó có nghĩa là gì?",
+  "en": "What does that word mean?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn nói tiếng Anh được không?",
+  "en": "Can you speak English?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi đang dùng máy dịch.",
+  "en": "I am using a translator."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đây là máy dịch.",
+  "en": "This is a translator."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Máy dịch có thể dịch sai.",
+  "en": "The translator may make mistakes."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Máy dịch dịch sai rồi.",
+  "en": "The translator got it wrong."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi không có ý đó.",
+  "en": "That is not what I meant."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ý tôi là thế này.",
+  "en": "What I mean is this."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Để tôi nói lại.",
+  "en": "Let me say it again."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Có thể có sự hiểu lầm.",
+  "en": "There may be a misunderstanding."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Xin lỗi, đó là hiểu lầm.",
+  "en": "Sorry, that was a misunderstanding."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị lạc đường.",
+  "en": "I am lost."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị lạc rồi.",
+  "en": "I am lost now."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi lạc mất bạn của tôi.",
+  "en": "I lost my friend."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Con tôi bị lạc.",
+  "en": "My child is lost."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thấy một đứa bé không?",
+  "en": "Have you seen a small child?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đứa bé mặc áo màu đỏ.",
+  "en": "The child is wearing a red shirt."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi đang tìm chồng tôi.",
+  "en": "I am looking for my husband."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi đang tìm vợ tôi.",
+  "en": "I am looking for my wife."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị mất ví.",
+  "en": "I lost my wallet."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ví của tôi bị mất cắp.",
+  "en": "My wallet was stolen."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Có người lấy cắp ví của tôi.",
+  "en": "Someone stole my wallet."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị móc túi.",
+  "en": "I was pickpocketed."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị cướp.",
+  "en": "I was robbed."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Điện thoại của tôi bị mất.",
+  "en": "My phone is lost."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Điện thoại của tôi bị rơi mất.",
+  "en": "I dropped my phone and lost it."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Hộ chiếu của tôi bị mất.",
+  "en": "My passport is lost."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi để quên túi ở đây.",
+  "en": "I left my bag here."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Có ai nhặt được túi của tôi không?",
+  "en": "Has anyone found my bag?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Có ai thấy ví của tôi không?",
+  "en": "Has anyone seen my wallet?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi để quên điện thoại ở quán.",
+  "en": "I left my phone at the shop."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi làm mất chìa khóa.",
+  "en": "I lost my keys."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Xin gọi cảnh sát giúp tôi.",
+  "en": "Please call the police for me."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Gọi công an giúp tôi.",
+  "en": "Call the police for me."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đồn công an gần nhất ở đâu?",
+  "en": "Where is the nearest police station?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi muốn báo mất đồ.",
+  "en": "I want to report lost property."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi muốn trình báo.",
+  "en": "I want to make a report."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi cần gặp cảnh sát.",
+  "en": "I need to see the police."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi cần liên lạc với đại sứ quán.",
+  "en": "I need to contact my embassy."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đại sứ quán ở đâu?",
+  "en": "Where is the embassy?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Gọi xe cứu thương!",
+  "en": "Call an ambulance!"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Gọi xe cứu thương giúp tôi.",
+  "en": "Call an ambulance for me, please."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Gọi bác sĩ ngay.",
+  "en": "Call a doctor now."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cần bác sĩ gấp.",
+  "en": "We need a doctor urgently."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Có bác sĩ nào ở đây không?",
+  "en": "Is there a doctor here?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Có người bị thương.",
+  "en": "Someone is hurt."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Có người ngất xỉu.",
+  "en": "Someone has fainted."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Có người bị ngã.",
+  "en": "Someone fell down."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Có tai nạn.",
+  "en": "There has been an accident."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Có cháy!",
+  "en": "Fire!"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Có cháy, chạy đi!",
+  "en": "Fire, run!"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cẩn thận!",
+  "en": "Be careful!"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Nguy hiểm!",
+  "en": "Danger!"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Dừng lại!",
+  "en": "Stop!"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đi ra chỗ khác!",
+  "en": "Go away!"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đừng chạm vào tôi.",
+  "en": "Do not touch me."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bắt trộm!",
+  "en": "Stop the thief!"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tên trộm chạy hướng đó.",
+  "en": "The thief ran that way."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị ốm.",
+  "en": "I am sick."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi thấy không khỏe.",
+  "en": "I do not feel well."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi thấy chóng mặt.",
+  "en": "I feel dizzy."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi thấy buồn nôn.",
+  "en": "I feel nauseous."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị sốt.",
+  "en": "I have a fever."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị cảm.",
+  "en": "I have a cold."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị ho.",
+  "en": "I have a cough."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị tiêu chảy.",
+  "en": "I have diarrhea."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị ngộ độc thực phẩm.",
+  "en": "I have food poisoning."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị dị ứng.",
+  "en": "I have an allergy."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị dị ứng với hải sản.",
+  "en": "I am allergic to seafood."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị dị ứng với đậu phộng.",
+  "en": "I am allergic to peanuts."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị say nắng.",
+  "en": "I have heatstroke."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị muỗi đốt.",
+  "en": "I was bitten by mosquitoes."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị chó cắn.",
+  "en": "I was bitten by a dog."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị ong đốt.",
+  "en": "I was stung by a bee."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị bỏng.",
+  "en": "I have a burn."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị đau tim.",
+  "en": "I am having a heart problem."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị tiểu đường.",
+  "en": "I have diabetes."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị cao huyết áp.",
+  "en": "I have high blood pressure."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị hen suyễn.",
+  "en": "I have asthma."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi đang mang thai.",
+  "en": "I am pregnant."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị chảy máu.",
+  "en": "I am bleeding."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị trật chân.",
+  "en": "I twisted my ankle."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị gãy tay.",
+  "en": "I broke my arm."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị ngã xe.",
+  "en": "I fell off my motorbike."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi khó thở.",
+  "en": "I have trouble breathing."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi không thở được.",
+  "en": "I cannot breathe."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị đau lắm.",
+  "en": "I am in a lot of pain."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đau ở đây.",
+  "en": "It hurts here."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chỗ này đau lắm.",
+  "en": "This place hurts a lot."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Nó đau từ hôm qua.",
+  "en": "It has hurt since yesterday."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi cần uống thuốc.",
+  "en": "I need to take medicine."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi cần mua thuốc.",
+  "en": "I need to buy medicine."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Hiệu thuốc gần nhất ở đâu?",
+  "en": "Where is the nearest pharmacy?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Nhà thuốc có mở cửa không?",
+  "en": "Is the pharmacy open?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thuốc đau đầu không?",
+  "en": "Do you have headache medicine?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thuốc đau bụng không?",
+  "en": "Do you have stomach medicine?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thuốc cảm không?",
+  "en": "Do you have cold medicine?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thuốc hạ sốt không?",
+  "en": "Do you have fever medicine?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thuốc chống muỗi không?",
+  "en": "Do you have mosquito repellent?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thuốc say xe không?",
+  "en": "Do you have motion sickness pills?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thuốc dị ứng không?",
+  "en": "Do you have allergy medicine?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có băng cá nhân không?",
+  "en": "Do you have a plaster?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có kem chống nắng không?",
+  "en": "Do you have sunscreen?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Thuốc này uống thế nào?",
+  "en": "How do I take this medicine?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Uống mấy lần một ngày?",
+  "en": "How many times a day?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Mỗi lần uống mấy viên?",
+  "en": "How many pills each time?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Uống sau khi ăn.",
+  "en": "Take after eating."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Uống trước khi ăn.",
+  "en": "Take before eating."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Uống ngày hai lần.",
+  "en": "Take twice a day."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Uống ngày ba lần.",
+  "en": "Take three times a day."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Thuốc này có tác dụng phụ không?",
+  "en": "Does this medicine have side effects?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi cần đi bệnh viện.",
+  "en": "I need to go to the hospital."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bệnh viện gần nhất ở đâu?",
+  "en": "Where is the nearest hospital?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đưa tôi đến bệnh viện.",
+  "en": "Take me to the hospital."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Phòng khám ở đâu?",
+  "en": "Where is the clinic?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi muốn khám bác sĩ.",
+  "en": "I want to see a doctor."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi muốn gặp bác sĩ nói tiếng Anh.",
+  "en": "I want an English-speaking doctor."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi có bảo hiểm du lịch.",
+  "en": "I have travel insurance."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi có thể trả bằng thẻ không?",
+  "en": "Can I pay by card?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Nhà vệ sinh ở đâu vậy?",
+  "en": "Where is the restroom?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cho tôi hỏi nhà vệ sinh ở đâu.",
+  "en": "Excuse me, where is the toilet?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Nhà vệ sinh có miễn phí không?",
+  "en": "Is the toilet free?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi có thể dùng nhà vệ sinh không?",
+  "en": "May I use the toilet?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Nhà vệ sinh hết giấy rồi.",
+  "en": "The toilet is out of paper."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi cần dùng điện thoại.",
+  "en": "I need to use a phone."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cho tôi mượn điện thoại được không?",
+  "en": "Can I borrow your phone?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi cần gọi điện thoại.",
+  "en": "I need to make a phone call."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Điện thoại của tôi hết pin.",
+  "en": "My phone is out of battery."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cho tôi sạc điện thoại được không?",
+  "en": "Can I charge my phone?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ở đây có wifi không?",
+  "en": "Is there wifi here?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi không có sóng điện thoại.",
+  "en": "I have no phone signal."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Số khẩn cấp là số nào?",
+  "en": "What is the emergency number?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Số công an là một một ba.",
+  "en": "The police number is one one three."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Số cứu hỏa là một một bốn.",
+  "en": "The fire number is one one four."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Số cấp cứu là một một năm.",
+  "en": "The ambulance number is one one five."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi cần phiên dịch viên.",
+  "en": "I need an interpreter."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi cần người dịch.",
+  "en": "I need someone to translate."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi cần chỗ nghỉ ngơi.",
+  "en": "I need a place to rest."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cho tôi ngồi nghỉ một chút.",
+  "en": "Let me sit and rest a moment."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cho tôi xin ly nước.",
+  "en": "May I have a glass of water?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi muốn ngồi xuống.",
+  "en": "I want to sit down."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi không sao, cảm ơn.",
+  "en": "I am fine, thank you."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi ổn, đừng lo.",
+  "en": "I am okay, do not worry."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có sao không?",
+  "en": "Are you okay?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có bị thương không?",
+  "en": "Are you hurt?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có cần giúp không?",
+  "en": "Do you need help?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn bị sao vậy?",
+  "en": "What is wrong with you?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn đau ở đâu?",
+  "en": "Where does it hurt?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn bị đau bao lâu rồi?",
+  "en": "How long have you been in pain?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đừng lo, có tôi đây.",
+  "en": "Do not worry, I am here."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ngồi đây nghỉ một chút đi.",
+  "en": "Sit here and rest a while."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi gọi giúp bạn nhé.",
+  "en": "I will call for you."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi sẽ đưa bạn đi bệnh viện.",
+  "en": "I will take you to the hospital."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có dị ứng gì không?",
+  "en": "Do you have any allergies?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có đang dùng thuốc gì không?",
+  "en": "Are you taking any medicine?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bình tĩnh nào.",
+  "en": "Calm down."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đây là số điện thoại của tôi.",
+  "en": "This is my phone number."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đây là địa chỉ khách sạn của tôi.",
+  "en": "This is my hotel address."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi ở khách sạn gần đây.",
+  "en": "I am staying at a hotel nearby."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Làm ơn đưa tôi về khách sạn.",
+  "en": "Please take me back to the hotel."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị đau đầu.",
+  "en": "My head hurts."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi đau đầu lắm.",
+  "en": "My head hurts a lot."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đau đầu từ sáng.",
+  "en": "My head has hurt since morning."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh bị đau đầu à?",
+  "en": "Does your head hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị bị đau đầu à?",
+  "en": "Does your head hurt, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em bị đau đầu à?",
+  "en": "Does your head hurt?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn bị đau đầu à?",
+  "en": "Does your head hurt, my friend?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô bị đau đầu à?",
+  "en": "Does your head hurt, miss?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú bị đau đầu à?",
+  "en": "Does your head hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị đau bụng.",
+  "en": "My stomach hurts."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi đau bụng lắm.",
+  "en": "My stomach hurts a lot."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đau bụng từ sáng.",
+  "en": "My stomach has hurt since morning."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh bị đau bụng à?",
+  "en": "Does your stomach hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị bị đau bụng à?",
+  "en": "Does your stomach hurt, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em bị đau bụng à?",
+  "en": "Does your stomach hurt?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn bị đau bụng à?",
+  "en": "Does your stomach hurt, my friend?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô bị đau bụng à?",
+  "en": "Does your stomach hurt, miss?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú bị đau bụng à?",
+  "en": "Does your stomach hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị đau họng.",
+  "en": "My throat hurts."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi đau họng lắm.",
+  "en": "My throat hurts a lot."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đau họng từ sáng.",
+  "en": "My throat has hurt since morning."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh bị đau họng à?",
+  "en": "Does your throat hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị bị đau họng à?",
+  "en": "Does your throat hurt, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em bị đau họng à?",
+  "en": "Does your throat hurt?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn bị đau họng à?",
+  "en": "Does your throat hurt, my friend?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô bị đau họng à?",
+  "en": "Does your throat hurt, miss?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú bị đau họng à?",
+  "en": "Does your throat hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị đau răng.",
+  "en": "My tooth hurts."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi đau răng lắm.",
+  "en": "My tooth hurts a lot."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đau răng từ sáng.",
+  "en": "My tooth has hurt since morning."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh bị đau răng à?",
+  "en": "Does your tooth hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị bị đau răng à?",
+  "en": "Does your tooth hurt, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em bị đau răng à?",
+  "en": "Does your tooth hurt?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn bị đau răng à?",
+  "en": "Does your tooth hurt, my friend?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô bị đau răng à?",
+  "en": "Does your tooth hurt, miss?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú bị đau răng à?",
+  "en": "Does your tooth hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị đau lưng.",
+  "en": "My back hurts."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi đau lưng lắm.",
+  "en": "My back hurts a lot."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đau lưng từ sáng.",
+  "en": "My back has hurt since morning."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh bị đau lưng à?",
+  "en": "Does your back hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị bị đau lưng à?",
+  "en": "Does your back hurt, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em bị đau lưng à?",
+  "en": "Does your back hurt?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn bị đau lưng à?",
+  "en": "Does your back hurt, my friend?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô bị đau lưng à?",
+  "en": "Does your back hurt, miss?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú bị đau lưng à?",
+  "en": "Does your back hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị đau chân.",
+  "en": "My leg hurts."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi đau chân lắm.",
+  "en": "My leg hurts a lot."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đau chân từ sáng.",
+  "en": "My leg has hurt since morning."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh bị đau chân à?",
+  "en": "Does your leg hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị bị đau chân à?",
+  "en": "Does your leg hurt, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em bị đau chân à?",
+  "en": "Does your leg hurt?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn bị đau chân à?",
+  "en": "Does your leg hurt, my friend?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô bị đau chân à?",
+  "en": "Does your leg hurt, miss?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú bị đau chân à?",
+  "en": "Does your leg hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị đau tay.",
+  "en": "My arm hurts."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi đau tay lắm.",
+  "en": "My arm hurts a lot."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đau tay từ sáng.",
+  "en": "My arm has hurt since morning."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh bị đau tay à?",
+  "en": "Does your arm hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị bị đau tay à?",
+  "en": "Does your arm hurt, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em bị đau tay à?",
+  "en": "Does your arm hurt?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn bị đau tay à?",
+  "en": "Does your arm hurt, my friend?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô bị đau tay à?",
+  "en": "Does your arm hurt, miss?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú bị đau tay à?",
+  "en": "Does your arm hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị đau mắt.",
+  "en": "My eye hurts."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi đau mắt lắm.",
+  "en": "My eye hurts a lot."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đau mắt từ sáng.",
+  "en": "My eye has hurt since morning."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh bị đau mắt à?",
+  "en": "Does your eye hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị bị đau mắt à?",
+  "en": "Does your eye hurt, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em bị đau mắt à?",
+  "en": "Does your eye hurt?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn bị đau mắt à?",
+  "en": "Does your eye hurt, my friend?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô bị đau mắt à?",
+  "en": "Does your eye hurt, miss?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú bị đau mắt à?",
+  "en": "Does your eye hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị đau tai.",
+  "en": "My ear hurts."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi đau tai lắm.",
+  "en": "My ear hurts a lot."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đau tai từ sáng.",
+  "en": "My ear has hurt since morning."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh bị đau tai à?",
+  "en": "Does your ear hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị bị đau tai à?",
+  "en": "Does your ear hurt, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em bị đau tai à?",
+  "en": "Does your ear hurt?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn bị đau tai à?",
+  "en": "Does your ear hurt, my friend?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô bị đau tai à?",
+  "en": "Does your ear hurt, miss?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú bị đau tai à?",
+  "en": "Does your ear hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị đau ngực.",
+  "en": "My chest hurts."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi đau ngực lắm.",
+  "en": "My chest hurts a lot."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đau ngực từ sáng.",
+  "en": "My chest has hurt since morning."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh bị đau ngực à?",
+  "en": "Does your chest hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị bị đau ngực à?",
+  "en": "Does your chest hurt, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em bị đau ngực à?",
+  "en": "Does your chest hurt?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn bị đau ngực à?",
+  "en": "Does your chest hurt, my friend?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô bị đau ngực à?",
+  "en": "Does your chest hurt, miss?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú bị đau ngực à?",
+  "en": "Does your chest hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị đau cổ.",
+  "en": "My neck hurts."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi đau cổ lắm.",
+  "en": "My neck hurts a lot."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đau cổ từ sáng.",
+  "en": "My neck has hurt since morning."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh bị đau cổ à?",
+  "en": "Does your neck hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị bị đau cổ à?",
+  "en": "Does your neck hurt, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em bị đau cổ à?",
+  "en": "Does your neck hurt?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn bị đau cổ à?",
+  "en": "Does your neck hurt, my friend?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô bị đau cổ à?",
+  "en": "Does your neck hurt, miss?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú bị đau cổ à?",
+  "en": "Does your neck hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị đau vai.",
+  "en": "My shoulder hurts."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi đau vai lắm.",
+  "en": "My shoulder hurts a lot."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đau vai từ sáng.",
+  "en": "My shoulder has hurt since morning."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh bị đau vai à?",
+  "en": "Does your shoulder hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị bị đau vai à?",
+  "en": "Does your shoulder hurt, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em bị đau vai à?",
+  "en": "Does your shoulder hurt?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn bị đau vai à?",
+  "en": "Does your shoulder hurt, my friend?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô bị đau vai à?",
+  "en": "Does your shoulder hurt, miss?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú bị đau vai à?",
+  "en": "Does your shoulder hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị đau đầu gối.",
+  "en": "My knee hurts."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi đau đầu gối lắm.",
+  "en": "My knee hurts a lot."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đau đầu gối từ sáng.",
+  "en": "My knee has hurt since morning."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh bị đau đầu gối à?",
+  "en": "Does your knee hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị bị đau đầu gối à?",
+  "en": "Does your knee hurt, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em bị đau đầu gối à?",
+  "en": "Does your knee hurt?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn bị đau đầu gối à?",
+  "en": "Does your knee hurt, my friend?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô bị đau đầu gối à?",
+  "en": "Does your knee hurt, miss?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú bị đau đầu gối à?",
+  "en": "Does your knee hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị đau bàn chân.",
+  "en": "My foot hurts."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi đau bàn chân lắm.",
+  "en": "My foot hurts a lot."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đau bàn chân từ sáng.",
+  "en": "My foot has hurt since morning."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh bị đau bàn chân à?",
+  "en": "Does your foot hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị bị đau bàn chân à?",
+  "en": "Does your foot hurt, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em bị đau bàn chân à?",
+  "en": "Does your foot hurt?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn bị đau bàn chân à?",
+  "en": "Does your foot hurt, my friend?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô bị đau bàn chân à?",
+  "en": "Does your foot hurt, miss?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú bị đau bàn chân à?",
+  "en": "Does your foot hurt, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi làm rơi ví.",
+  "en": "I dropped my wallet."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ai thấy ví của tôi không?",
+  "en": "Has anyone seen my wallet?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thấy ví của tôi không?",
+  "en": "Did you see my wallet?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị mất hộ chiếu.",
+  "en": "I lost my passport."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi làm rơi hộ chiếu.",
+  "en": "I dropped my passport."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ai thấy hộ chiếu của tôi không?",
+  "en": "Has anyone seen my passport?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thấy hộ chiếu của tôi không?",
+  "en": "Did you see my passport?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Hộ chiếu của tôi bị mất cắp.",
+  "en": "My passport was stolen."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị mất điện thoại.",
+  "en": "I lost my phone."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi làm rơi điện thoại.",
+  "en": "I dropped my phone."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ai thấy điện thoại của tôi không?",
+  "en": "Has anyone seen my phone?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thấy điện thoại của tôi không?",
+  "en": "Did you see my phone?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Điện thoại của tôi bị mất cắp.",
+  "en": "My phone was stolen."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị mất chìa khóa.",
+  "en": "I lost my keys."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi làm rơi chìa khóa.",
+  "en": "I dropped my keys."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ai thấy chìa khóa của tôi không?",
+  "en": "Has anyone seen my keys?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thấy chìa khóa của tôi không?",
+  "en": "Did you see my keys?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chìa khóa của tôi bị mất cắp.",
+  "en": "My keys were stolen."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị mất túi xách.",
+  "en": "I lost my handbag."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi làm rơi túi xách.",
+  "en": "I dropped my handbag."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ai thấy túi xách của tôi không?",
+  "en": "Has anyone seen my handbag?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thấy túi xách của tôi không?",
+  "en": "Did you see my handbag?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Túi xách của tôi bị mất cắp.",
+  "en": "My handbag was stolen."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị mất ba lô.",
+  "en": "I lost my backpack."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi làm rơi ba lô.",
+  "en": "I dropped my backpack."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ai thấy ba lô của tôi không?",
+  "en": "Has anyone seen my backpack?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thấy ba lô của tôi không?",
+  "en": "Did you see my backpack?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ba lô của tôi bị mất cắp.",
+  "en": "My backpack was stolen."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị mất máy ảnh.",
+  "en": "I lost my camera."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi làm rơi máy ảnh.",
+  "en": "I dropped my camera."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ai thấy máy ảnh của tôi không?",
+  "en": "Has anyone seen my camera?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thấy máy ảnh của tôi không?",
+  "en": "Did you see my camera?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Máy ảnh của tôi bị mất cắp.",
+  "en": "My camera was stolen."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị mất kính.",
+  "en": "I lost my glasses."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi làm rơi kính.",
+  "en": "I dropped my glasses."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ai thấy kính của tôi không?",
+  "en": "Has anyone seen my glasses?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thấy kính của tôi không?",
+  "en": "Did you see my glasses?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Kính của tôi bị mất cắp.",
+  "en": "My glasses were stolen."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị mất thẻ ngân hàng.",
+  "en": "I lost my bank card."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi làm rơi thẻ ngân hàng.",
+  "en": "I dropped my bank card."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ai thấy thẻ ngân hàng của tôi không?",
+  "en": "Has anyone seen my bank card?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thấy thẻ ngân hàng của tôi không?",
+  "en": "Did you see my bank card?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Thẻ ngân hàng của tôi bị mất cắp.",
+  "en": "My bank card was stolen."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị mất vé.",
+  "en": "I lost my ticket."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi làm rơi vé.",
+  "en": "I dropped my ticket."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ai thấy vé của tôi không?",
+  "en": "Has anyone seen my ticket?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thấy vé của tôi không?",
+  "en": "Did you see my ticket?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Vé của tôi bị mất cắp.",
+  "en": "My ticket was stolen."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị mất tiền.",
+  "en": "I lost my money."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi làm rơi tiền.",
+  "en": "I dropped my money."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ai thấy tiền của tôi không?",
+  "en": "Has anyone seen my money?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thấy tiền của tôi không?",
+  "en": "Did you see my money?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tiền của tôi bị mất cắp.",
+  "en": "My money was stolen."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi bị mất đồng hồ.",
+  "en": "I lost my watch."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi làm rơi đồng hồ.",
+  "en": "I dropped my watch."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ai thấy đồng hồ của tôi không?",
+  "en": "Has anyone seen my watch?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thấy đồng hồ của tôi không?",
+  "en": "Did you see my watch?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Đồng hồ của tôi bị mất cắp.",
+  "en": "My watch was stolen."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh có thể nói chậm lại không?",
+  "en": "Can you speak slower, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh nhắc lại được không?",
+  "en": "Can you repeat that, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh giúp tôi với.",
+  "en": "Please help me, sir."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh có cần giúp gì không?",
+  "en": "Do you need any help, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh có nói tiếng Anh không?",
+  "en": "Do you speak English, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh làm ơn gọi cảnh sát.",
+  "en": "Please call the police, sir."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh có bị sao không?",
+  "en": "Are you all right, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Anh nói gì tôi không hiểu.",
+  "en": "I do not understand you, sir."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị có thể nói chậm lại không?",
+  "en": "Can you speak slower, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị nhắc lại được không?",
+  "en": "Can you repeat that, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị giúp tôi với.",
+  "en": "Please help me, ma'am."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị có cần giúp gì không?",
+  "en": "Do you need any help, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị có nói tiếng Anh không?",
+  "en": "Do you speak English, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị làm ơn gọi cảnh sát.",
+  "en": "Please call the police, ma'am."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị có bị sao không?",
+  "en": "Are you all right, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chị nói gì tôi không hiểu.",
+  "en": "I do not understand you, ma'am."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em có thể nói chậm lại không?",
+  "en": "Can you speak slower?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em nhắc lại được không?",
+  "en": "Can you repeat that?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em giúp tôi với.",
+  "en": "Please help me."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em có cần giúp gì không?",
+  "en": "Do you need any help?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em có nói tiếng Anh không?",
+  "en": "Do you speak English?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em làm ơn gọi cảnh sát.",
+  "en": "Please call the police."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em có bị sao không?",
+  "en": "Are you all right?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Em nói gì tôi không hiểu.",
+  "en": "I do not understand you."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có thể nói chậm lại không?",
+  "en": "Can you speak slower, my friend?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn giúp tôi với.",
+  "en": "Please help me, my friend."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có cần giúp gì không?",
+  "en": "Do you need any help, my friend?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có nói tiếng Anh không?",
+  "en": "Do you speak English, my friend?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn làm ơn gọi cảnh sát.",
+  "en": "Please call the police, my friend."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn có bị sao không?",
+  "en": "Are you all right, my friend?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bạn nói gì tôi không hiểu.",
+  "en": "I do not understand you, my friend."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô có thể nói chậm lại không?",
+  "en": "Can you speak slower, miss?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô nhắc lại được không?",
+  "en": "Can you repeat that, miss?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô giúp tôi với.",
+  "en": "Please help me, miss."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô có cần giúp gì không?",
+  "en": "Do you need any help, miss?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô có nói tiếng Anh không?",
+  "en": "Do you speak English, miss?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô làm ơn gọi cảnh sát.",
+  "en": "Please call the police, miss."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô có bị sao không?",
+  "en": "Are you all right, miss?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Cô nói gì tôi không hiểu.",
+  "en": "I do not understand you, miss."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú có thể nói chậm lại không?",
+  "en": "Can you speak slower, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú nhắc lại được không?",
+  "en": "Can you repeat that, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú giúp tôi với.",
+  "en": "Please help me, sir."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú có cần giúp gì không?",
+  "en": "Do you need any help, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú có nói tiếng Anh không?",
+  "en": "Do you speak English, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú làm ơn gọi cảnh sát.",
+  "en": "Please call the police, sir."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú có bị sao không?",
+  "en": "Are you all right, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Chú nói gì tôi không hiểu.",
+  "en": "I do not understand you, sir."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bác có thể nói chậm lại không?",
+  "en": "Can you speak slower, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bác nhắc lại được không?",
+  "en": "Can you repeat that, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bác giúp tôi với.",
+  "en": "Please help me, sir."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bác có cần giúp gì không?",
+  "en": "Do you need any help, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bác có nói tiếng Anh không?",
+  "en": "Do you speak English, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bác làm ơn gọi cảnh sát.",
+  "en": "Please call the police, sir."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bác có bị sao không?",
+  "en": "Are you all right, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bác nói gì tôi không hiểu.",
+  "en": "I do not understand you, sir."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ông có thể nói chậm lại không?",
+  "en": "Can you speak slower, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ông nhắc lại được không?",
+  "en": "Can you repeat that, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ông giúp tôi với.",
+  "en": "Please help me, sir."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ông có cần giúp gì không?",
+  "en": "Do you need any help, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ông có nói tiếng Anh không?",
+  "en": "Do you speak English, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ông làm ơn gọi cảnh sát.",
+  "en": "Please call the police, sir."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ông có bị sao không?",
+  "en": "Are you all right, sir?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Ông nói gì tôi không hiểu.",
+  "en": "I do not understand you, sir."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bà có thể nói chậm lại không?",
+  "en": "Can you speak slower, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bà nhắc lại được không?",
+  "en": "Can you repeat that, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bà giúp tôi với.",
+  "en": "Please help me, ma'am."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bà có cần giúp gì không?",
+  "en": "Do you need any help, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bà có nói tiếng Anh không?",
+  "en": "Do you speak English, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bà làm ơn gọi cảnh sát.",
+  "en": "Please call the police, ma'am."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bà có bị sao không?",
+  "en": "Are you all right, ma'am?"
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Bà nói gì tôi không hiểu.",
+  "en": "I do not understand you, ma'am."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi cần bác sĩ.",
+  "en": "I need a doctor."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Làm ơn gọi bác sĩ.",
+  "en": "Please call a doctor."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Gọi bác sĩ gấp giúp tôi.",
+  "en": "Call a doctor quickly, please."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi cần cảnh sát.",
+  "en": "I need the police."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Làm ơn gọi cảnh sát.",
+  "en": "Please call the police."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Gọi cảnh sát gấp giúp tôi.",
+  "en": "Call the police quickly, please."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi cần xe cứu thương.",
+  "en": "I need an ambulance."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Làm ơn gọi xe cứu thương.",
+  "en": "Please call an ambulance."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Gọi xe cứu thương gấp giúp tôi.",
+  "en": "Call an ambulance quickly, please."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi cần người giúp đỡ.",
+  "en": "I need someone to help."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Làm ơn gọi người giúp đỡ.",
+  "en": "Please call someone to help."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Gọi người giúp đỡ gấp giúp tôi.",
+  "en": "Call someone to help quickly, please."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi cần phiên dịch.",
+  "en": "I need an interpreter."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Làm ơn gọi phiên dịch.",
+  "en": "Please call an interpreter."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Gọi phiên dịch gấp giúp tôi.",
+  "en": "Call an interpreter quickly, please."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Tôi cần taxi.",
+  "en": "I need a taxi."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Làm ơn gọi taxi.",
+  "en": "Please call a taxi."
+ },
+ {
+  "topic": "help_emergency",
+  "vi": "Gọi taxi gấp giúp tôi.",
+  "en": "Call a taxi quickly, please."
+ }
+]

@@ -1,0 +1,2462 @@
+[
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn.",
+  "en": "Thank you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bạn.",
+  "en": "Thank you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn nhiều.",
+  "en": "Thanks a lot."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn rất nhiều.",
+  "en": "Thank you very much."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin cảm ơn.",
+  "en": "Many thanks."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bạn đã giúp tôi.",
+  "en": "Thank you for helping me."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn vì đã giúp đỡ.",
+  "en": "Thanks for your help."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn vì đã chờ tôi.",
+  "en": "Thank you for waiting for me."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bạn đã chỉ đường.",
+  "en": "Thank you for showing me the way."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bạn đã giải thích.",
+  "en": "Thank you for explaining."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bạn đã tiếp đón.",
+  "en": "Thank you for welcoming us."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bạn đã nhiệt tình.",
+  "en": "Thank you for being so helpful."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn vì bữa ăn ngon.",
+  "en": "Thank you for the delicious meal."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn vì món quà.",
+  "en": "Thank you for the gift."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn vì lời khuyên.",
+  "en": "Thanks for the advice."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn vì đã mời tôi.",
+  "en": "Thank you for inviting me."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bạn rất nhiều vì tất cả.",
+  "en": "Thank you so much for everything."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi rất biết ơn.",
+  "en": "I am very grateful."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi rất biết ơn sự giúp đỡ của bạn.",
+  "en": "I am very grateful for your help."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Thật tốt quá, cảm ơn bạn.",
+  "en": "That is wonderful, thank you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn, tôi rất hài lòng.",
+  "en": "Thank you, I am very satisfied."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn, không cần đâu.",
+  "en": "No thank you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Không, cảm ơn.",
+  "en": "No, thank you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn, tôi đủ rồi.",
+  "en": "Thank you, I have enough."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn, tôi no rồi.",
+  "en": "Thank you, I am full."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn, tôi chỉ xem thôi.",
+  "en": "Thank you, I am just looking."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn, để lần sau nhé.",
+  "en": "Thanks, maybe next time."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Vâng, cảm ơn.",
+  "en": "Yes, thank you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Vâng, xin cảm ơn.",
+  "en": "Yes, please."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Không có gì.",
+  "en": "You are welcome."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Không có chi.",
+  "en": "Not at all."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Không có gì đâu.",
+  "en": "It is nothing."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Đừng khách sáo.",
+  "en": "Do not mention it."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Đừng khách sáo nhé.",
+  "en": "Please, do not be formal."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Rất vui được giúp bạn.",
+  "en": "Happy to help you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Rất hân hạnh được phục vụ bạn.",
+  "en": "It is a pleasure to serve you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Đó là niềm vinh dự của tôi.",
+  "en": "It is my honor."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Việc nhỏ thôi mà.",
+  "en": "It is just a small thing."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chuyện nhỏ thôi.",
+  "en": "It is nothing big."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Không sao đâu.",
+  "en": "It is okay."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Không sao cả.",
+  "en": "No problem at all."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Không vấn đề gì.",
+  "en": "No problem."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Đừng lo.",
+  "en": "Do not worry."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Đừng bận tâm.",
+  "en": "Never mind."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi.",
+  "en": "Sorry."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi nhé.",
+  "en": "Sorry about that."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi xin lỗi.",
+  "en": "I am sorry."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi xin lỗi bạn.",
+  "en": "I apologize to you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Thành thật xin lỗi.",
+  "en": "I sincerely apologize."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi vì đã làm phiền.",
+  "en": "Sorry for bothering you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi vì đã làm phiền bạn.",
+  "en": "Sorry to trouble you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi vì tôi đến muộn.",
+  "en": "Sorry for being late."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi vì để bạn đợi lâu.",
+  "en": "Sorry for keeping you waiting."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, tôi không cố ý.",
+  "en": "Sorry, I did not mean to."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, đó là lỗi của tôi.",
+  "en": "Sorry, that was my fault."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, tôi nhầm rồi.",
+  "en": "Sorry, I made a mistake."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, tôi không biết.",
+  "en": "Sorry, I do not know."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, tôi không nghe rõ.",
+  "en": "Sorry, I did not hear clearly."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, tôi chưa hiểu.",
+  "en": "Sorry, I do not understand yet."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, tôi không có tiền lẻ.",
+  "en": "Sorry, I have no small change."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, hết hàng rồi.",
+  "en": "Sorry, it is sold out."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, chúng tôi không bán cái đó.",
+  "en": "Sorry, we do not sell that."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, chúng tôi sắp đóng cửa.",
+  "en": "Sorry, we are about to close."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, tôi đang bận.",
+  "en": "Sorry, I am busy right now."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, tôi phải đi bây giờ.",
+  "en": "Sorry, I have to go now."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, tôi không thể giúp được.",
+  "en": "Sorry, I cannot help."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, tôi không nói được tiếng Việt.",
+  "en": "Sorry, I cannot speak Vietnamese."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, tôi làm đổ rồi.",
+  "en": "Sorry, I spilled it."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, tôi làm hỏng rồi.",
+  "en": "Sorry, I broke it."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi sẽ đền cho bạn.",
+  "en": "I will pay you for it."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi đã làm bạn thất vọng.",
+  "en": "Sorry to disappoint you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi xin lỗi vì sự bất tiện.",
+  "en": "I apologize for the inconvenience."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin thứ lỗi.",
+  "en": "Please forgive me."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mong bạn thông cảm.",
+  "en": "Please understand."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn thông cảm cho tôi nhé.",
+  "en": "Please bear with me."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bạn đã thông cảm.",
+  "en": "Thank you for understanding."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, cho tôi hỏi.",
+  "en": "Excuse me, may I ask?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, cho tôi qua.",
+  "en": "Excuse me, let me through."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, cho tôi đi qua một chút.",
+  "en": "Excuse me, let me pass."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin phép nhé.",
+  "en": "With your permission."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cho tôi xin phép.",
+  "en": "May I have your permission?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin phép bạn, tôi đi trước.",
+  "en": "Excuse me, I will go ahead."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi xin phép ra ngoài một chút.",
+  "en": "Excuse me, I am stepping out a moment."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, tôi có thể ngồi đây không?",
+  "en": "Excuse me, may I sit here?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, chỗ này có người ngồi chưa?",
+  "en": "Excuse me, is this seat taken?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, bạn có thể nhường đường không?",
+  "en": "Excuse me, could you make way?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi, tôi nghe điện thoại một chút.",
+  "en": "Excuse me, I need to take a call."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn.",
+  "en": "Please."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn cho tôi.",
+  "en": "Please give me."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn chờ một chút.",
+  "en": "Please wait a moment."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn đợi tôi một chút.",
+  "en": "Please wait for me a moment."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn cho tôi xem.",
+  "en": "Please let me see."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn nhắc lại.",
+  "en": "Please say that again."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn nói chậm lại.",
+  "en": "Please speak slowly."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn chỉ giúp tôi.",
+  "en": "Please show me."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn mang giúp tôi.",
+  "en": "Please bring it for me."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn đưa tôi cái đó.",
+  "en": "Please hand me that."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn mở cửa giúp tôi.",
+  "en": "Please open the door for me."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn đóng cửa lại.",
+  "en": "Please close the door."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn tính tiền giúp tôi.",
+  "en": "Please give me the bill."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn cho tôi mượn.",
+  "en": "Please lend me."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin vui lòng chờ.",
+  "en": "Please wait."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin vui lòng đợi một chút.",
+  "en": "Please wait a moment."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin hãy giúp tôi.",
+  "en": "Please help me."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin hãy đợi ở đây.",
+  "en": "Please wait here."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin hãy cẩn thận.",
+  "en": "Please be careful."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin mời vào.",
+  "en": "Please come in."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin mời ngồi.",
+  "en": "Please have a seat."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin mời ngồi xuống.",
+  "en": "Please sit down."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời bạn vào.",
+  "en": "Please come in."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời bạn xem.",
+  "en": "Please have a look."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời bạn thử.",
+  "en": "Please try it."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời bạn dùng thử.",
+  "en": "Please have a taste."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời bạn ăn.",
+  "en": "Please eat."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời bạn dùng bữa.",
+  "en": "Please enjoy your meal."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời bạn đi trước.",
+  "en": "After you, please."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời bạn lại đây.",
+  "en": "Please come over here."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời bạn đi lối này.",
+  "en": "Please come this way."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời bạn chọn.",
+  "en": "Please choose."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời xem hàng.",
+  "en": "Please look at the goods."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời bạn ghé quầy tôi.",
+  "en": "Please visit my stall."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chờ một chút nhé.",
+  "en": "Wait a moment, please."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Đợi một chút nhé.",
+  "en": "Hold on a moment."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Đợi tôi một lát.",
+  "en": "Wait for me a little while."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chờ tôi một lát nhé.",
+  "en": "Wait for me a moment."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Một lát nữa tôi quay lại.",
+  "en": "I will be back in a moment."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chờ tôi hai phút nhé.",
+  "en": "Wait two minutes for me."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Một chút thôi.",
+  "en": "Just a moment."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Một giây thôi.",
+  "en": "Just a second."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Sắp xong rồi, đợi chút.",
+  "en": "Nearly done, one moment."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi sẽ quay lại ngay.",
+  "en": "I will be right back."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Để tôi xem nào.",
+  "en": "Let me see."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Để tôi kiểm tra.",
+  "en": "Let me check."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Để tôi nghĩ một chút.",
+  "en": "Let me think a moment."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Để tôi hỏi giúp bạn.",
+  "en": "Let me ask for you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Để tôi giúp bạn.",
+  "en": "Let me help you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Để tôi mang cho bạn.",
+  "en": "Let me bring it to you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Để tôi gói lại cho bạn.",
+  "en": "Let me wrap it up for you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn cứ tự nhiên.",
+  "en": "Make yourself at home."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn cứ xem thoải mái.",
+  "en": "Feel free to look around."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cứ tự nhiên nhé.",
+  "en": "Please feel free."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Đừng ngại nhé.",
+  "en": "Do not be shy."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chào mừng bạn đến chợ của chúng tôi.",
+  "en": "Welcome to our market."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc bạn một ngày tốt lành.",
+  "en": "Have a nice day."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc bạn buổi tối vui vẻ.",
+  "en": "Have a pleasant evening."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc bạn ngủ ngon.",
+  "en": "Sleep well."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc bạn may mắn.",
+  "en": "Good luck."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc bạn sức khỏe.",
+  "en": "Wishing you good health."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc bạn thượng lộ bình an.",
+  "en": "Have a safe journey."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc bạn nghỉ ngơi thoải mái.",
+  "en": "Have a good rest."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc mừng bạn.",
+  "en": "Congratulations."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc mừng sinh nhật bạn.",
+  "en": "Happy birthday to you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn, bạn cũng vậy nhé.",
+  "en": "Thanks, you too."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cũng chúc bạn như vậy.",
+  "en": "The same to you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn thật tốt bụng.",
+  "en": "You are so kind."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn thật chu đáo.",
+  "en": "You are so thoughtful."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn thật lịch sự.",
+  "en": "You are so polite."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn thật hào phóng.",
+  "en": "You are so generous."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bạn đã quan tâm.",
+  "en": "Thank you for your concern."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn lời khen của bạn.",
+  "en": "Thank you for the compliment."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn quý khách đã ghé thăm.",
+  "en": "Thank you for visiting, dear customer."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn quý khách.",
+  "en": "Thank you, dear customer."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn quý khách, hẹn gặp lại.",
+  "en": "Thank you, dear customer, see you again."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Hẹn gặp lại quý khách.",
+  "en": "See you again, dear customer."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mong sớm gặp lại bạn.",
+  "en": "Hope to see you again soon."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc bạn thành công.",
+  "en": "Wishing you success."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cho phép tôi giới thiệu.",
+  "en": "Allow me to introduce."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cho phép tôi nói vài lời.",
+  "en": "Allow me to say a few words."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi có thể hỏi bạn một câu không?",
+  "en": "May I ask you a question?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi có thể vào được không?",
+  "en": "May I come in?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi có thể ngồi đây không?",
+  "en": "May I sit here?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi có thể xem thử không?",
+  "en": "May I take a look?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi có thể thử không?",
+  "en": "May I try it?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi có thể mượn cái này không?",
+  "en": "May I borrow this?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi có thể hỏi tên bạn không?",
+  "en": "May I ask your name?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Phiền bạn một chút.",
+  "en": "Sorry to trouble you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Phiền bạn giúp tôi một việc.",
+  "en": "Could you do me a favor?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Phiền bạn nhường chỗ giúp tôi.",
+  "en": "Could you give up your seat?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Phiền bạn chụp ảnh giúp tôi.",
+  "en": "Could you take a photo for me?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi có thể nhờ bạn một việc không?",
+  "en": "Could I ask you a favor?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn anh.",
+  "en": "Thank you, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn anh nhiều.",
+  "en": "Thanks a lot, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn anh rất nhiều.",
+  "en": "Thank you very much, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn anh đã giúp tôi.",
+  "en": "Thank you for helping me, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn anh đã chờ.",
+  "en": "Thank you for waiting, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn anh nhé.",
+  "en": "Thanks, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi anh.",
+  "en": "Sorry, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi anh nhé.",
+  "en": "Sorry about that, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi xin lỗi anh.",
+  "en": "I am sorry, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi anh, tôi nhầm rồi.",
+  "en": "Sorry, I made a mistake, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi anh, cho tôi hỏi.",
+  "en": "Excuse me, may I ask, sir?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi anh, làm phiền một chút.",
+  "en": "Excuse me, sorry to bother you, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Anh đợi tôi một chút nhé.",
+  "en": "Wait for me a moment, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Anh chờ một chút nhé.",
+  "en": "Please wait a moment, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời anh vào.",
+  "en": "Please come in, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời anh xem hàng.",
+  "en": "Please look at the goods, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời anh dùng thử.",
+  "en": "Please try it, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời anh uống nước.",
+  "en": "Please have some water, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Không có gì anh ạ.",
+  "en": "You are welcome, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Anh đừng khách sáo.",
+  "en": "Please do not be formal, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Anh cứ tự nhiên nhé.",
+  "en": "Please feel free, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc anh ngon miệng.",
+  "en": "Enjoy your meal, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc anh may mắn.",
+  "en": "Good luck, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc anh sức khỏe.",
+  "en": "Wishing you good health, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc anh thượng lộ bình an.",
+  "en": "Have a safe journey, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn giúp tôi với anh.",
+  "en": "Please help me, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Anh làm ơn nói chậm lại.",
+  "en": "Please speak slowly, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Anh làm ơn cho tôi xem.",
+  "en": "Please show me, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Anh thông cảm cho tôi nhé.",
+  "en": "Please understand, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Anh có thể giúp tôi không?",
+  "en": "Could you help me, sir?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Anh cho tôi hỏi một chút.",
+  "en": "May I ask you something, sir?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn chị.",
+  "en": "Thank you, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn chị nhiều.",
+  "en": "Thanks a lot, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn chị rất nhiều.",
+  "en": "Thank you very much, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn chị đã giúp tôi.",
+  "en": "Thank you for helping me, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn chị đã chờ.",
+  "en": "Thank you for waiting, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn chị nhé.",
+  "en": "Thanks, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi chị.",
+  "en": "Sorry, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi chị nhé.",
+  "en": "Sorry about that, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi xin lỗi chị.",
+  "en": "I am sorry, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi chị, tôi nhầm rồi.",
+  "en": "Sorry, I made a mistake, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi chị, cho tôi hỏi.",
+  "en": "Excuse me, may I ask, ma'am?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi chị, làm phiền một chút.",
+  "en": "Excuse me, sorry to bother you, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chị đợi tôi một chút nhé.",
+  "en": "Wait for me a moment, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chị chờ một chút nhé.",
+  "en": "Please wait a moment, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời chị vào.",
+  "en": "Please come in, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời chị xem hàng.",
+  "en": "Please look at the goods, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời chị dùng thử.",
+  "en": "Please try it, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời chị uống nước.",
+  "en": "Please have some water, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Không có gì chị ạ.",
+  "en": "You are welcome, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chị đừng khách sáo.",
+  "en": "Please do not be formal, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chị cứ tự nhiên nhé.",
+  "en": "Please feel free, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc chị ngon miệng.",
+  "en": "Enjoy your meal, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc chị một ngày tốt lành.",
+  "en": "Have a nice day, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc chị may mắn.",
+  "en": "Good luck, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc chị sức khỏe.",
+  "en": "Wishing you good health, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc chị thượng lộ bình an.",
+  "en": "Have a safe journey, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn giúp tôi với chị.",
+  "en": "Please help me, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chị làm ơn nói chậm lại.",
+  "en": "Please speak slowly, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chị làm ơn cho tôi xem.",
+  "en": "Please show me, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chị thông cảm cho tôi nhé.",
+  "en": "Please understand, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chị có thể giúp tôi không?",
+  "en": "Could you help me, ma'am?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chị cho tôi hỏi một chút.",
+  "en": "May I ask you something, ma'am?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn em.",
+  "en": "Thank you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn em nhiều.",
+  "en": "Thanks a lot."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn em rất nhiều.",
+  "en": "Thank you very much."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn em đã giúp tôi.",
+  "en": "Thank you for helping me."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn em đã chờ.",
+  "en": "Thank you for waiting."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn em nhé.",
+  "en": "Thanks."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi em.",
+  "en": "Sorry."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi em nhé.",
+  "en": "Sorry about that."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi xin lỗi em.",
+  "en": "I am sorry."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi em, tôi nhầm rồi.",
+  "en": "Sorry, I made a mistake."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi em, cho tôi hỏi.",
+  "en": "Excuse me, may I ask?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi em, làm phiền một chút.",
+  "en": "Excuse me, sorry to bother you."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Em đợi tôi một chút nhé.",
+  "en": "Wait for me a moment."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Em chờ một chút nhé.",
+  "en": "Please wait a moment."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời em vào.",
+  "en": "Please come in."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời em xem hàng.",
+  "en": "Please look at the goods."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời em dùng thử.",
+  "en": "Please try it."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời em uống nước.",
+  "en": "Please have some water."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Không có gì em ạ.",
+  "en": "You are welcome."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Em đừng khách sáo.",
+  "en": "Please do not be formal."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Em cứ tự nhiên nhé.",
+  "en": "Please feel free."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc em ngon miệng.",
+  "en": "Enjoy your meal."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc em một ngày tốt lành.",
+  "en": "Have a nice day."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc em may mắn.",
+  "en": "Good luck."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc em sức khỏe.",
+  "en": "Wishing you good health."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc em thượng lộ bình an.",
+  "en": "Have a safe journey."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn giúp tôi với em.",
+  "en": "Please help me."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Em làm ơn nói chậm lại.",
+  "en": "Please speak slowly."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Em làm ơn cho tôi xem.",
+  "en": "Please show me."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Em thông cảm cho tôi nhé.",
+  "en": "Please understand."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Em có thể giúp tôi không?",
+  "en": "Could you help me?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Em cho tôi hỏi một chút.",
+  "en": "May I ask you something?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bạn nhiều.",
+  "en": "Thanks a lot, my friend."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bạn đã chờ.",
+  "en": "Thank you for waiting, my friend."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bạn nhé.",
+  "en": "Thanks, my friend."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi bạn.",
+  "en": "Sorry, my friend."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi bạn nhé.",
+  "en": "Sorry about that, my friend."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi bạn, tôi nhầm rồi.",
+  "en": "Sorry, I made a mistake, my friend."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi bạn, cho tôi hỏi.",
+  "en": "Excuse me, may I ask, my friend?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi bạn, làm phiền một chút.",
+  "en": "Excuse me, sorry to bother you, my friend."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn đợi tôi một chút nhé.",
+  "en": "Wait for me a moment, my friend."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn chờ một chút nhé.",
+  "en": "Please wait a moment, my friend."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời bạn xem hàng.",
+  "en": "Please look at the goods, my friend."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Không có gì bạn ạ.",
+  "en": "You are welcome, my friend."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn đừng khách sáo.",
+  "en": "Please do not be formal, my friend."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn cứ tự nhiên nhé.",
+  "en": "Please feel free, my friend."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn giúp tôi với bạn.",
+  "en": "Please help me, my friend."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn làm ơn nói chậm lại.",
+  "en": "Please speak slowly, my friend."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn làm ơn cho tôi xem.",
+  "en": "Please show me, my friend."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn cho tôi hỏi một chút.",
+  "en": "May I ask you something, my friend?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn cô.",
+  "en": "Thank you, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn cô nhiều.",
+  "en": "Thanks a lot, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn cô rất nhiều.",
+  "en": "Thank you very much, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn cô đã giúp tôi.",
+  "en": "Thank you for helping me, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn cô đã chờ.",
+  "en": "Thank you for waiting, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn cô nhé.",
+  "en": "Thanks, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi cô.",
+  "en": "Sorry, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi cô nhé.",
+  "en": "Sorry about that, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi xin lỗi cô.",
+  "en": "I am sorry, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi cô, tôi nhầm rồi.",
+  "en": "Sorry, I made a mistake, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi cô, cho tôi hỏi.",
+  "en": "Excuse me, may I ask, miss?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi cô, làm phiền một chút.",
+  "en": "Excuse me, sorry to bother you, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cô đợi tôi một chút nhé.",
+  "en": "Wait for me a moment, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cô chờ một chút nhé.",
+  "en": "Please wait a moment, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời cô vào.",
+  "en": "Please come in, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời cô xem hàng.",
+  "en": "Please look at the goods, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời cô dùng thử.",
+  "en": "Please try it, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời cô uống nước.",
+  "en": "Please have some water, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Không có gì cô ạ.",
+  "en": "You are welcome, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cô đừng khách sáo.",
+  "en": "Please do not be formal, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cô cứ tự nhiên nhé.",
+  "en": "Please feel free, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc cô ngon miệng.",
+  "en": "Enjoy your meal, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc cô một ngày tốt lành.",
+  "en": "Have a nice day, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc cô may mắn.",
+  "en": "Good luck, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc cô sức khỏe.",
+  "en": "Wishing you good health, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc cô thượng lộ bình an.",
+  "en": "Have a safe journey, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn giúp tôi với cô.",
+  "en": "Please help me, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cô làm ơn nói chậm lại.",
+  "en": "Please speak slowly, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cô làm ơn cho tôi xem.",
+  "en": "Please show me, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cô thông cảm cho tôi nhé.",
+  "en": "Please understand, miss."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cô có thể giúp tôi không?",
+  "en": "Could you help me, miss?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cô cho tôi hỏi một chút.",
+  "en": "May I ask you something, miss?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn chú.",
+  "en": "Thank you, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn chú nhiều.",
+  "en": "Thanks a lot, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn chú rất nhiều.",
+  "en": "Thank you very much, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn chú đã giúp tôi.",
+  "en": "Thank you for helping me, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn chú đã chờ.",
+  "en": "Thank you for waiting, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn chú nhé.",
+  "en": "Thanks, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi chú.",
+  "en": "Sorry, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi chú nhé.",
+  "en": "Sorry about that, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi xin lỗi chú.",
+  "en": "I am sorry, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi chú, tôi nhầm rồi.",
+  "en": "Sorry, I made a mistake, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi chú, cho tôi hỏi.",
+  "en": "Excuse me, may I ask, sir?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi chú, làm phiền một chút.",
+  "en": "Excuse me, sorry to bother you, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chú đợi tôi một chút nhé.",
+  "en": "Wait for me a moment, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chú chờ một chút nhé.",
+  "en": "Please wait a moment, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời chú vào.",
+  "en": "Please come in, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời chú xem hàng.",
+  "en": "Please look at the goods, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời chú dùng thử.",
+  "en": "Please try it, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời chú uống nước.",
+  "en": "Please have some water, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Không có gì chú ạ.",
+  "en": "You are welcome, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chú đừng khách sáo.",
+  "en": "Please do not be formal, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chú cứ tự nhiên nhé.",
+  "en": "Please feel free, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc chú ngon miệng.",
+  "en": "Enjoy your meal, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc chú một ngày tốt lành.",
+  "en": "Have a nice day, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc chú may mắn.",
+  "en": "Good luck, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc chú sức khỏe.",
+  "en": "Wishing you good health, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc chú thượng lộ bình an.",
+  "en": "Have a safe journey, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn giúp tôi với chú.",
+  "en": "Please help me, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chú làm ơn nói chậm lại.",
+  "en": "Please speak slowly, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chú làm ơn cho tôi xem.",
+  "en": "Please show me, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chú thông cảm cho tôi nhé.",
+  "en": "Please understand, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chú có thể giúp tôi không?",
+  "en": "Could you help me, sir?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chú cho tôi hỏi một chút.",
+  "en": "May I ask you something, sir?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bác.",
+  "en": "Thank you, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bác nhiều.",
+  "en": "Thanks a lot, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bác rất nhiều.",
+  "en": "Thank you very much, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bác đã giúp tôi.",
+  "en": "Thank you for helping me, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bác đã chờ.",
+  "en": "Thank you for waiting, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bác nhé.",
+  "en": "Thanks, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi bác.",
+  "en": "Sorry, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi bác nhé.",
+  "en": "Sorry about that, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi xin lỗi bác.",
+  "en": "I am sorry, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi bác, tôi nhầm rồi.",
+  "en": "Sorry, I made a mistake, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi bác, cho tôi hỏi.",
+  "en": "Excuse me, may I ask, sir?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi bác, làm phiền một chút.",
+  "en": "Excuse me, sorry to bother you, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bác đợi tôi một chút nhé.",
+  "en": "Wait for me a moment, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bác chờ một chút nhé.",
+  "en": "Please wait a moment, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời bác vào.",
+  "en": "Please come in, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời bác xem hàng.",
+  "en": "Please look at the goods, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời bác dùng thử.",
+  "en": "Please try it, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời bác uống nước.",
+  "en": "Please have some water, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Không có gì bác ạ.",
+  "en": "You are welcome, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bác đừng khách sáo.",
+  "en": "Please do not be formal, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bác cứ tự nhiên nhé.",
+  "en": "Please feel free, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc bác ngon miệng.",
+  "en": "Enjoy your meal, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc bác một ngày tốt lành.",
+  "en": "Have a nice day, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc bác may mắn.",
+  "en": "Good luck, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc bác sức khỏe.",
+  "en": "Wishing you good health, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc bác thượng lộ bình an.",
+  "en": "Have a safe journey, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn giúp tôi với bác.",
+  "en": "Please help me, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bác làm ơn nói chậm lại.",
+  "en": "Please speak slowly, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bác làm ơn cho tôi xem.",
+  "en": "Please show me, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bác thông cảm cho tôi nhé.",
+  "en": "Please understand, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bác có thể giúp tôi không?",
+  "en": "Could you help me, sir?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bác cho tôi hỏi một chút.",
+  "en": "May I ask you something, sir?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn ông.",
+  "en": "Thank you, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn ông nhiều.",
+  "en": "Thanks a lot, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn ông rất nhiều.",
+  "en": "Thank you very much, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn ông đã giúp tôi.",
+  "en": "Thank you for helping me, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn ông đã chờ.",
+  "en": "Thank you for waiting, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn ông nhé.",
+  "en": "Thanks, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi ông.",
+  "en": "Sorry, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi ông nhé.",
+  "en": "Sorry about that, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi xin lỗi ông.",
+  "en": "I am sorry, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi ông, tôi nhầm rồi.",
+  "en": "Sorry, I made a mistake, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi ông, cho tôi hỏi.",
+  "en": "Excuse me, may I ask, sir?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi ông, làm phiền một chút.",
+  "en": "Excuse me, sorry to bother you, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Ông đợi tôi một chút nhé.",
+  "en": "Wait for me a moment, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Ông chờ một chút nhé.",
+  "en": "Please wait a moment, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời ông vào.",
+  "en": "Please come in, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời ông xem hàng.",
+  "en": "Please look at the goods, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời ông dùng thử.",
+  "en": "Please try it, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời ông uống nước.",
+  "en": "Please have some water, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Không có gì ông ạ.",
+  "en": "You are welcome, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Ông đừng khách sáo.",
+  "en": "Please do not be formal, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Ông cứ tự nhiên nhé.",
+  "en": "Please feel free, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc ông ngon miệng.",
+  "en": "Enjoy your meal, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc ông một ngày tốt lành.",
+  "en": "Have a nice day, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc ông may mắn.",
+  "en": "Good luck, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc ông sức khỏe.",
+  "en": "Wishing you good health, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc ông thượng lộ bình an.",
+  "en": "Have a safe journey, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn giúp tôi với ông.",
+  "en": "Please help me, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Ông làm ơn nói chậm lại.",
+  "en": "Please speak slowly, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Ông làm ơn cho tôi xem.",
+  "en": "Please show me, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Ông thông cảm cho tôi nhé.",
+  "en": "Please understand, sir."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Ông có thể giúp tôi không?",
+  "en": "Could you help me, sir?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Ông cho tôi hỏi một chút.",
+  "en": "May I ask you something, sir?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bà.",
+  "en": "Thank you, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bà nhiều.",
+  "en": "Thanks a lot, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bà rất nhiều.",
+  "en": "Thank you very much, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bà đã giúp tôi.",
+  "en": "Thank you for helping me, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bà đã chờ.",
+  "en": "Thank you for waiting, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bà nhé.",
+  "en": "Thanks, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi bà.",
+  "en": "Sorry, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi bà nhé.",
+  "en": "Sorry about that, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi xin lỗi bà.",
+  "en": "I am sorry, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi bà, tôi nhầm rồi.",
+  "en": "Sorry, I made a mistake, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi bà, cho tôi hỏi.",
+  "en": "Excuse me, may I ask, ma'am?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Xin lỗi bà, làm phiền một chút.",
+  "en": "Excuse me, sorry to bother you, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bà đợi tôi một chút nhé.",
+  "en": "Wait for me a moment, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bà chờ một chút nhé.",
+  "en": "Please wait a moment, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời bà vào.",
+  "en": "Please come in, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời bà xem hàng.",
+  "en": "Please look at the goods, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời bà dùng thử.",
+  "en": "Please try it, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Mời bà uống nước.",
+  "en": "Please have some water, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Không có gì bà ạ.",
+  "en": "You are welcome, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bà đừng khách sáo.",
+  "en": "Please do not be formal, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bà cứ tự nhiên nhé.",
+  "en": "Please feel free, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc bà ngon miệng.",
+  "en": "Enjoy your meal, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc bà một ngày tốt lành.",
+  "en": "Have a nice day, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc bà may mắn.",
+  "en": "Good luck, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc bà sức khỏe.",
+  "en": "Wishing you good health, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Chúc bà thượng lộ bình an.",
+  "en": "Have a safe journey, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Làm ơn giúp tôi với bà.",
+  "en": "Please help me, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bà làm ơn nói chậm lại.",
+  "en": "Please speak slowly, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bà làm ơn cho tôi xem.",
+  "en": "Please show me, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bà thông cảm cho tôi nhé.",
+  "en": "Please understand, ma'am."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bà có thể giúp tôi không?",
+  "en": "Could you help me, ma'am?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bà cho tôi hỏi một chút.",
+  "en": "May I ask you something, ma'am?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bạn vì sự giúp đỡ.",
+  "en": "Thank you for your help."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi rất cảm kích sự giúp đỡ.",
+  "en": "I really appreciate your help."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bạn vì lời khuyên.",
+  "en": "Thank you for the advice."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi rất cảm kích lời khuyên.",
+  "en": "I really appreciate the advice."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bạn vì món quà.",
+  "en": "Thank you for the gift."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi rất cảm kích món quà.",
+  "en": "I really appreciate the gift."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bạn vì bữa ăn.",
+  "en": "Thank you for the meal."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi rất cảm kích bữa ăn.",
+  "en": "I really appreciate the meal."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bạn vì sự nhiệt tình.",
+  "en": "Thank you for your kindness."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi rất cảm kích sự nhiệt tình.",
+  "en": "I really appreciate your kindness."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bạn vì thời gian.",
+  "en": "Thank you for your time."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi rất cảm kích thời gian.",
+  "en": "I really appreciate your time."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bạn vì lời mời.",
+  "en": "Thank you for the invitation."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi rất cảm kích lời mời.",
+  "en": "I really appreciate the invitation."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Cảm ơn bạn vì sự tiếp đón.",
+  "en": "Thank you for the welcome."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Tôi rất cảm kích sự tiếp đón.",
+  "en": "I really appreciate the welcome."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn chờ giúp tôi được không?",
+  "en": "Could you wait?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Phiền bạn chờ.",
+  "en": "Please wait."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn giúp tôi được không?",
+  "en": "Could you help me for me?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Phiền bạn giúp tôi.",
+  "en": "Please help me."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn chỉ đường giúp tôi được không?",
+  "en": "Could you show the way for me?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Phiền bạn chỉ đường.",
+  "en": "Please show the way."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn nói chậm lại giúp tôi được không?",
+  "en": "Could you speak slowly?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Phiền bạn nói chậm lại.",
+  "en": "Please speak slowly."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn cho tôi xem giúp tôi được không?",
+  "en": "Could you show me for me?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Phiền bạn cho tôi xem.",
+  "en": "Please show me."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn viết ra giúp tôi được không?",
+  "en": "Could you write it down for me?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Phiền bạn viết ra.",
+  "en": "Please write it down."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn gọi taxi giúp tôi được không?",
+  "en": "Could you call a taxi for me?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Phiền bạn gọi taxi.",
+  "en": "Please call a taxi."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn mở cửa giúp tôi được không?",
+  "en": "Could you open the door for me?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Phiền bạn mở cửa.",
+  "en": "Please open the door."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn bật quạt giúp tôi được không?",
+  "en": "Could you turn on the fan for me?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Phiền bạn bật quạt.",
+  "en": "Please turn on the fan."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn lấy giúp tôi được không?",
+  "en": "Could you get it for me?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Phiền bạn lấy giúp tôi.",
+  "en": "Please get it for me."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Bạn cầm giúp tôi được không?",
+  "en": "Could you hold it for me?"
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Phiền bạn cầm giúp tôi.",
+  "en": "Please hold it for me."
+ },
+ {
+  "topic": "polite_phrases",
+  "vi": "Phiền bạn chụp ảnh.",
+  "en": "Please take a photo."
+ }
+]

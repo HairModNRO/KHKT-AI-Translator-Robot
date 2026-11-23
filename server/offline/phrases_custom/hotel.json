@@ -1,0 +1,1672 @@
+[
+ {
+  "topic": "hotel",
+  "vi": "Khách sạn còn phòng trống không?",
+  "en": "Do you have any rooms available?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi muốn đặt một phòng.",
+  "en": "I'd like to book a room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi đã đặt phòng trước.",
+  "en": "I have a reservation."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi đặt phòng qua mạng.",
+  "en": "I booked online."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tên tôi là Smith, tôi đã đặt phòng.",
+  "en": "My name is Smith, I have a booking."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi một phòng đơn.",
+  "en": "A single room, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi một phòng đôi.",
+  "en": "A double room, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi một phòng hai giường.",
+  "en": "A twin room, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi một phòng gia đình.",
+  "en": "A family room, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi phòng không hút thuốc.",
+  "en": "A non-smoking room, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi phòng có ban công.",
+  "en": "A room with a balcony, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi phòng có cửa sổ.",
+  "en": "A room with a window, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi phòng nhìn ra biển.",
+  "en": "A room with a sea view, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi phòng yên tĩnh.",
+  "en": "A quiet room, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi phòng ở tầng cao.",
+  "en": "A room on a high floor, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi phòng ở tầng thấp.",
+  "en": "A room on a low floor, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này giá bao nhiêu một đêm?",
+  "en": "How much is this room per night?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Giá phòng đã gồm bữa sáng chưa?",
+  "en": "Is breakfast included?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Giá này đã gồm thuế chưa?",
+  "en": "Does this price include tax?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Có giảm giá nếu ở lâu không?",
+  "en": "Is there a discount for a longer stay?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Có phòng nào rẻ hơn không?",
+  "en": "Do you have a cheaper room?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Có phòng nào lớn hơn không?",
+  "en": "Do you have a bigger room?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi xem phòng trước được không?",
+  "en": "Can I see the room first?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này nhỏ quá.",
+  "en": "This room is too small."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này tôi ưng, tôi lấy phòng này.",
+  "en": "I like this room, I'll take it."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi đổi phòng khác được không?",
+  "en": "Can I change to another room?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi muốn ở thêm một đêm.",
+  "en": "I'd like to stay one more night."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi muốn trả phòng sớm hơn.",
+  "en": "I'd like to check out earlier."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi muốn gia hạn thêm hai ngày.",
+  "en": "I'd like to extend by two days."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi sẽ ở khoảng một tuần.",
+  "en": "I'll be staying about a week."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi ở từ hôm nay đến thứ sáu.",
+  "en": "I'm staying from today until Friday."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Mấy giờ nhận phòng?",
+  "en": "What time is check-in?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Mấy giờ trả phòng?",
+  "en": "What time is check-out?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Nhận phòng từ hai giờ chiều.",
+  "en": "Check-in is from two in the afternoon."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Trả phòng trước mười hai giờ trưa.",
+  "en": "Check-out is before noon."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi đến sớm, phòng đã sẵn sàng chưa?",
+  "en": "I'm early, is my room ready?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng chưa dọn xong, anh vui lòng chờ.",
+  "en": "The room isn't ready, please wait."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi gửi hành lý ở đây được không?",
+  "en": "Can I leave my luggage here?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi có thể gửi hành lý đến chiều không?",
+  "en": "Can I leave my luggage until the afternoon?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Làm ơn mang hành lý lên phòng giúp tôi.",
+  "en": "Please take my luggage up to the room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi mượn hộ chiếu để đăng ký.",
+  "en": "May I have your passport to register?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Đây là hộ chiếu của tôi.",
+  "en": "Here is my passport."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Anh điền vào mẫu này giúp tôi.",
+  "en": "Please fill in this form."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi ký ở đâu?",
+  "en": "Where do I sign?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Anh cần đặt cọc bao nhiêu?",
+  "en": "How much deposit is required?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi có thể thanh toán bằng thẻ không?",
+  "en": "Can I pay by card?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi thanh toán bằng tiền mặt.",
+  "en": "I'll pay in cash."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Khách sạn có nhận đô la Mỹ không?",
+  "en": "Do you accept US dollars?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi hóa đơn khi trả phòng.",
+  "en": "I'd like the invoice at check-out."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Đây là chìa khóa phòng của anh.",
+  "en": "Here is your room key."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Thẻ phòng của tôi không mở được cửa.",
+  "en": "My key card doesn't open the door."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi bị khóa ngoài phòng.",
+  "en": "I'm locked out of my room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi làm mất chìa khóa phòng.",
+  "en": "I lost my room key."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng của tôi ở tầng mấy?",
+  "en": "Which floor is my room on?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng tôi số mấy?",
+  "en": "What's my room number?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng của anh ở tầng ba.",
+  "en": "Your room is on the third floor."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Thang máy ở đằng kia.",
+  "en": "The elevator is over there."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng ăn sáng ở đâu?",
+  "en": "Where is the breakfast room?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Bữa sáng phục vụ từ mấy giờ?",
+  "en": "When is breakfast served?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Bữa sáng phục vụ từ sáu giờ đến mười giờ.",
+  "en": "Breakfast runs from six to ten."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Bữa sáng có ăn chay không?",
+  "en": "Is there vegetarian breakfast?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi gọi bữa sáng lên phòng.",
+  "en": "Please send breakfast to my room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Khách sạn có nhà hàng không?",
+  "en": "Does the hotel have a restaurant?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Khách sạn có hồ bơi không?",
+  "en": "Does the hotel have a pool?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Hồ bơi mở cửa đến mấy giờ?",
+  "en": "Until when is the pool open?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Khách sạn có phòng tập thể dục không?",
+  "en": "Is there a gym?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Khách sạn có dịch vụ đưa đón sân bay không?",
+  "en": "Do you offer an airport shuttle?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Khách sạn có bãi đậu xe không?",
+  "en": "Does the hotel have parking?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Đậu xe máy ở đâu?",
+  "en": "Where can I park my motorbike?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Wifi trong phòng yếu quá.",
+  "en": "The wifi in my room is weak."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Wifi không kết nối được.",
+  "en": "The wifi won't connect."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Khách sạn có giặt đồ không?",
+  "en": "Do you offer laundry service?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Giặt một ký quần áo bao nhiêu?",
+  "en": "How much to wash a kilo of laundry?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Khi nào tôi nhận lại quần áo?",
+  "en": "When will I get my clothes back?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi cần ủi quần áo.",
+  "en": "I need my clothes ironed."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi cần dọn phòng.",
+  "en": "I need my room cleaned."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Làm ơn dọn phòng giúp tôi.",
+  "en": "Please clean my room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Xin đừng dọn phòng hôm nay.",
+  "en": "Please don't clean the room today."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Làm ơn đừng làm phiền.",
+  "en": "Please do not disturb."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Làm ơn thay ga trải giường.",
+  "en": "Please change the bed sheets."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi thêm một cái chăn.",
+  "en": "One more blanket, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi thêm một cái gối.",
+  "en": "One more pillow, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi thêm khăn tắm.",
+  "en": "More towels, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi thêm xà phòng và dầu gội.",
+  "en": "More soap and shampoo, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi thêm giấy vệ sinh.",
+  "en": "More toilet paper, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi thêm hai chai nước.",
+  "en": "Two more bottles of water, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi một cái ổ cắm điện.",
+  "en": "A power strip, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi mượn cái sạc điện thoại.",
+  "en": "Could I borrow a phone charger?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi mượn cây dù.",
+  "en": "Could I borrow an umbrella?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi mượn máy sấy tóc.",
+  "en": "Could I borrow a hair dryer?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi thêm một cái giường phụ.",
+  "en": "An extra bed, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi một cái nôi cho em bé.",
+  "en": "A baby cot, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Điều hòa trong phòng không mát.",
+  "en": "The air conditioner isn't cooling."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Điều hòa bị hỏng rồi.",
+  "en": "The air conditioner is broken."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Điều khiển điều hòa đâu rồi?",
+  "en": "Where is the air conditioner remote?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Nước nóng không có.",
+  "en": "There's no hot water."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Vòi nước bị rò.",
+  "en": "The tap is leaking."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Bồn cầu bị nghẹt.",
+  "en": "The toilet is clogged."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Vòi sen không có nước.",
+  "en": "The shower isn't working."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Đèn trong phòng bị cháy.",
+  "en": "The light in the room is out."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Ti vi không bật được.",
+  "en": "The TV won't turn on."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tủ lạnh không chạy.",
+  "en": "The fridge isn't working."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Két sắt không mở được.",
+  "en": "The safe won't open."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng có mùi khó chịu.",
+  "en": "The room smells bad."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng bẩn quá.",
+  "en": "The room is dirty."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Có gián trong phòng.",
+  "en": "There are cockroaches in the room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Có muỗi trong phòng.",
+  "en": "There are mosquitoes in the room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Có kiến trong phòng.",
+  "en": "There are ants in the room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng bên cạnh ồn quá.",
+  "en": "The next room is too noisy."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Làm ơn bảo họ nhỏ tiếng giúp tôi.",
+  "en": "Please ask them to keep it down."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi không ngủ được vì tiếng ồn.",
+  "en": "I can't sleep because of the noise."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi muốn đổi sang phòng yên tĩnh hơn.",
+  "en": "I'd like a quieter room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi muốn gặp quản lý.",
+  "en": "I'd like to speak to the manager."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi muốn khiếu nại.",
+  "en": "I'd like to make a complaint."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Xin lỗi anh vì sự bất tiện này.",
+  "en": "We apologize for the inconvenience."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Chúng tôi sẽ cho người đến ngay.",
+  "en": "We'll send someone right away."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Chúng tôi sẽ sửa ngay bây giờ.",
+  "en": "We'll fix it right now."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Nhân viên sẽ lên phòng trong năm phút.",
+  "en": "Staff will come up in five minutes."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cảm ơn, anh giúp tôi nhiều quá.",
+  "en": "Thank you, you've been very helpful."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi cần gọi điện thoại quốc tế.",
+  "en": "I need to make an international call."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Gọi lễ tân bấm số mấy?",
+  "en": "What number do I dial for reception?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Anh ở quầy lễ tân có tiếng Anh không?",
+  "en": "Does reception speak English?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Làm ơn gọi giúp tôi một chiếc taxi.",
+  "en": "Please call me a taxi."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Gọi taxi giúp tôi lúc sáu giờ sáng.",
+  "en": "Call me a taxi at six in the morning."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Làm ơn gọi báo thức lúc sáu giờ.",
+  "en": "Please give me a wake-up call at six."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi gửi đồ có giá trị vào két.",
+  "en": "I'd like to put valuables in the safe."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi để quên đồ trong phòng.",
+  "en": "I left something in my room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi để quên ví ở phòng.",
+  "en": "I left my wallet in the room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Có ai thấy áo khoác của tôi không?",
+  "en": "Has anyone seen my jacket?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Khách sạn có bán bản đồ thành phố không?",
+  "en": "Do you sell city maps?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Anh có thể giới thiệu chỗ tham quan không?",
+  "en": "Can you recommend places to visit?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Anh giới thiệu quán ăn ngon gần đây giúp tôi.",
+  "en": "Recommend a good restaurant nearby."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Khách sạn có đặt tour giúp không?",
+  "en": "Can the hotel book tours?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi muốn đặt tour đi chợ nổi.",
+  "en": "I'd like to book a floating market tour."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi muốn đặt xe ra sân bay lúc bảy giờ.",
+  "en": "I'd like a car to the airport at seven."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi muốn trả phòng.",
+  "en": "I'd like to check out."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi muốn trả phòng bây giờ.",
+  "en": "I'd like to check out now."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Anh có kiểm tra phòng không?",
+  "en": "Do you need to check the room?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi chưa dùng đồ trong tủ lạnh.",
+  "en": "I haven't used anything in the minibar."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi đã uống hai chai nước trong tủ lạnh.",
+  "en": "I drank two bottles of water from the minibar."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Hóa đơn này có sai không?",
+  "en": "Is there a mistake on this bill?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi không dùng dịch vụ này.",
+  "en": "I didn't use this service."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cho tôi hóa đơn chi tiết.",
+  "en": "I'd like an itemized bill."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi cần đóng dấu vào hóa đơn.",
+  "en": "I need the invoice stamped."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cảm ơn, kỳ nghỉ của tôi rất tuyệt.",
+  "en": "Thank you, my stay was wonderful."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi sẽ quay lại lần sau.",
+  "en": "I'll come back next time."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Chúc anh chị có một chuyến đi vui vẻ.",
+  "en": "Have a pleasant trip."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Chúc quý khách ngủ ngon.",
+  "en": "Have a good night."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Rất hân hạnh được phục vụ quý khách.",
+  "en": "It's a pleasure to serve you."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Chào mừng quý khách đến khách sạn.",
+  "en": "Welcome to our hotel."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Quý khách cần giúp gì không ạ?",
+  "en": "Can I help you with anything?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Quý khách đi mấy người?",
+  "en": "How many people are in your party?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Quý khách ở mấy đêm?",
+  "en": "How many nights will you stay?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Quý khách có yêu cầu gì đặc biệt không?",
+  "en": "Do you have any special requests?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi cần một phòng cho hai người lớn và một trẻ em.",
+  "en": "A room for two adults and one child, please."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Trẻ em có được ở miễn phí không?",
+  "en": "Do children stay free?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Có cho mang thú cưng vào không?",
+  "en": "Are pets allowed?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Khách sạn có thang máy không?",
+  "en": "Does the hotel have an elevator?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Khách sạn có phòng cho người khuyết tật không?",
+  "en": "Do you have accessible rooms?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Khách sạn nằm gần chợ không?",
+  "en": "Is the hotel near the market?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Từ khách sạn đến trung tâm bao xa?",
+  "en": "How far is the hotel from the center?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Khách sạn cách bãi biển bao xa?",
+  "en": "How far is the hotel from the beach?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cổng khách sạn đóng lúc mấy giờ?",
+  "en": "When does the hotel gate close?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Khách sạn có khóa cửa ban đêm không?",
+  "en": "Is the hotel locked at night?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi về trễ, làm ơn để cửa giúp tôi.",
+  "en": "I'll be late, please leave the door open."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng có điều hòa không?",
+  "en": "Does the room have air conditioning?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này có điều hòa.",
+  "en": "This room has air conditioning."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này không có điều hòa.",
+  "en": "This room doesn't have air conditioning."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng có wifi không?",
+  "en": "Does the room have wifi?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này có wifi.",
+  "en": "This room has wifi."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này không có wifi.",
+  "en": "This room doesn't have wifi."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng có nước nóng không?",
+  "en": "Does the room have hot water?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này có nước nóng.",
+  "en": "This room has hot water."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này không có nước nóng.",
+  "en": "This room doesn't have hot water."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng có ti vi không?",
+  "en": "Does the room have a TV?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này có ti vi.",
+  "en": "This room has a TV."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này không có ti vi.",
+  "en": "This room doesn't have a TV."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng có tủ lạnh không?",
+  "en": "Does the room have a fridge?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này có tủ lạnh.",
+  "en": "This room has a fridge."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này không có tủ lạnh.",
+  "en": "This room doesn't have a fridge."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng có ban công không?",
+  "en": "Does the room have a balcony?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này có ban công.",
+  "en": "This room has a balcony."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này không có ban công.",
+  "en": "This room doesn't have a balcony."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng có bồn tắm không?",
+  "en": "Does the room have a bathtub?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này có bồn tắm.",
+  "en": "This room has a bathtub."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này không có bồn tắm.",
+  "en": "This room doesn't have a bathtub."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng có két sắt không?",
+  "en": "Does the room have a safe?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này có két sắt.",
+  "en": "This room has a safe."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này không có két sắt.",
+  "en": "This room doesn't have a safe."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng có máy sấy tóc không?",
+  "en": "Does the room have a hair dryer?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này có máy sấy tóc.",
+  "en": "This room has a hair dryer."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này không có máy sấy tóc.",
+  "en": "This room doesn't have a hair dryer."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng có ấm đun nước không?",
+  "en": "Does the room have a kettle?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này có ấm đun nước.",
+  "en": "This room has a kettle."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này không có ấm đun nước.",
+  "en": "This room doesn't have a kettle."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng có bàn làm việc không?",
+  "en": "Does the room have a desk?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này có bàn làm việc.",
+  "en": "This room has a desk."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này không có bàn làm việc.",
+  "en": "This room doesn't have a desk."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng có cửa sổ không?",
+  "en": "Does the room have a window?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này có cửa sổ.",
+  "en": "This room has a window."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này không có cửa sổ.",
+  "en": "This room doesn't have a window."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Làm ơn cho tôi thêm khăn tắm.",
+  "en": "Please bring me more towels."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng tôi hết khăn tắm.",
+  "en": "My room is out of towels."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Anh mang khăn tắm lên phòng giúp tôi.",
+  "en": "Please send towels up to my room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Làm ơn cho tôi thêm chăn.",
+  "en": "Please bring me more blankets."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng tôi hết chăn.",
+  "en": "My room is out of blankets."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Anh mang chăn lên phòng giúp tôi.",
+  "en": "Please send blankets up to my room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Làm ơn cho tôi thêm gối.",
+  "en": "Please bring me more pillows."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng tôi hết gối.",
+  "en": "My room is out of pillows."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Anh mang gối lên phòng giúp tôi.",
+  "en": "Please send pillows up to my room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Làm ơn cho tôi thêm xà phòng.",
+  "en": "Please bring me more soap."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng tôi hết xà phòng.",
+  "en": "My room is out of soap."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Anh mang xà phòng lên phòng giúp tôi.",
+  "en": "Please send soap up to my room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Làm ơn cho tôi thêm giấy vệ sinh.",
+  "en": "Please bring me more toilet paper."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng tôi hết giấy vệ sinh.",
+  "en": "My room is out of toilet paper."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Anh mang giấy vệ sinh lên phòng giúp tôi.",
+  "en": "Please send toilet paper up to my room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Làm ơn cho tôi thêm nước uống.",
+  "en": "Please bring me more drinking water."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng tôi hết nước uống.",
+  "en": "My room is out of drinking water."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Anh mang nước uống lên phòng giúp tôi.",
+  "en": "Please send drinking water up to my room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Làm ơn cho tôi thêm dép đi trong phòng.",
+  "en": "Please bring me more slippers."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng tôi hết dép đi trong phòng.",
+  "en": "My room is out of slippers."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Anh mang dép đi trong phòng lên phòng giúp tôi.",
+  "en": "Please send slippers up to my room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Làm ơn cho tôi thêm móc áo.",
+  "en": "Please bring me more hangers."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng tôi hết móc áo.",
+  "en": "My room is out of hangers."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Anh mang móc áo lên phòng giúp tôi.",
+  "en": "Please send hangers up to my room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Làm ơn cho tôi thêm dầu gội.",
+  "en": "Please bring me more shampoo."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng tôi hết dầu gội.",
+  "en": "My room is out of shampoo."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Anh mang dầu gội lên phòng giúp tôi.",
+  "en": "Please send shampoo up to my room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Làm ơn cho tôi thêm kem đánh răng.",
+  "en": "Please bring me more toothpaste."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng tôi hết kem đánh răng.",
+  "en": "My room is out of toothpaste."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Anh mang kem đánh răng lên phòng giúp tôi.",
+  "en": "Please send toothpaste up to my room."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Anh đặt phòng chưa?",
+  "en": "Have you booked a room, sir?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Anh cần phòng mấy người?",
+  "en": "How many guests will the room be for, sir?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Anh cho tôi xem hộ chiếu nhé.",
+  "en": "Please show me your passport, sir."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Anh ở phòng số mấy?",
+  "en": "What's your room number, sir?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Chị đặt phòng chưa?",
+  "en": "Have you booked a room, ma'am?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Chị cần phòng mấy người?",
+  "en": "How many guests will the room be for, ma'am?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Chị cho tôi xem hộ chiếu nhé.",
+  "en": "Please show me your passport, ma'am."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Chị ở phòng số mấy?",
+  "en": "What's your room number, ma'am?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Em đặt phòng chưa?",
+  "en": "Have you booked a room?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Em cần phòng mấy người?",
+  "en": "How many guests will the room be for?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Em cho tôi xem hộ chiếu nhé.",
+  "en": "Please show me your passport."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Em ở phòng số mấy?",
+  "en": "What's your room number?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Bạn đặt phòng chưa?",
+  "en": "Have you booked a room, my friend?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Bạn cần phòng mấy người?",
+  "en": "How many guests will the room be for, my friend?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Bạn cho tôi xem hộ chiếu nhé.",
+  "en": "Please show me your passport, my friend."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Bạn ở phòng số mấy?",
+  "en": "What's your room number, my friend?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cô đặt phòng chưa?",
+  "en": "Have you booked a room, miss?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cô cần phòng mấy người?",
+  "en": "How many guests will the room be for, miss?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cô cho tôi xem hộ chiếu nhé.",
+  "en": "Please show me your passport, miss."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Cô ở phòng số mấy?",
+  "en": "What's your room number, miss?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Chú đặt phòng chưa?",
+  "en": "Have you booked a room, sir?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Chú cần phòng mấy người?",
+  "en": "How many guests will the room be for, sir?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Chú cho tôi xem hộ chiếu nhé.",
+  "en": "Please show me your passport, sir."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Chú ở phòng số mấy?",
+  "en": "What's your room number, sir?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Bác đặt phòng chưa?",
+  "en": "Have you booked a room, sir?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Bác cần phòng mấy người?",
+  "en": "How many guests will the room be for, sir?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Bác cho tôi xem hộ chiếu nhé.",
+  "en": "Please show me your passport, sir."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Bác ở phòng số mấy?",
+  "en": "What's your room number, sir?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Ông đặt phòng chưa?",
+  "en": "Have you booked a room, sir?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Ông cần phòng mấy người?",
+  "en": "How many guests will the room be for, sir?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Ông cho tôi xem hộ chiếu nhé.",
+  "en": "Please show me your passport, sir."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Ông ở phòng số mấy?",
+  "en": "What's your room number, sir?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Bà đặt phòng chưa?",
+  "en": "Have you booked a room, ma'am?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Bà cần phòng mấy người?",
+  "en": "How many guests will the room be for, ma'am?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Bà cho tôi xem hộ chiếu nhé.",
+  "en": "Please show me your passport, ma'am."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Bà ở phòng số mấy?",
+  "en": "What's your room number, ma'am?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi ở một đêm.",
+  "en": "I'm staying 1 nights."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi muốn đặt phòng một đêm.",
+  "en": "I'd like to book for 1 nights."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này ở một đêm là bao nhiêu?",
+  "en": "How much for 1 nights in this room?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi ở hai đêm.",
+  "en": "I'm staying 2 nights."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi muốn đặt phòng hai đêm.",
+  "en": "I'd like to book for 2 nights."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này ở hai đêm là bao nhiêu?",
+  "en": "How much for 2 nights in this room?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi ở ba đêm.",
+  "en": "I'm staying 3 nights."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi muốn đặt phòng ba đêm.",
+  "en": "I'd like to book for 3 nights."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này ở ba đêm là bao nhiêu?",
+  "en": "How much for 3 nights in this room?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi ở bốn đêm.",
+  "en": "I'm staying 4 nights."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi muốn đặt phòng bốn đêm.",
+  "en": "I'd like to book for 4 nights."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này ở bốn đêm là bao nhiêu?",
+  "en": "How much for 4 nights in this room?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi ở năm đêm.",
+  "en": "I'm staying 5 nights."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi muốn đặt phòng năm đêm.",
+  "en": "I'd like to book for 5 nights."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này ở năm đêm là bao nhiêu?",
+  "en": "How much for 5 nights in this room?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi ở sáu đêm.",
+  "en": "I'm staying 6 nights."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi muốn đặt phòng sáu đêm.",
+  "en": "I'd like to book for 6 nights."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này ở sáu đêm là bao nhiêu?",
+  "en": "How much for 6 nights in this room?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi ở bảy đêm.",
+  "en": "I'm staying 7 nights."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi muốn đặt phòng bảy đêm.",
+  "en": "I'd like to book for 7 nights."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này ở bảy đêm là bao nhiêu?",
+  "en": "How much for 7 nights in this room?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi ở mười đêm.",
+  "en": "I'm staying 10 nights."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi muốn đặt phòng mười đêm.",
+  "en": "I'd like to book for 10 nights."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này ở mười đêm là bao nhiêu?",
+  "en": "How much for 10 nights in this room?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi ở mười bốn đêm.",
+  "en": "I'm staying 14 nights."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi muốn đặt phòng mười bốn đêm.",
+  "en": "I'd like to book for 14 nights."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này ở mười bốn đêm là bao nhiêu?",
+  "en": "How much for 14 nights in this room?"
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng của anh ở tầng một.",
+  "en": "Your room is on floor 1."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng của tôi ở tầng một.",
+  "en": "My room is on floor 1."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng của anh ở tầng hai.",
+  "en": "Your room is on floor 2."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng của tôi ở tầng hai.",
+  "en": "My room is on floor 2."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng của tôi ở tầng ba.",
+  "en": "My room is on floor 3."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng của anh ở tầng bốn.",
+  "en": "Your room is on floor 4."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng của tôi ở tầng bốn.",
+  "en": "My room is on floor 4."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng của anh ở tầng năm.",
+  "en": "Your room is on floor 5."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng của tôi ở tầng năm.",
+  "en": "My room is on floor 5."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng của anh ở tầng sáu.",
+  "en": "Your room is on floor 6."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng của tôi ở tầng sáu.",
+  "en": "My room is on floor 6."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng của anh ở tầng bảy.",
+  "en": "Your room is on floor 7."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng của tôi ở tầng bảy.",
+  "en": "My room is on floor 7."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng của anh ở tầng tám.",
+  "en": "Your room is on floor 8."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng của tôi ở tầng tám.",
+  "en": "My room is on floor 8."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng của anh ở tầng chín.",
+  "en": "Your room is on floor 9."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng của tôi ở tầng chín.",
+  "en": "My room is on floor 9."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này hai trăm nghìn một đêm.",
+  "en": "This room is 200 thousand dong a night."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Giá phòng 200k một đêm.",
+  "en": "The room is 200k a night."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này hai trăm năm mươi nghìn một đêm.",
+  "en": "This room is 250 thousand dong a night."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Giá phòng 250k một đêm.",
+  "en": "The room is 250k a night."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này ba trăm nghìn một đêm.",
+  "en": "This room is 300 thousand dong a night."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Giá phòng 300k một đêm.",
+  "en": "The room is 300k a night."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này ba trăm năm mươi nghìn một đêm.",
+  "en": "This room is 350 thousand dong a night."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Giá phòng 350k một đêm.",
+  "en": "The room is 350k a night."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này bốn trăm nghìn một đêm.",
+  "en": "This room is 400 thousand dong a night."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Giá phòng 400k một đêm.",
+  "en": "The room is 400k a night."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này năm trăm nghìn một đêm.",
+  "en": "This room is 500 thousand dong a night."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Giá phòng 500k một đêm.",
+  "en": "The room is 500k a night."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này sáu trăm nghìn một đêm.",
+  "en": "This room is 600 thousand dong a night."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Giá phòng 600k một đêm.",
+  "en": "The room is 600k a night."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Phòng này tám trăm nghìn một đêm.",
+  "en": "This room is 800 thousand dong a night."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Giá phòng 800k một đêm.",
+  "en": "The room is 800k a night."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi cần hai phòng.",
+  "en": "I need 2 rooms."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Chúng tôi có hai người.",
+  "en": "There are 2 of us."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi cần ba phòng.",
+  "en": "I need 3 rooms."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Chúng tôi có ba người.",
+  "en": "There are 3 of us."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi cần năm phòng.",
+  "en": "I need 5 rooms."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Tôi cần mười phòng.",
+  "en": "I need 10 rooms."
+ },
+ {
+  "topic": "hotel",
+  "vi": "Chúng tôi có mười người.",
+  "en": "There are 10 of us."
+ }
+]

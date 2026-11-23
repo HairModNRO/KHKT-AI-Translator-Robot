@@ -1,0 +1,2102 @@
+[
+ {
+  "topic": "small_talk",
+  "vi": "Bạn là người nước nào?",
+  "en": "What country are you from?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Úc.",
+  "en": "I am Australian."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi đến Việt Nam du lịch.",
+  "en": "I came to Vietnam as a tourist."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi đến đây để thăm bạn bè.",
+  "en": "I came here to visit friends."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi đến đây công tác.",
+  "en": "I am here on business."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi đến đây học tiếng Việt.",
+  "en": "I am here to learn Vietnamese."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi sống ở đây đã hai năm.",
+  "en": "I have lived here for two years."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi sinh ra ở đây.",
+  "en": "I was born here."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Hà Nội.",
+  "en": "I am from Hanoi."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Sài Gòn.",
+  "en": "I am from Saigon."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Quê tôi ở miền Trung.",
+  "en": "My hometown is in central Vietnam."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Quê tôi ở miền Tây.",
+  "en": "My hometown is in the Mekong Delta."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Quê bạn ở đâu?",
+  "en": "Where is your hometown?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn sống ở đâu?",
+  "en": "Where do you live?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi sống gần đây.",
+  "en": "I live nearby."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đi một mình hay đi cùng bạn bè?",
+  "en": "Are you travelling alone or with friends?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi đi cùng gia đình.",
+  "en": "I am travelling with my family."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi đi cùng vợ.",
+  "en": "I am travelling with my wife."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi đi cùng chồng.",
+  "en": "I am travelling with my husband."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi đi một mình.",
+  "en": "I am travelling alone."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến Việt Nam lần đầu à?",
+  "en": "Is this your first time in Vietnam?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đã đi những đâu rồi?",
+  "en": "Where have you been so far?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi đã đi Hà Nội và Huế.",
+  "en": "I have been to Hanoi and Hue."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi sẽ đi Đà Nẵng ngày mai.",
+  "en": "I will go to Da Nang tomorrow."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi thích Việt Nam lắm.",
+  "en": "I like Vietnam very much."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Việt Nam rất đẹp.",
+  "en": "Vietnam is very beautiful."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Người Việt rất thân thiện.",
+  "en": "Vietnamese people are very friendly."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Mọi người ở đây rất tốt bụng.",
+  "en": "People here are very kind."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn nên đi thăm vịnh Hạ Long.",
+  "en": "You should visit Ha Long Bay."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn nên đi Hội An.",
+  "en": "You should go to Hoi An."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Phố cổ rất đẹp.",
+  "en": "The old quarter is very beautiful."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đã đi Phú Quốc chưa?",
+  "en": "Have you been to Phu Quoc?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chỗ nào ở đây đáng đi nhất?",
+  "en": "What is the best place to visit here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở đây có gì đẹp để xem không?",
+  "en": "Is there anything nice to see here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn có thể giới thiệu chỗ chơi không?",
+  "en": "Can you recommend somewhere to visit?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chỗ này nổi tiếng về gì?",
+  "en": "What is this place famous for?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chợ này nổi tiếng về đồ ăn.",
+  "en": "This market is famous for its food."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chợ này đẹp quá!",
+  "en": "This market is so beautiful!"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chợ này rất đông vui.",
+  "en": "This market is very lively."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chợ này có lâu chưa?",
+  "en": "Has this market been here long?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chợ này có từ rất lâu rồi.",
+  "en": "This market has been here a very long time."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn bán ở đây lâu chưa?",
+  "en": "Have you sold here for long?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi bán ở đây mười năm rồi.",
+  "en": "I have sold here for ten years."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Gia đình tôi bán ở đây ba đời.",
+  "en": "My family has sold here for three generations."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn làm nghề gì vậy?",
+  "en": "What is your job?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi làm nghề bán hàng.",
+  "en": "I work in sales."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là giáo viên.",
+  "en": "I am a teacher."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là bác sĩ.",
+  "en": "I am a doctor."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là kỹ sư.",
+  "en": "I am an engineer."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là sinh viên.",
+  "en": "I am a student."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi làm việc ở văn phòng.",
+  "en": "I work in an office."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi đã nghỉ hưu.",
+  "en": "I am retired."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn có thích công việc của mình không?",
+  "en": "Do you like your job?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi rất thích công việc này.",
+  "en": "I really like this job."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Công việc hôm nay thế nào?",
+  "en": "How is work today?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Hôm nay buôn bán tốt không?",
+  "en": "Is business good today?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Hôm nay buôn bán khá tốt.",
+  "en": "Business is quite good today."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Dạo này buôn bán thế nào?",
+  "en": "How is business lately?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Dạo này khách ít lắm.",
+  "en": "There are few customers lately."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn có gia đình chưa?",
+  "en": "Are you married?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi đã có gia đình.",
+  "en": "I am married."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa có gia đình.",
+  "en": "I am not married."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi có hai con.",
+  "en": "I have two children."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi có một con trai.",
+  "en": "I have a son."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi có một con gái.",
+  "en": "I have a daughter."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Con bạn mấy tuổi?",
+  "en": "How old is your child?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Con tôi năm tuổi.",
+  "en": "My child is five years old."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Con bạn dễ thương quá!",
+  "en": "Your child is so cute!"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Đây là gia đình tôi.",
+  "en": "This is my family."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bố mẹ bạn khỏe không?",
+  "en": "Are your parents well?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bố mẹ tôi ở quê.",
+  "en": "My parents are in the countryside."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn có anh chị em không?",
+  "en": "Do you have brothers and sisters?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi có một em gái.",
+  "en": "I have a younger sister."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi có một anh trai.",
+  "en": "I have an older brother."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Hôm nay trời lạnh quá.",
+  "en": "It is so cold today."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Hôm nay trời mát.",
+  "en": "It is cool today."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Hôm nay trời nắng.",
+  "en": "It is sunny today."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Trời sắp mưa rồi.",
+  "en": "It is about to rain."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Trời mưa to quá.",
+  "en": "It is raining heavily."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ngày mai trời có mưa không?",
+  "en": "Will it rain tomorrow?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Mùa mưa ở đây kéo dài bao lâu?",
+  "en": "How long is the rainy season here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Mùa này trời hay mưa.",
+  "en": "It often rains in this season."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Mùa hè ở đây rất nóng.",
+  "en": "Summer here is very hot."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Mùa đông ở đây lạnh không?",
+  "en": "Is winter cold here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Thời tiết ở đây thế nào?",
+  "en": "What is the weather like here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Thời tiết ở nước bạn thế nào?",
+  "en": "What is the weather like in your country?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở nước tôi đang là mùa đông.",
+  "en": "It is winter in my country now."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở nước tôi có tuyết.",
+  "en": "There is snow in my country."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi không quen với cái nóng này.",
+  "en": "I am not used to this heat."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn nên uống nhiều nước.",
+  "en": "You should drink plenty of water."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn có thích đồ ăn Việt Nam không?",
+  "en": "Do you like Vietnamese food?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi rất thích đồ ăn Việt Nam.",
+  "en": "I really like Vietnamese food."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Đồ ăn ở đây ngon quá!",
+  "en": "The food here is so good!"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Món này ngon tuyệt!",
+  "en": "This dish is excellent!"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi thích phở nhất.",
+  "en": "I like pho the best."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi thích bánh mì nhất.",
+  "en": "I like banh mi the best."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Món ăn yêu thích của bạn là gì?",
+  "en": "What is your favorite dish?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Món yêu thích của tôi là bún chả.",
+  "en": "My favorite dish is bun cha."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn nấu ăn giỏi quá.",
+  "en": "You cook so well."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn nấu món này ngon lắm.",
+  "en": "You make this dish really well."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Công thức món này là gì?",
+  "en": "What is the recipe for this dish?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Món này làm thế nào?",
+  "en": "How is this dish made?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Cà phê ở đây ngon lắm.",
+  "en": "The coffee here is really good."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn có thích cà phê sữa đá không?",
+  "en": "Do you like iced milk coffee?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Trái cây ở đây tươi quá.",
+  "en": "The fruit here is so fresh."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Hàng của bạn đẹp quá.",
+  "en": "Your goods are so beautiful."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Gian hàng của bạn đẹp quá.",
+  "en": "Your stall is so beautiful."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Đồ thủ công ở đây rất đẹp.",
+  "en": "The handicrafts here are very beautiful."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Cái này do bạn làm à?",
+  "en": "Did you make this?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi tự làm cái này.",
+  "en": "I made this myself."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tay nghề của bạn tuyệt vời.",
+  "en": "Your craftsmanship is wonderful."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn có thể chụp ảnh với tôi không?",
+  "en": "Can you take a photo with me?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chụp ảnh được không?",
+  "en": "May I take a photo?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Cho tôi chụp ảnh gian hàng nhé.",
+  "en": "May I take a photo of your stall?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn chụp ảnh giúp tôi được không?",
+  "en": "Can you take a photo for me?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn nói tiếng Anh giỏi quá.",
+  "en": "Your English is very good."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tiếng Việt của bạn tốt quá.",
+  "en": "Your Vietnamese is very good."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tiếng Việt khó quá.",
+  "en": "Vietnamese is so hard."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Cái này tiếng Việt gọi là gì?",
+  "en": "What is this called in Vietnamese?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Cái này tiếng Anh gọi là gì?",
+  "en": "What is this called in English?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn dạy tôi nói tiếng Việt nhé.",
+  "en": "Teach me to speak Vietnamese."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn thích làm gì lúc rảnh?",
+  "en": "What do you like doing in your free time?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi thích đi du lịch.",
+  "en": "I like travelling."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi thích nghe nhạc.",
+  "en": "I like listening to music."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi thích đá bóng.",
+  "en": "I like playing football."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn thích bóng đá không?",
+  "en": "Do you like football?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn có dùng Facebook không?",
+  "en": "Do you use Facebook?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn có zalo không?",
+  "en": "Do you have Zalo?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Mình kết bạn nhé.",
+  "en": "Let us be friends."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Rất vui được nói chuyện với bạn.",
+  "en": "It was nice talking with you."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nói chuyện với bạn vui quá.",
+  "en": "Talking with you is fun."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chúc bạn buôn bán đắt hàng.",
+  "en": "Wishing you good sales."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chúc bạn chuyến đi vui vẻ.",
+  "en": "Have a good trip."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Lần sau tôi sẽ quay lại.",
+  "en": "I will come back next time."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn có hay đến đây không?",
+  "en": "Do you come here often?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi hay đến đây ăn sáng.",
+  "en": "I often come here for breakfast."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là khách quen ở đây.",
+  "en": "I am a regular here."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn là người ở đây à?",
+  "en": "Are you from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Dạo này tôi khỏe.",
+  "en": "I have been well lately."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Dạo này tôi hơi mệt.",
+  "en": "I have been a bit tired lately."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn có mệt không?",
+  "en": "Are you tired?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Hôm nay tôi vui lắm.",
+  "en": "I am very happy today."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi đói bụng quá.",
+  "en": "I am so hungry."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi no rồi.",
+  "en": "I am full."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi rất thích ở đây.",
+  "en": "I really like it here."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi muốn ở lại lâu hơn.",
+  "en": "I want to stay longer."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi sẽ nhớ nơi này.",
+  "en": "I will miss this place."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi sẽ giới thiệu chỗ này cho bạn bè.",
+  "en": "I will recommend this place to friends."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Mỹ.",
+  "en": "I am American."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở Mỹ có lạnh không?",
+  "en": "Is it cold in America?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến từ Mỹ à?",
+  "en": "Are you from America?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nước Mỹ có xa đây không?",
+  "en": "Is America far from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa đến Mỹ bao giờ.",
+  "en": "I have never been to America."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Anh.",
+  "en": "I am English."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở Anh có lạnh không?",
+  "en": "Is it cold in England?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến từ Anh à?",
+  "en": "Are you from England?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nước Anh có xa đây không?",
+  "en": "Is England far from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa đến Anh bao giờ.",
+  "en": "I have never been to England."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở Úc có lạnh không?",
+  "en": "Is it cold in Australia?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến từ Úc à?",
+  "en": "Are you from Australia?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nước Úc có xa đây không?",
+  "en": "Is Australia far from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa đến Úc bao giờ.",
+  "en": "I have never been to Australia."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Canada.",
+  "en": "I am Canadian."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở Canada có lạnh không?",
+  "en": "Is it cold in Canada?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến từ Canada à?",
+  "en": "Are you from Canada?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nước Canada có xa đây không?",
+  "en": "Is Canada far from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa đến Canada bao giờ.",
+  "en": "I have never been to Canada."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Pháp.",
+  "en": "I am French."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở Pháp có lạnh không?",
+  "en": "Is it cold in France?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến từ Pháp à?",
+  "en": "Are you from France?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nước Pháp có xa đây không?",
+  "en": "Is France far from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa đến Pháp bao giờ.",
+  "en": "I have never been to France."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Đức.",
+  "en": "I am German."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở Đức có lạnh không?",
+  "en": "Is it cold in Germany?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến từ Đức à?",
+  "en": "Are you from Germany?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nước Đức có xa đây không?",
+  "en": "Is Germany far from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa đến Đức bao giờ.",
+  "en": "I have never been to Germany."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Ý.",
+  "en": "I am Italian."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở Ý có lạnh không?",
+  "en": "Is it cold in Italy?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến từ Ý à?",
+  "en": "Are you from Italy?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nước Ý có xa đây không?",
+  "en": "Is Italy far from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa đến Ý bao giờ.",
+  "en": "I have never been to Italy."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Tây Ban Nha.",
+  "en": "I am Spanish."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở Tây Ban Nha có lạnh không?",
+  "en": "Is it cold in Spain?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến từ Tây Ban Nha à?",
+  "en": "Are you from Spain?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nước Tây Ban Nha có xa đây không?",
+  "en": "Is Spain far from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa đến Tây Ban Nha bao giờ.",
+  "en": "I have never been to Spain."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Nga.",
+  "en": "I am Russian."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở Nga có lạnh không?",
+  "en": "Is it cold in Russia?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến từ Nga à?",
+  "en": "Are you from Russia?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nước Nga có xa đây không?",
+  "en": "Is Russia far from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa đến Nga bao giờ.",
+  "en": "I have never been to Russia."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Nhật.",
+  "en": "I am Japanese."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở Nhật Bản có lạnh không?",
+  "en": "Is it cold in Japan?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến từ Nhật Bản à?",
+  "en": "Are you from Japan?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nước Nhật Bản có xa đây không?",
+  "en": "Is Japan far from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa đến Nhật Bản bao giờ.",
+  "en": "I have never been to Japan."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Hàn Quốc.",
+  "en": "I am Korean."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở Hàn Quốc có lạnh không?",
+  "en": "Is it cold in Korea?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến từ Hàn Quốc à?",
+  "en": "Are you from Korea?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nước Hàn Quốc có xa đây không?",
+  "en": "Is Korea far from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa đến Hàn Quốc bao giờ.",
+  "en": "I have never been to Korea."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Trung Quốc.",
+  "en": "I am Chinese."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở Trung Quốc có lạnh không?",
+  "en": "Is it cold in China?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến từ Trung Quốc à?",
+  "en": "Are you from China?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nước Trung Quốc có xa đây không?",
+  "en": "Is China far from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa đến Trung Quốc bao giờ.",
+  "en": "I have never been to China."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Thái.",
+  "en": "I am Thai."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở Thái Lan có lạnh không?",
+  "en": "Is it cold in Thailand?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến từ Thái Lan à?",
+  "en": "Are you from Thailand?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nước Thái Lan có xa đây không?",
+  "en": "Is Thailand far from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa đến Thái Lan bao giờ.",
+  "en": "I have never been to Thailand."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Singapore.",
+  "en": "I am Singaporean."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở Singapore có lạnh không?",
+  "en": "Is it cold in Singapore?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến từ Singapore à?",
+  "en": "Are you from Singapore?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nước Singapore có xa đây không?",
+  "en": "Is Singapore far from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa đến Singapore bao giờ.",
+  "en": "I have never been to Singapore."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Ấn Độ.",
+  "en": "I am Indian."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở Ấn Độ có lạnh không?",
+  "en": "Is it cold in India?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến từ Ấn Độ à?",
+  "en": "Are you from India?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nước Ấn Độ có xa đây không?",
+  "en": "Is India far from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa đến Ấn Độ bao giờ.",
+  "en": "I have never been to India."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Hà Lan.",
+  "en": "I am Dutch."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở Hà Lan có lạnh không?",
+  "en": "Is it cold in the Netherlands?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến từ Hà Lan à?",
+  "en": "Are you from the Netherlands?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nước Hà Lan có xa đây không?",
+  "en": "Is the Netherlands far from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa đến Hà Lan bao giờ.",
+  "en": "I have never been to the Netherlands."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Thụy Điển.",
+  "en": "I am Swedish."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở Thụy Điển có lạnh không?",
+  "en": "Is it cold in Sweden?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến từ Thụy Điển à?",
+  "en": "Are you from Sweden?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nước Thụy Điển có xa đây không?",
+  "en": "Is Sweden far from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa đến Thụy Điển bao giờ.",
+  "en": "I have never been to Sweden."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Brazil.",
+  "en": "I am Brazilian."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở Brazil có lạnh không?",
+  "en": "Is it cold in Brazil?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến từ Brazil à?",
+  "en": "Are you from Brazil?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nước Brazil có xa đây không?",
+  "en": "Is Brazil far from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa đến Brazil bao giờ.",
+  "en": "I have never been to Brazil."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người Mexico.",
+  "en": "I am Mexican."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở Mexico có lạnh không?",
+  "en": "Is it cold in Mexico?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến từ Mexico à?",
+  "en": "Are you from Mexico?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nước Mexico có xa đây không?",
+  "en": "Is Mexico far from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa đến Mexico bao giờ.",
+  "en": "I have never been to Mexico."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người New Zealand.",
+  "en": "I am a New Zealander."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ở New Zealand có lạnh không?",
+  "en": "Is it cold in New Zealand?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đến từ New Zealand à?",
+  "en": "Are you from New Zealand?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nước New Zealand có xa đây không?",
+  "en": "Is New Zealand far from here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi chưa đến New Zealand bao giờ.",
+  "en": "I have never been to New Zealand."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Anh làm nghề gì?",
+  "en": "What do you do, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Anh có thích Việt Nam không?",
+  "en": "Do you like Vietnam, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Anh ở đây bao lâu rồi?",
+  "en": "How long have you been here, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Anh có gia đình chưa?",
+  "en": "Are you married, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Anh bao nhiêu tuổi?",
+  "en": "How old are you, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Anh nói tiếng Việt giỏi quá.",
+  "en": "You speak Vietnamese well, sir."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Anh nấu ăn ngon quá.",
+  "en": "You cook so well, sir."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Anh có khỏe không?",
+  "en": "How are you, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Anh thích món nào nhất?",
+  "en": "Which dish do you like best, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chị làm nghề gì?",
+  "en": "What do you do, ma'am?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chị có thích Việt Nam không?",
+  "en": "Do you like Vietnam, ma'am?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chị ở đây bao lâu rồi?",
+  "en": "How long have you been here, ma'am?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chị có gia đình chưa?",
+  "en": "Are you married, ma'am?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chị bao nhiêu tuổi?",
+  "en": "How old are you, ma'am?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chị nói tiếng Việt giỏi quá.",
+  "en": "You speak Vietnamese well, ma'am."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chị nấu ăn ngon quá.",
+  "en": "You cook so well, ma'am."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chị có khỏe không?",
+  "en": "How are you, ma'am?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chị thích món nào nhất?",
+  "en": "Which dish do you like best, ma'am?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Em làm nghề gì?",
+  "en": "What do you do?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Em có thích Việt Nam không?",
+  "en": "Do you like Vietnam?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Em ở đây bao lâu rồi?",
+  "en": "How long have you been here?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Em có gia đình chưa?",
+  "en": "Are you married?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Em bao nhiêu tuổi?",
+  "en": "How old are you?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Em nói tiếng Việt giỏi quá.",
+  "en": "You speak Vietnamese well."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Em nấu ăn ngon quá.",
+  "en": "You cook so well."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Em có khỏe không?",
+  "en": "How are you?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Em thích món nào nhất?",
+  "en": "Which dish do you like best?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn nấu ăn ngon quá.",
+  "en": "You cook so well, my friend."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn có khỏe không?",
+  "en": "How are you, my friend?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn thích món nào nhất?",
+  "en": "Which dish do you like best, my friend?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Cô làm nghề gì?",
+  "en": "What do you do, miss?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Cô có thích Việt Nam không?",
+  "en": "Do you like Vietnam, miss?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Cô ở đây bao lâu rồi?",
+  "en": "How long have you been here, miss?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Cô có gia đình chưa?",
+  "en": "Are you married, miss?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Cô bao nhiêu tuổi?",
+  "en": "How old are you, miss?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Cô nói tiếng Việt giỏi quá.",
+  "en": "You speak Vietnamese well, miss."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Cô nấu ăn ngon quá.",
+  "en": "You cook so well, miss."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Cô có khỏe không?",
+  "en": "How are you, miss?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Cô thích món nào nhất?",
+  "en": "Which dish do you like best, miss?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chú làm nghề gì?",
+  "en": "What do you do, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chú có thích Việt Nam không?",
+  "en": "Do you like Vietnam, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chú ở đây bao lâu rồi?",
+  "en": "How long have you been here, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chú có gia đình chưa?",
+  "en": "Are you married, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chú bao nhiêu tuổi?",
+  "en": "How old are you, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chú nói tiếng Việt giỏi quá.",
+  "en": "You speak Vietnamese well, sir."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chú nấu ăn ngon quá.",
+  "en": "You cook so well, sir."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chú có khỏe không?",
+  "en": "How are you, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chú thích món nào nhất?",
+  "en": "Which dish do you like best, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bác làm nghề gì?",
+  "en": "What do you do, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bác có thích Việt Nam không?",
+  "en": "Do you like Vietnam, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bác ở đây bao lâu rồi?",
+  "en": "How long have you been here, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bác có gia đình chưa?",
+  "en": "Are you married, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bác bao nhiêu tuổi?",
+  "en": "How old are you, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bác nói tiếng Việt giỏi quá.",
+  "en": "You speak Vietnamese well, sir."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bác nấu ăn ngon quá.",
+  "en": "You cook so well, sir."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bác có khỏe không?",
+  "en": "How are you, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bác thích món nào nhất?",
+  "en": "Which dish do you like best, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ông làm nghề gì?",
+  "en": "What do you do, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ông có thích Việt Nam không?",
+  "en": "Do you like Vietnam, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ông ở đây bao lâu rồi?",
+  "en": "How long have you been here, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ông có gia đình chưa?",
+  "en": "Are you married, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ông bao nhiêu tuổi?",
+  "en": "How old are you, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ông nói tiếng Việt giỏi quá.",
+  "en": "You speak Vietnamese well, sir."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ông nấu ăn ngon quá.",
+  "en": "You cook so well, sir."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ông có khỏe không?",
+  "en": "How are you, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ông thích món nào nhất?",
+  "en": "Which dish do you like best, sir?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bà làm nghề gì?",
+  "en": "What do you do, ma'am?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bà có thích Việt Nam không?",
+  "en": "Do you like Vietnam, ma'am?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bà ở đây bao lâu rồi?",
+  "en": "How long have you been here, ma'am?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bà có gia đình chưa?",
+  "en": "Are you married, ma'am?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bà bao nhiêu tuổi?",
+  "en": "How old are you, ma'am?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bà nói tiếng Việt giỏi quá.",
+  "en": "You speak Vietnamese well, ma'am."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bà nấu ăn ngon quá.",
+  "en": "You cook so well, ma'am."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bà có khỏe không?",
+  "en": "How are you, ma'am?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bà thích món nào nhất?",
+  "en": "Which dish do you like best, ma'am?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn là giáo viên à?",
+  "en": "Are you a teacher?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chồng tôi là giáo viên.",
+  "en": "My husband is a teacher."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Vợ tôi là giáo viên.",
+  "en": "My wife is a teacher."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn là bác sĩ à?",
+  "en": "Are you a doctor?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chồng tôi là bác sĩ.",
+  "en": "My husband is a doctor."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Vợ tôi là bác sĩ.",
+  "en": "My wife is a doctor."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là y tá.",
+  "en": "I am a nurse."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn là y tá à?",
+  "en": "Are you a nurse?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chồng tôi là y tá.",
+  "en": "My husband is a nurse."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Vợ tôi là y tá.",
+  "en": "My wife is a nurse."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn là kỹ sư à?",
+  "en": "Are you an engineer?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chồng tôi là kỹ sư.",
+  "en": "My husband is an engineer."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Vợ tôi là kỹ sư.",
+  "en": "My wife is an engineer."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là lập trình viên.",
+  "en": "I am a programmer."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn là lập trình viên à?",
+  "en": "Are you a programmer?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chồng tôi là lập trình viên.",
+  "en": "My husband is a programmer."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Vợ tôi là lập trình viên.",
+  "en": "My wife is a programmer."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là đầu bếp.",
+  "en": "I am a chef."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn là đầu bếp à?",
+  "en": "Are you a chef?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chồng tôi là đầu bếp.",
+  "en": "My husband is a chef."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Vợ tôi là đầu bếp.",
+  "en": "My wife is a chef."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là nông dân.",
+  "en": "I am a farmer."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn là nông dân à?",
+  "en": "Are you a farmer?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chồng tôi là nông dân.",
+  "en": "My husband is a farmer."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Vợ tôi là nông dân.",
+  "en": "My wife is a farmer."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là tài xế.",
+  "en": "I am a driver."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn là tài xế à?",
+  "en": "Are you a driver?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chồng tôi là tài xế.",
+  "en": "My husband is a driver."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Vợ tôi là tài xế.",
+  "en": "My wife is a driver."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là nhà báo.",
+  "en": "I am a journalist."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn là nhà báo à?",
+  "en": "Are you a journalist?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chồng tôi là nhà báo.",
+  "en": "My husband is a journalist."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Vợ tôi là nhà báo.",
+  "en": "My wife is a journalist."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là luật sư.",
+  "en": "I am a lawyer."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn là luật sư à?",
+  "en": "Are you a lawyer?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chồng tôi là luật sư.",
+  "en": "My husband is a lawyer."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Vợ tôi là luật sư.",
+  "en": "My wife is a lawyer."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là họa sĩ.",
+  "en": "I am an artist."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn là họa sĩ à?",
+  "en": "Are you an artist?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chồng tôi là họa sĩ.",
+  "en": "My husband is an artist."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Vợ tôi là họa sĩ.",
+  "en": "My wife is an artist."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là kế toán.",
+  "en": "I am an accountant."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn là kế toán à?",
+  "en": "Are you an accountant?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chồng tôi là kế toán.",
+  "en": "My husband is an accountant."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Vợ tôi là kế toán.",
+  "en": "My wife is an accountant."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là nhiếp ảnh gia.",
+  "en": "I am a photographer."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn là nhiếp ảnh gia à?",
+  "en": "Are you a photographer?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chồng tôi là nhiếp ảnh gia.",
+  "en": "My husband is a photographer."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Vợ tôi là nhiếp ảnh gia.",
+  "en": "My wife is a photographer."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn là sinh viên à?",
+  "en": "Are you a student?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chồng tôi là sinh viên.",
+  "en": "My husband is a student."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Vợ tôi là sinh viên.",
+  "en": "My wife is a student."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là người mẫu.",
+  "en": "I am a model."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn là người mẫu à?",
+  "en": "Are you a model?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chồng tôi là người mẫu.",
+  "en": "My husband is a model."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Vợ tôi là người mẫu.",
+  "en": "My wife is a model."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi là nhân viên ngân hàng.",
+  "en": "I am a bank clerk."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn là nhân viên ngân hàng à?",
+  "en": "Are you a bank clerk?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Chồng tôi là nhân viên ngân hàng.",
+  "en": "My husband is a bank clerk."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Vợ tôi là nhân viên ngân hàng.",
+  "en": "My wife is a bank clerk."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi rất thích Hà Nội.",
+  "en": "I really like Hanoi."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Hà Nội có đẹp không?",
+  "en": "Is Hanoi beautiful?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đã đến Hà Nội chưa?",
+  "en": "Have you been to Hanoi?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi rất thích Huế.",
+  "en": "I really like Hue."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Huế có đẹp không?",
+  "en": "Is Hue beautiful?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đã đến Huế chưa?",
+  "en": "Have you been to Hue?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi rất thích Hội An.",
+  "en": "I really like Hoi An."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Hội An có đẹp không?",
+  "en": "Is Hoi An beautiful?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đã đến Hội An chưa?",
+  "en": "Have you been to Hoi An?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi rất thích Đà Nẵng.",
+  "en": "I really like Da Nang."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Đà Nẵng có đẹp không?",
+  "en": "Is Da Nang beautiful?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đã đến Đà Nẵng chưa?",
+  "en": "Have you been to Da Nang?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi rất thích Đà Lạt.",
+  "en": "I really like Da Lat."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Đà Lạt có đẹp không?",
+  "en": "Is Da Lat beautiful?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đã đến Đà Lạt chưa?",
+  "en": "Have you been to Da Lat?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi rất thích Nha Trang.",
+  "en": "I really like Nha Trang."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Nha Trang có đẹp không?",
+  "en": "Is Nha Trang beautiful?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đã đến Nha Trang chưa?",
+  "en": "Have you been to Nha Trang?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi rất thích Sa Pa.",
+  "en": "I really like Sapa."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Sa Pa có đẹp không?",
+  "en": "Is Sapa beautiful?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đã đến Sa Pa chưa?",
+  "en": "Have you been to Sapa?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi rất thích Phú Quốc.",
+  "en": "I really like Phu Quoc."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Phú Quốc có đẹp không?",
+  "en": "Is Phu Quoc beautiful?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đã đến Phú Quốc chưa?",
+  "en": "Have you been to Phu Quoc?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi rất thích Sài Gòn.",
+  "en": "I really like Saigon."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Sài Gòn có đẹp không?",
+  "en": "Is Saigon beautiful?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đã đến Sài Gòn chưa?",
+  "en": "Have you been to Saigon?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi rất thích Cần Thơ.",
+  "en": "I really like Can Tho."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Cần Thơ có đẹp không?",
+  "en": "Is Can Tho beautiful?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đã đến Cần Thơ chưa?",
+  "en": "Have you been to Can Tho?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi rất thích Hạ Long.",
+  "en": "I really like Ha Long."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Hạ Long có đẹp không?",
+  "en": "Is Ha Long beautiful?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đã đến Hạ Long chưa?",
+  "en": "Have you been to Ha Long?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi muốn đi Hạ Long.",
+  "en": "I want to go to Ha Long."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi rất thích Ninh Bình.",
+  "en": "I really like Ninh Binh."
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Ninh Bình có đẹp không?",
+  "en": "Is Ninh Binh beautiful?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Bạn đã đến Ninh Bình chưa?",
+  "en": "Have you been to Ninh Binh?"
+ },
+ {
+  "topic": "small_talk",
+  "vi": "Tôi muốn đi Ninh Bình.",
+  "en": "I want to go to Ninh Binh."
+ }
+]

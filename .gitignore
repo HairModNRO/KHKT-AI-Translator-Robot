@@ -1,0 +1,46 @@
+# Bi mat
+tests/T2_wifi/T2_wifi.ino
+tests/**/secrets.h
+server/secrets/
+**/google-services.json
+**/GoogleService-Info.plist
+*.env
+
+# Log / file tam
+tests/serial_log.txt
+*.bak
+
+# .NET
+bin/
+obj/
+*.user
+.vs/
+
+# Flutter / Android
+app/build/
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/android/.gradle/
+app/android/local.properties
+app/android/app/debug/
+app/android/app/release/
+.idea/
+
+# File khong thuoc du an
+opl_accessibility_page_title.html
+opl_accessibility_page_title_files/
+*.lnk
+
+# Am thanh thu
+*.wav
+
+# Ban ghi am thanh nguoi dung (Audio:DumpDir)
+audio-dumps/
+
+# Offline sidecar
+server/offline/.venv/
+server/offline/**/__pycache__/
+server/offline/.pytest_cache/
+*.db
+.tmp/

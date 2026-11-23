@@ -1,0 +1,3427 @@
+[
+ {
+  "topic": "shopping_prices",
+  "vi": "Món này giá bao nhiêu?",
+  "en": "How much is this?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này bao nhiêu tiền vậy anh?",
+  "en": "How much is this one?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá năm mươi nghìn đồng.",
+  "en": "It's fifty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có rất nhiều mặt hàng giá 10.000, 20.000, 30.000.",
+  "en": "There are many items here priced at 10,000, 20,000 and 30,000."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán áo dài không?",
+  "en": "Do you sell ao dai here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Gian hàng của tôi bán đồ lưu niệm.",
+  "en": "My stall sells souvenirs."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi bán đồ thủ công mỹ nghệ.",
+  "en": "I sell handmade crafts."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tất cả đều làm thủ công.",
+  "en": "Everything is handmade."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này làm ở Việt Nam.",
+  "en": "This is made in Vietnam."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này làm bằng tay.",
+  "en": "This is made by hand."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này làm bằng gỗ.",
+  "en": "This is made of wood."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này làm bằng da thật.",
+  "en": "This is made of real leather."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này làm bằng vải cotton.",
+  "en": "This is made of cotton."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này làm bằng bạc.",
+  "en": "This is made of silver."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này làm bằng tre.",
+  "en": "This is made of bamboo."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này làm bằng gốm sứ.",
+  "en": "This is made of ceramic."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Đây là lụa thật.",
+  "en": "This is real silk."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Đây là hàng thật, không phải hàng giả.",
+  "en": "This is genuine, not fake."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chất lượng rất tốt.",
+  "en": "The quality is very good."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Hàng này bán chạy nhất.",
+  "en": "This is our best seller."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Hàng mới về hôm nay.",
+  "en": "New stock arrived today."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này còn hàng không?",
+  "en": "Is this in stock?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Hết hàng rồi.",
+  "en": "It's sold out."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi còn một cái cuối cùng.",
+  "en": "I have one last piece."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Để tôi lấy cái mới cho bạn.",
+  "en": "Let me get you a new one."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn mặc cỡ nào?",
+  "en": "What size do you wear?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi mặc cỡ M.",
+  "en": "I wear a medium."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có cỡ nhỏ không?",
+  "en": "Do you have a small size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có cỡ vừa không?",
+  "en": "Do you have a medium size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có cỡ lớn không?",
+  "en": "Do you have a large size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này hơi chật.",
+  "en": "This is a bit tight."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này hơi rộng.",
+  "en": "This is a bit loose."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này vừa với tôi.",
+  "en": "This fits me."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này dài quá.",
+  "en": "This is too long."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này ngắn quá.",
+  "en": "This is too short."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có gương không?",
+  "en": "Is there a mirror?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Phòng thử đồ ở đâu?",
+  "en": "Where is the fitting room?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn thử đi.",
+  "en": "Go ahead and try it on."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này đẹp quá!",
+  "en": "This is so beautiful!"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi thích cái này.",
+  "en": "I like this one."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi không thích cái này.",
+  "en": "I don't like this one."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có cái nào rẻ hơn không?",
+  "en": "Is there anything cheaper?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có cái nào đắt hơn không?",
+  "en": "Is there anything more expensive?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có cái nào tốt hơn không?",
+  "en": "Is there anything better?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có cái nào lớn hơn không?",
+  "en": "Is there a bigger one?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có cái nào nhỏ hơn không?",
+  "en": "Is there a smaller one?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có cái nào khác không?",
+  "en": "Do you have any others?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi xem cái kia.",
+  "en": "Show me that one."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi xem cái trên cùng.",
+  "en": "Let me see the one on top."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi xem cái màu xanh.",
+  "en": "Let me see the blue one."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy cái này.",
+  "en": "I'll take this one."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy cả hai.",
+  "en": "I'll take both."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy tất cả.",
+  "en": "I'll take all of them."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi chưa quyết định.",
+  "en": "I haven't decided yet."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Để tôi suy nghĩ thêm.",
+  "en": "Let me think about it."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi xem thêm vài chỗ nữa rồi quay lại.",
+  "en": "I'll look at a few more places and come back."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua quà cho mẹ.",
+  "en": "I want to buy a gift for my mother."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua quà cho ba.",
+  "en": "I want to buy a gift for my father."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua quà cho vợ.",
+  "en": "I want to buy a gift for my wife."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua quà cho chồng.",
+  "en": "I want to buy a gift for my husband."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua quà cho con.",
+  "en": "I want to buy a gift for my child."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua quà cho bạn bè.",
+  "en": "I want to buy gifts for my friends."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn có gợi ý gì không?",
+  "en": "Do you have any suggestions?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái nào được nhiều người mua nhất?",
+  "en": "Which one do people buy the most?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có bán lẻ không?",
+  "en": "Do you sell individually?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có bán sỉ không?",
+  "en": "Do you sell wholesale?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua nhiều có giảm giá không?",
+  "en": "Is there a discount for buying more?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có túi đựng không?",
+  "en": "Do you have a bag for it?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn gói quà giúp tôi được không?",
+  "en": "Can you gift-wrap it for me?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Gói cẩn thận giúp tôi nhé.",
+  "en": "Please wrap it carefully."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi xin cái túi.",
+  "en": "Could I have a bag?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Hàng này có bảo hành không?",
+  "en": "Does this come with a warranty?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có đổi trả được không?",
+  "en": "Can I exchange or return it?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Hàng đã mua không đổi trả được.",
+  "en": "Items cannot be returned after purchase."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn đổi cái khác.",
+  "en": "I'd like to exchange it for another."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này bị lỗi.",
+  "en": "This one is defective."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này bị rách.",
+  "en": "This one is torn."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này bị trầy.",
+  "en": "This one is scratched."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn lấy cho tôi cái nguyên vẹn nhé.",
+  "en": "Please get me one that's undamaged."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này nặng không?",
+  "en": "Is this heavy?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này mang lên máy bay được không?",
+  "en": "Can I take this on the plane?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này có dễ vỡ không?",
+  "en": "Is this fragile?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn đóng gói chống vỡ giúp tôi nhé.",
+  "en": "Please pack it so it won't break."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn có gửi hàng ra nước ngoài được không?",
+  "en": "Can you ship overseas?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Phí gửi hàng bao nhiêu?",
+  "en": "How much is shipping?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mất bao lâu để hàng đến nơi?",
+  "en": "How long will it take to arrive?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá đã bao gồm thuế chưa?",
+  "en": "Is tax included?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá này đã bao gồm thuế.",
+  "en": "Tax is included in this price."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá này chưa gồm phí vận chuyển.",
+  "en": "This price excludes shipping."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá này là giá cố định.",
+  "en": "This is a fixed price."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá ghi trên nhãn đây.",
+  "en": "The price is on the label."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi không thấy giá.",
+  "en": "I can't see the price."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này không có ghi giá.",
+  "en": "This one has no price tag."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này giá bằng cái kia không?",
+  "en": "Is this the same price as that one?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Hai cái này giá khác nhau.",
+  "en": "These two have different prices."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái nào rẻ nhất?",
+  "en": "Which one is the cheapest?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái nào đắt nhất?",
+  "en": "Which one is the most expensive?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Đắt quá!",
+  "en": "Too expensive!"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Rẻ quá!",
+  "en": "So cheap!"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá này hợp lý.",
+  "en": "That's a reasonable price."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá này hơi cao.",
+  "en": "That's a bit high."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá hơi mắc.",
+  "en": "The price is a bit steep."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Hôm nay có khuyến mãi.",
+  "en": "There's a promotion today."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua một tặng một.",
+  "en": "Buy one, get one free."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua hai tặng một.",
+  "en": "Buy two, get one free."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Hôm nay giảm giá mười phần trăm.",
+  "en": "There's ten percent off today."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Hàng giảm giá ở đâu?",
+  "en": "Where are the sale items?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Hàng giảm giá nằm bên kia.",
+  "en": "The sale items are over there."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này đang giảm giá.",
+  "en": "This is on sale."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Đồng giá năm mươi nghìn.",
+  "en": "Everything is a flat fifty thousand."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Đồng giá 50k tất cả.",
+  "en": "Flat 50k for everything."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này mười lăm nghìn thôi.",
+  "en": "This is only fifteen thousand."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái nào cũng 20.000 đồng.",
+  "en": "Each one is 20,000 dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ba cái 100 nghìn.",
+  "en": "Three for 100 thousand."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Hai cái 50k nhé.",
+  "en": "Two for 50k."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá từ 10.000 đến 50.000 đồng.",
+  "en": "Prices range from 10,000 to 50,000 dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá khoảng một trăm nghìn.",
+  "en": "The price is about one hundred thousand."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá chừng 200 nghìn.",
+  "en": "Around 200 thousand."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá gần một triệu đồng.",
+  "en": "Nearly a million dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Một triệu hai trăm nghìn đồng.",
+  "en": "One million two hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Một triệu rưỡi.",
+  "en": "One and a half million."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Hai triệu đồng.",
+  "en": "Two million dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bao nhiêu một ký?",
+  "en": "How much per kilo?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bao nhiêu một cái?",
+  "en": "How much each?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bao nhiêu một mét?",
+  "en": "How much per meter?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bao nhiêu một bộ?",
+  "en": "How much per set?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bao nhiêu một đôi?",
+  "en": "How much per pair?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bao nhiêu một hộp?",
+  "en": "How much per box?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bao nhiêu một chai?",
+  "en": "How much per bottle?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bao nhiêu một lạng?",
+  "en": "How much per hundred grams?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cân giúp tôi nhé.",
+  "en": "Please weigh it for me."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cân đủ ký không?",
+  "en": "Is it a full kilo?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này tươi không?",
+  "en": "Is this fresh?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi thử một miếng.",
+  "en": "Let me try a piece."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nếm thử được không?",
+  "en": "May I taste it?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có sản phẩm nào đặc trưng của Việt Nam không?",
+  "en": "Are there any typical Vietnamese products?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Quà lưu niệm nào nổi tiếng ở đây?",
+  "en": "Which souvenirs are famous here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Món này là đặc sản của vùng này.",
+  "en": "This is a specialty of this region."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua một món quà nhỏ.",
+  "en": "I'd like to buy a small gift."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này làm quà rất đẹp.",
+  "en": "This makes a very nice gift."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Hàng này bán cho khách du lịch rất nhiều.",
+  "en": "Tourists buy this a lot."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này dùng để làm gì?",
+  "en": "What is this used for?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này dùng như thế nào?",
+  "en": "How do you use this?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này có pin không?",
+  "en": "Does this come with batteries?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này giặt máy được không?",
+  "en": "Can this be machine washed?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này có mùi thơm không?",
+  "en": "Does this have a nice scent?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn có hàng tương tự không?",
+  "en": "Do you have anything similar?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này bao nhiêu tiền vậy chị?",
+  "en": "How much is this one, ma'am?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này bao nhiêu tiền vậy em?",
+  "en": "How much is this one?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này bao nhiêu tiền vậy bạn?",
+  "en": "How much is this one, my friend?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này bao nhiêu tiền vậy cô?",
+  "en": "How much is this one, miss?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này bao nhiêu tiền vậy chú?",
+  "en": "How much is this one, sir?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này bao nhiêu tiền vậy bác?",
+  "en": "How much is this one, sir?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này bao nhiêu tiền vậy ông?",
+  "en": "How much is this one, sir?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này bao nhiêu tiền vậy bà?",
+  "en": "How much is this one, ma'am?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Anh bán cái này thế nào?",
+  "en": "How do you sell this, sir?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chị bán cái này thế nào?",
+  "en": "How do you sell this, ma'am?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Em bán cái này thế nào?",
+  "en": "How do you sell this?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn bán cái này thế nào?",
+  "en": "How do you sell this, my friend?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cô bán cái này thế nào?",
+  "en": "How do you sell this, miss?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chú bán cái này thế nào?",
+  "en": "How do you sell this, sir?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bác bán cái này thế nào?",
+  "en": "How do you sell this, sir?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ông bán cái này thế nào?",
+  "en": "How do you sell this, sir?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bà bán cái này thế nào?",
+  "en": "How do you sell this, ma'am?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Anh ơi, cái này giá sao?",
+  "en": "Excuse me, sir, what's the price of this?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chị ơi, cái này giá sao?",
+  "en": "Excuse me, ma'am, what's the price of this?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Em ơi, cái này giá sao?",
+  "en": "Excuse me, what's the price of this?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn ơi, cái này giá sao?",
+  "en": "Excuse me, my friend, what's the price of this?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cô ơi, cái này giá sao?",
+  "en": "Excuse me, miss, what's the price of this?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chú ơi, cái này giá sao?",
+  "en": "Excuse me, sir, what's the price of this?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bác ơi, cái này giá sao?",
+  "en": "Excuse me, sir, what's the price of this?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ông ơi, cái này giá sao?",
+  "en": "Excuse me, sir, what's the price of this?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bà ơi, cái này giá sao?",
+  "en": "Excuse me, ma'am, what's the price of this?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Dạ, anh cứ xem thoải mái.",
+  "en": "Please feel free to look around, sir."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Dạ, chị cứ xem thoải mái.",
+  "en": "Please feel free to look around, ma'am."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Dạ, em cứ xem thoải mái.",
+  "en": "Please feel free to look around."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Dạ, bạn cứ xem thoải mái.",
+  "en": "Please feel free to look around, my friend."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Dạ, cô cứ xem thoải mái.",
+  "en": "Please feel free to look around, miss."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Dạ, chú cứ xem thoải mái.",
+  "en": "Please feel free to look around, sir."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Dạ, bác cứ xem thoải mái.",
+  "en": "Please feel free to look around, sir."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Dạ, ông cứ xem thoải mái.",
+  "en": "Please feel free to look around, sir."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Dạ, bà cứ xem thoải mái.",
+  "en": "Please feel free to look around, ma'am."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Anh lấy cái nào?",
+  "en": "Which one would you like, sir?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chị lấy cái nào?",
+  "en": "Which one would you like, ma'am?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Em lấy cái nào?",
+  "en": "Which one would you like?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn lấy cái nào?",
+  "en": "Which one would you like, my friend?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cô lấy cái nào?",
+  "en": "Which one would you like, miss?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chú lấy cái nào?",
+  "en": "Which one would you like, sir?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bác lấy cái nào?",
+  "en": "Which one would you like, sir?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ông lấy cái nào?",
+  "en": "Which one would you like, sir?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bà lấy cái nào?",
+  "en": "Which one would you like, ma'am?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này anh lấy mấy cái?",
+  "en": "How many of these would you like, sir?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này chị lấy mấy cái?",
+  "en": "How many of these would you like, ma'am?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này em lấy mấy cái?",
+  "en": "How many of these would you like?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này bạn lấy mấy cái?",
+  "en": "How many of these would you like, my friend?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này cô lấy mấy cái?",
+  "en": "How many of these would you like, miss?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này chú lấy mấy cái?",
+  "en": "How many of these would you like, sir?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này bác lấy mấy cái?",
+  "en": "How many of these would you like, sir?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này ông lấy mấy cái?",
+  "en": "How many of these would you like, sir?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này bà lấy mấy cái?",
+  "en": "How many of these would you like, ma'am?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái áo này giá bao nhiêu?",
+  "en": "How much is this shirt?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái áo này bao nhiêu tiền vậy?",
+  "en": "What's the price of this shirt?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn thử cái áo này.",
+  "en": "I'd like to try on this shirt."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái áo này có cỡ lớn hơn không?",
+  "en": "Does this shirt come in a bigger size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái áo này có cỡ nhỏ hơn không?",
+  "en": "Does this shirt come in a smaller size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái áo này làm bằng chất liệu gì?",
+  "en": "What is this shirt made of?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái áo này có màu khác không?",
+  "en": "Does this shirt come in other colors?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy cái áo này.",
+  "en": "I'll take this shirt."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái áo này giặt có bị phai màu không?",
+  "en": "Will this shirt fade in the wash?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc áo dài này giá bao nhiêu?",
+  "en": "How much is this ao dai?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc áo dài này bao nhiêu tiền vậy?",
+  "en": "What's the price of this ao dai?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn thử chiếc áo dài này.",
+  "en": "I'd like to try on this ao dai."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc áo dài này có cỡ lớn hơn không?",
+  "en": "Does this ao dai come in a bigger size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc áo dài này có cỡ nhỏ hơn không?",
+  "en": "Does this ao dai come in a smaller size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc áo dài này làm bằng chất liệu gì?",
+  "en": "What is this ao dai made of?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc áo dài này có màu khác không?",
+  "en": "Does this ao dai come in other colors?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy chiếc áo dài này.",
+  "en": "I'll take this ao dai."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc áo dài này giặt có bị phai màu không?",
+  "en": "Will this ao dai fade in the wash?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái quần này giá bao nhiêu?",
+  "en": "How much are these pants?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái quần này bao nhiêu tiền vậy?",
+  "en": "What's the price of these pants?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn thử cái quần này.",
+  "en": "I'd like to try on these pants."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái quần này có cỡ lớn hơn không?",
+  "en": "Do these pants come in a bigger size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái quần này có cỡ nhỏ hơn không?",
+  "en": "Do these pants come in a smaller size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái quần này làm bằng chất liệu gì?",
+  "en": "What are these pants made of?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái quần này có màu khác không?",
+  "en": "Do these pants come in other colors?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy cái quần này.",
+  "en": "I'll take these pants."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái quần này giặt có bị phai màu không?",
+  "en": "Will these pants fade in the wash?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc váy này giá bao nhiêu?",
+  "en": "How much is this dress?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc váy này bao nhiêu tiền vậy?",
+  "en": "What's the price of this dress?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn thử chiếc váy này.",
+  "en": "I'd like to try on this dress."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc váy này có cỡ lớn hơn không?",
+  "en": "Does this dress come in a bigger size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc váy này có cỡ nhỏ hơn không?",
+  "en": "Does this dress come in a smaller size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc váy này làm bằng chất liệu gì?",
+  "en": "What is this dress made of?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc váy này có màu khác không?",
+  "en": "Does this dress come in other colors?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy chiếc váy này.",
+  "en": "I'll take this dress."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc váy này giặt có bị phai màu không?",
+  "en": "Will this dress fade in the wash?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái nón này giá bao nhiêu?",
+  "en": "How much is this hat?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái nón này bao nhiêu tiền vậy?",
+  "en": "What's the price of this hat?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn thử cái nón này.",
+  "en": "I'd like to try on this hat."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái nón này có cỡ lớn hơn không?",
+  "en": "Does this hat come in a bigger size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái nón này có cỡ nhỏ hơn không?",
+  "en": "Does this hat come in a smaller size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái nón này làm bằng chất liệu gì?",
+  "en": "What is this hat made of?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái nón này có màu khác không?",
+  "en": "Does this hat come in other colors?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy cái nón này.",
+  "en": "I'll take this hat."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái nón này giặt có bị phai màu không?",
+  "en": "Will this hat fade in the wash?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc khăn này giá bao nhiêu?",
+  "en": "How much is this scarf?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc khăn này bao nhiêu tiền vậy?",
+  "en": "What's the price of this scarf?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn thử chiếc khăn này.",
+  "en": "I'd like to try on this scarf."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc khăn này có cỡ lớn hơn không?",
+  "en": "Does this scarf come in a bigger size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc khăn này có cỡ nhỏ hơn không?",
+  "en": "Does this scarf come in a smaller size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc khăn này làm bằng chất liệu gì?",
+  "en": "What is this scarf made of?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc khăn này có màu khác không?",
+  "en": "Does this scarf come in other colors?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy chiếc khăn này.",
+  "en": "I'll take this scarf."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chiếc khăn này giặt có bị phai màu không?",
+  "en": "Will this scarf fade in the wash?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Đôi dép này giá bao nhiêu?",
+  "en": "How much are these sandals?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Đôi dép này bao nhiêu tiền vậy?",
+  "en": "What's the price of these sandals?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn thử đôi dép này.",
+  "en": "I'd like to try on these sandals."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Đôi dép này có cỡ lớn hơn không?",
+  "en": "Do these sandals come in a bigger size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Đôi dép này có cỡ nhỏ hơn không?",
+  "en": "Do these sandals come in a smaller size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Đôi dép này làm bằng chất liệu gì?",
+  "en": "What are these sandals made of?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Đôi dép này có màu khác không?",
+  "en": "Do these sandals come in other colors?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy đôi dép này.",
+  "en": "I'll take these sandals."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Đôi dép này giặt có bị phai màu không?",
+  "en": "Will these sandals fade in the wash?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Đôi giày này giá bao nhiêu?",
+  "en": "How much are these shoes?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Đôi giày này bao nhiêu tiền vậy?",
+  "en": "What's the price of these shoes?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn thử đôi giày này.",
+  "en": "I'd like to try on these shoes."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Đôi giày này có cỡ lớn hơn không?",
+  "en": "Do these shoes come in a bigger size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Đôi giày này có cỡ nhỏ hơn không?",
+  "en": "Do these shoes come in a smaller size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Đôi giày này làm bằng chất liệu gì?",
+  "en": "What are these shoes made of?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Đôi giày này có màu khác không?",
+  "en": "Do these shoes come in other colors?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy đôi giày này.",
+  "en": "I'll take these shoes."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái túi này giá bao nhiêu?",
+  "en": "How much is this bag?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái túi này bao nhiêu tiền vậy?",
+  "en": "What's the price of this bag?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn thử cái túi này.",
+  "en": "I'd like to try on this bag."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái túi này có cỡ lớn hơn không?",
+  "en": "Does this bag come in a bigger size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái túi này có cỡ nhỏ hơn không?",
+  "en": "Does this bag come in a smaller size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái túi này làm bằng chất liệu gì?",
+  "en": "What is this bag made of?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái túi này có màu khác không?",
+  "en": "Does this bag come in other colors?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy cái túi này.",
+  "en": "I'll take this bag."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái túi này giặt có bị phai màu không?",
+  "en": "Will this bag fade in the wash?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái ví này giá bao nhiêu?",
+  "en": "How much is this wallet?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái ví này bao nhiêu tiền vậy?",
+  "en": "What's the price of this wallet?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn thử cái ví này.",
+  "en": "I'd like to try on this wallet."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái ví này có cỡ lớn hơn không?",
+  "en": "Does this wallet come in a bigger size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái ví này có cỡ nhỏ hơn không?",
+  "en": "Does this wallet come in a smaller size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái ví này làm bằng chất liệu gì?",
+  "en": "What is this wallet made of?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái ví này có màu khác không?",
+  "en": "Does this wallet come in other colors?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy cái ví này.",
+  "en": "I'll take this wallet."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái ví này giặt có bị phai màu không?",
+  "en": "Will this wallet fade in the wash?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái thắt lưng này giá bao nhiêu?",
+  "en": "How much is this belt?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái thắt lưng này bao nhiêu tiền vậy?",
+  "en": "What's the price of this belt?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn thử cái thắt lưng này.",
+  "en": "I'd like to try on this belt."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái thắt lưng này có cỡ lớn hơn không?",
+  "en": "Does this belt come in a bigger size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái thắt lưng này có cỡ nhỏ hơn không?",
+  "en": "Does this belt come in a smaller size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái thắt lưng này làm bằng chất liệu gì?",
+  "en": "What is this belt made of?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái thắt lưng này có màu khác không?",
+  "en": "Does this belt come in other colors?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy cái thắt lưng này.",
+  "en": "I'll take this belt."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái thắt lưng này giặt có bị phai màu không?",
+  "en": "Will this belt fade in the wash?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái áo khoác này giá bao nhiêu?",
+  "en": "How much is this jacket?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái áo khoác này bao nhiêu tiền vậy?",
+  "en": "What's the price of this jacket?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn thử cái áo khoác này.",
+  "en": "I'd like to try on this jacket."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái áo khoác này có cỡ lớn hơn không?",
+  "en": "Does this jacket come in a bigger size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái áo khoác này có cỡ nhỏ hơn không?",
+  "en": "Does this jacket come in a smaller size?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái áo khoác này làm bằng chất liệu gì?",
+  "en": "What is this jacket made of?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái áo khoác này có màu khác không?",
+  "en": "Does this jacket come in other colors?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy cái áo khoác này.",
+  "en": "I'll take this jacket."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái áo khoác này giặt có bị phai màu không?",
+  "en": "Will this jacket fade in the wash?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Xoài một ký giá bao nhiêu?",
+  "en": "How much is a kilo of mangoes?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký xoài.",
+  "en": "Give me half a kilo of mangoes."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký xoài.",
+  "en": "Give me one kilo of mangoes."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký xoài.",
+  "en": "Give me two kilos of mangoes."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán xoài không?",
+  "en": "Do you sell mangoes here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua xoài.",
+  "en": "I'd like to buy some mangoes."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử xoài nhé?",
+  "en": "Would you like to taste the mangoes?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chuối một ký giá bao nhiêu?",
+  "en": "How much is a kilo of bananas?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký chuối.",
+  "en": "Give me half a kilo of bananas."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký chuối.",
+  "en": "Give me one kilo of bananas."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký chuối.",
+  "en": "Give me two kilos of bananas."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán chuối không?",
+  "en": "Do you sell bananas here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua chuối.",
+  "en": "I'd like to buy some bananas."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử chuối nhé?",
+  "en": "Would you like to taste the bananas?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cam một ký giá bao nhiêu?",
+  "en": "How much is a kilo of oranges?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký cam.",
+  "en": "Give me half a kilo of oranges."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký cam.",
+  "en": "Give me one kilo of oranges."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký cam.",
+  "en": "Give me two kilos of oranges."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán cam không?",
+  "en": "Do you sell oranges here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua cam.",
+  "en": "I'd like to buy some oranges."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử cam nhé?",
+  "en": "Would you like to taste the oranges?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Thanh long một ký giá bao nhiêu?",
+  "en": "How much is a kilo of dragon fruit?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký thanh long.",
+  "en": "Give me half a kilo of dragon fruit."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký thanh long.",
+  "en": "Give me one kilo of dragon fruit."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký thanh long.",
+  "en": "Give me two kilos of dragon fruit."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán thanh long không?",
+  "en": "Do you sell dragon fruit here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua thanh long.",
+  "en": "I'd like to buy some dragon fruit."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử thanh long nhé?",
+  "en": "Would you like to taste the dragon fruit?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Sầu riêng một ký giá bao nhiêu?",
+  "en": "How much is a kilo of durian?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký sầu riêng.",
+  "en": "Give me half a kilo of durian."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký sầu riêng.",
+  "en": "Give me one kilo of durian."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký sầu riêng.",
+  "en": "Give me two kilos of durian."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán sầu riêng không?",
+  "en": "Do you sell durian here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua sầu riêng.",
+  "en": "I'd like to buy some durian."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử sầu riêng nhé?",
+  "en": "Would you like to taste the durian?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chôm chôm một ký giá bao nhiêu?",
+  "en": "How much is a kilo of rambutans?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký chôm chôm.",
+  "en": "Give me half a kilo of rambutans."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký chôm chôm.",
+  "en": "Give me one kilo of rambutans."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký chôm chôm.",
+  "en": "Give me two kilos of rambutans."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán chôm chôm không?",
+  "en": "Do you sell rambutans here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua chôm chôm.",
+  "en": "I'd like to buy some rambutans."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử chôm chôm nhé?",
+  "en": "Would you like to taste the rambutans?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Nhãn một ký giá bao nhiêu?",
+  "en": "How much is a kilo of longans?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký nhãn.",
+  "en": "Give me half a kilo of longans."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký nhãn.",
+  "en": "Give me one kilo of longans."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký nhãn.",
+  "en": "Give me two kilos of longans."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán nhãn không?",
+  "en": "Do you sell longans here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua nhãn.",
+  "en": "I'd like to buy some longans."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử nhãn nhé?",
+  "en": "Would you like to taste the longans?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Vải một ký giá bao nhiêu?",
+  "en": "How much is a kilo of lychees?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký vải.",
+  "en": "Give me half a kilo of lychees."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký vải.",
+  "en": "Give me one kilo of lychees."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký vải.",
+  "en": "Give me two kilos of lychees."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán vải không?",
+  "en": "Do you sell lychees here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua vải.",
+  "en": "I'd like to buy some lychees."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử vải nhé?",
+  "en": "Would you like to taste the lychees?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Dưa hấu một ký giá bao nhiêu?",
+  "en": "How much is a kilo of watermelon?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký dưa hấu.",
+  "en": "Give me half a kilo of watermelon."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký dưa hấu.",
+  "en": "Give me one kilo of watermelon."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký dưa hấu.",
+  "en": "Give me two kilos of watermelon."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán dưa hấu không?",
+  "en": "Do you sell watermelon here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua dưa hấu.",
+  "en": "I'd like to buy some watermelon."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử dưa hấu nhé?",
+  "en": "Would you like to taste the watermelon?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Hạt điều một ký giá bao nhiêu?",
+  "en": "How much is a kilo of cashew nuts?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký hạt điều.",
+  "en": "Give me half a kilo of cashew nuts."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký hạt điều.",
+  "en": "Give me one kilo of cashew nuts."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký hạt điều.",
+  "en": "Give me two kilos of cashew nuts."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán hạt điều không?",
+  "en": "Do you sell cashew nuts here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua hạt điều.",
+  "en": "I'd like to buy some cashew nuts."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử hạt điều nhé?",
+  "en": "Would you like to taste the cashew nuts?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cà phê một ký giá bao nhiêu?",
+  "en": "How much is a kilo of coffee?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký cà phê.",
+  "en": "Give me half a kilo of coffee."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký cà phê.",
+  "en": "Give me one kilo of coffee."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký cà phê.",
+  "en": "Give me two kilos of coffee."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán cà phê không?",
+  "en": "Do you sell coffee here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua cà phê.",
+  "en": "I'd like to buy some coffee."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử cà phê nhé?",
+  "en": "Would you like to taste the coffee?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Trà một ký giá bao nhiêu?",
+  "en": "How much is a kilo of tea?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký trà.",
+  "en": "Give me half a kilo of tea."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký trà.",
+  "en": "Give me one kilo of tea."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký trà.",
+  "en": "Give me two kilos of tea."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán trà không?",
+  "en": "Do you sell tea here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua trà.",
+  "en": "I'd like to buy some tea."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử trà nhé?",
+  "en": "Would you like to taste the tea?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Nước mắm một ký giá bao nhiêu?",
+  "en": "How much is a kilo of fish sauce?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký nước mắm.",
+  "en": "Give me half a kilo of fish sauce."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký nước mắm.",
+  "en": "Give me one kilo of fish sauce."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký nước mắm.",
+  "en": "Give me two kilos of fish sauce."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán nước mắm không?",
+  "en": "Do you sell fish sauce here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua nước mắm.",
+  "en": "I'd like to buy some fish sauce."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử nước mắm nhé?",
+  "en": "Would you like to taste the fish sauce?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tiêu một ký giá bao nhiêu?",
+  "en": "How much is a kilo of pepper?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký tiêu.",
+  "en": "Give me half a kilo of pepper."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký tiêu.",
+  "en": "Give me one kilo of pepper."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký tiêu.",
+  "en": "Give me two kilos of pepper."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán tiêu không?",
+  "en": "Do you sell pepper here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua tiêu.",
+  "en": "I'd like to buy some pepper."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử tiêu nhé?",
+  "en": "Would you like to taste the pepper?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Kẹo dừa một ký giá bao nhiêu?",
+  "en": "How much is a kilo of coconut candy?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký kẹo dừa.",
+  "en": "Give me half a kilo of coconut candy."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký kẹo dừa.",
+  "en": "Give me one kilo of coconut candy."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký kẹo dừa.",
+  "en": "Give me two kilos of coconut candy."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán kẹo dừa không?",
+  "en": "Do you sell coconut candy here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua kẹo dừa.",
+  "en": "I'd like to buy some coconut candy."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử kẹo dừa nhé?",
+  "en": "Would you like to taste the coconut candy?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mực khô một ký giá bao nhiêu?",
+  "en": "How much is a kilo of dried squid?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký mực khô.",
+  "en": "Give me half a kilo of dried squid."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký mực khô.",
+  "en": "Give me one kilo of dried squid."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký mực khô.",
+  "en": "Give me two kilos of dried squid."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán mực khô không?",
+  "en": "Do you sell dried squid here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua mực khô.",
+  "en": "I'd like to buy some dried squid."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử mực khô nhé?",
+  "en": "Would you like to taste the dried squid?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôm khô một ký giá bao nhiêu?",
+  "en": "How much is a kilo of dried shrimp?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký tôm khô.",
+  "en": "Give me half a kilo of dried shrimp."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký tôm khô.",
+  "en": "Give me one kilo of dried shrimp."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký tôm khô.",
+  "en": "Give me two kilos of dried shrimp."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán tôm khô không?",
+  "en": "Do you sell dried shrimp here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua tôm khô.",
+  "en": "I'd like to buy some dried shrimp."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử tôm khô nhé?",
+  "en": "Would you like to taste the dried shrimp?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mật ong một ký giá bao nhiêu?",
+  "en": "How much is a kilo of honey?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký mật ong.",
+  "en": "Give me half a kilo of honey."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký mật ong.",
+  "en": "Give me one kilo of honey."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký mật ong.",
+  "en": "Give me two kilos of honey."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán mật ong không?",
+  "en": "Do you sell honey here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua mật ong.",
+  "en": "I'd like to buy some honey."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử mật ong nhé?",
+  "en": "Would you like to taste the honey?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Rau một ký giá bao nhiêu?",
+  "en": "How much is a kilo of vegetables?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký rau.",
+  "en": "Give me half a kilo of vegetables."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký rau.",
+  "en": "Give me one kilo of vegetables."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký rau.",
+  "en": "Give me two kilos of vegetables."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán rau không?",
+  "en": "Do you sell vegetables here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua rau.",
+  "en": "I'd like to buy some vegetables."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử rau nhé?",
+  "en": "Would you like to taste the vegetables?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Thịt heo một ký giá bao nhiêu?",
+  "en": "How much is a kilo of pork?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký thịt heo.",
+  "en": "Give me half a kilo of pork."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký thịt heo.",
+  "en": "Give me one kilo of pork."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký thịt heo.",
+  "en": "Give me two kilos of pork."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán thịt heo không?",
+  "en": "Do you sell pork here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua thịt heo.",
+  "en": "I'd like to buy some pork."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử thịt heo nhé?",
+  "en": "Would you like to taste the pork?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cá một ký giá bao nhiêu?",
+  "en": "How much is a kilo of fish?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký cá.",
+  "en": "Give me half a kilo of fish."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký cá.",
+  "en": "Give me one kilo of fish."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký cá.",
+  "en": "Give me two kilos of fish."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán cá không?",
+  "en": "Do you sell fish here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua cá.",
+  "en": "I'd like to buy some fish."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử cá nhé?",
+  "en": "Would you like to taste the fish?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Gạo một ký giá bao nhiêu?",
+  "en": "How much is a kilo of rice?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký gạo.",
+  "en": "Give me half a kilo of rice."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký gạo.",
+  "en": "Give me one kilo of rice."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký gạo.",
+  "en": "Give me two kilos of rice."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán gạo không?",
+  "en": "Do you sell rice here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua gạo.",
+  "en": "I'd like to buy some rice."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử gạo nhé?",
+  "en": "Would you like to taste the rice?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Đường một ký giá bao nhiêu?",
+  "en": "How much is a kilo of sugar?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký đường.",
+  "en": "Give me half a kilo of sugar."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký đường.",
+  "en": "Give me one kilo of sugar."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký đường.",
+  "en": "Give me two kilos of sugar."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán đường không?",
+  "en": "Do you sell sugar here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua đường.",
+  "en": "I'd like to buy some sugar."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử đường nhé?",
+  "en": "Would you like to taste the sugar?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Muối một ký giá bao nhiêu?",
+  "en": "How much is a kilo of salt?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký muối.",
+  "en": "Give me half a kilo of salt."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký muối.",
+  "en": "Give me one kilo of salt."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký muối.",
+  "en": "Give me two kilos of salt."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán muối không?",
+  "en": "Do you sell salt here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua muối.",
+  "en": "I'd like to buy some salt."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử muối nhé?",
+  "en": "Would you like to taste the salt?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bánh tráng một ký giá bao nhiêu?",
+  "en": "How much is a kilo of rice paper?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi nửa ký bánh tráng.",
+  "en": "Give me half a kilo of rice paper."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi một ký bánh tráng.",
+  "en": "Give me one kilo of rice paper."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cho tôi hai ký bánh tráng.",
+  "en": "Give me two kilos of rice paper."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây có bán bánh tráng không?",
+  "en": "Do you sell rice paper here?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi muốn mua bánh tráng.",
+  "en": "I'd like to buy some rice paper."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn nếm thử bánh tráng nhé?",
+  "en": "Would you like to taste the rice paper?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có màu đỏ không?",
+  "en": "Do you have it in red?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi thích màu đỏ hơn.",
+  "en": "I prefer the red one."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có màu xanh dương không?",
+  "en": "Do you have it in blue?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi thích màu xanh dương hơn.",
+  "en": "I prefer the blue one."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có màu xanh lá không?",
+  "en": "Do you have it in green?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi thích màu xanh lá hơn.",
+  "en": "I prefer the green one."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có màu đen không?",
+  "en": "Do you have it in black?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi thích màu đen hơn.",
+  "en": "I prefer the black one."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có màu trắng không?",
+  "en": "Do you have it in white?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi thích màu trắng hơn.",
+  "en": "I prefer the white one."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có màu vàng không?",
+  "en": "Do you have it in yellow?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi thích màu vàng hơn.",
+  "en": "I prefer the yellow one."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có màu hồng không?",
+  "en": "Do you have it in pink?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi thích màu hồng hơn.",
+  "en": "I prefer the pink one."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có màu nâu không?",
+  "en": "Do you have it in brown?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi thích màu nâu hơn.",
+  "en": "I prefer the brown one."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có màu tím không?",
+  "en": "Do you have it in purple?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi thích màu tím hơn.",
+  "en": "I prefer the purple one."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có màu cam không?",
+  "en": "Do you have it in orange?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi thích màu cam hơn.",
+  "en": "I prefer the orange one."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có màu xám không?",
+  "en": "Do you have it in gray?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi thích màu xám hơn.",
+  "en": "I prefer the gray one."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Có màu bạc không?",
+  "en": "Do you have it in silver?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi thích màu bạc hơn.",
+  "en": "I prefer the silver one."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy hai cái.",
+  "en": "I'll take two."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy ba cái.",
+  "en": "I'll take three."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy bốn cái.",
+  "en": "I'll take four."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy năm cái.",
+  "en": "I'll take five."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy sáu cái.",
+  "en": "I'll take six."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy bảy cái.",
+  "en": "I'll take seven."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy tám cái.",
+  "en": "I'll take eight."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy chín cái.",
+  "en": "I'll take nine."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy mười cái.",
+  "en": "I'll take ten."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy mười một cái.",
+  "en": "I'll take eleven."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Tôi lấy mười hai cái.",
+  "en": "I'll take twelve."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Món này giá 10.000 đồng.",
+  "en": "This item costs ten thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Món này giá mười lăm nghìn đồng.",
+  "en": "This item costs fifteen thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Món này giá 20 nghìn.",
+  "en": "This item costs twenty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Món này giá 30.000 đồng.",
+  "en": "This item costs thirty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Món này giá bốn mươi nghìn đồng.",
+  "en": "This item costs forty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Món này giá 50 nghìn.",
+  "en": "This item costs fifty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Món này giá 60k.",
+  "en": "This item costs sixty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Món này giá 70.000 đồng.",
+  "en": "This item costs seventy thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Món này giá tám mươi nghìn đồng.",
+  "en": "This item costs eighty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Món này giá 100 nghìn.",
+  "en": "This item costs one hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Món này giá 150.000 đồng.",
+  "en": "This item costs one hundred fifty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Món này giá hai trăm nghìn đồng.",
+  "en": "This item costs two hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Món này giá 250 nghìn.",
+  "en": "This item costs two hundred fifty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Món này giá 500.000 đồng.",
+  "en": "This item costs five hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Món này giá 1 triệu.",
+  "en": "This item costs one million dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này mười nghìn đồng thôi.",
+  "en": "This one is only ten thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này 15 nghìn thôi.",
+  "en": "This one is only fifteen thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này 20k thôi.",
+  "en": "This one is only twenty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này 25.000 đồng thôi.",
+  "en": "This one is only twenty-five thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này ba mươi nghìn đồng thôi.",
+  "en": "This one is only thirty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này 40 nghìn thôi.",
+  "en": "This one is only forty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này 50k thôi.",
+  "en": "This one is only fifty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này 60.000 đồng thôi.",
+  "en": "This one is only sixty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này bảy mươi nghìn đồng thôi.",
+  "en": "This one is only seventy thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này 80 nghìn thôi.",
+  "en": "This one is only eighty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này 100k thôi.",
+  "en": "This one is only one hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này 120.000 đồng thôi.",
+  "en": "This one is only one hundred twenty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này một trăm năm mươi nghìn đồng thôi.",
+  "en": "This one is only one hundred fifty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này 200 nghìn thôi.",
+  "en": "This one is only two hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này 300.000 đồng thôi.",
+  "en": "This one is only three hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này năm trăm nghìn đồng thôi.",
+  "en": "This one is only five hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này 1.000.000 đồng thôi.",
+  "en": "This one is only one million dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá niêm yết là 10 nghìn.",
+  "en": "The listed price is ten thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá niêm yết là 15k.",
+  "en": "The listed price is fifteen thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá niêm yết là 20.000 đồng.",
+  "en": "The listed price is twenty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá niêm yết là hai mươi lăm nghìn đồng.",
+  "en": "The listed price is twenty-five thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá niêm yết là 30 nghìn.",
+  "en": "The listed price is thirty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá niêm yết là 40k.",
+  "en": "The listed price is forty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá niêm yết là 50.000 đồng.",
+  "en": "The listed price is fifty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá niêm yết là sáu mươi nghìn đồng.",
+  "en": "The listed price is sixty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá niêm yết là 70 nghìn.",
+  "en": "The listed price is seventy thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá niêm yết là 80k.",
+  "en": "The listed price is eighty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá niêm yết là 100.000 đồng.",
+  "en": "The listed price is one hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá niêm yết là một trăm hai mươi nghìn đồng.",
+  "en": "The listed price is one hundred twenty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá niêm yết là 150 nghìn.",
+  "en": "The listed price is one hundred fifty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá niêm yết là 200k.",
+  "en": "The listed price is two hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá niêm yết là 250.000 đồng.",
+  "en": "The listed price is two hundred fifty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá niêm yết là ba trăm nghìn đồng.",
+  "en": "The listed price is three hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá niêm yết là 500 nghìn.",
+  "en": "The listed price is five hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá niêm yết là một triệu đồng.",
+  "en": "The listed price is one million dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn chỉ cần trả 10k.",
+  "en": "You only need to pay ten thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn chỉ cần trả 15.000 đồng.",
+  "en": "You only need to pay fifteen thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn chỉ cần trả hai mươi nghìn đồng.",
+  "en": "You only need to pay twenty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn chỉ cần trả 25 nghìn.",
+  "en": "You only need to pay twenty-five thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn chỉ cần trả 30k.",
+  "en": "You only need to pay thirty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn chỉ cần trả 40.000 đồng.",
+  "en": "You only need to pay forty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn chỉ cần trả năm mươi nghìn đồng.",
+  "en": "You only need to pay fifty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn chỉ cần trả 60 nghìn.",
+  "en": "You only need to pay sixty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn chỉ cần trả 70k.",
+  "en": "You only need to pay seventy thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn chỉ cần trả 80.000 đồng.",
+  "en": "You only need to pay eighty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn chỉ cần trả một trăm nghìn đồng.",
+  "en": "You only need to pay one hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn chỉ cần trả 120 nghìn.",
+  "en": "You only need to pay one hundred twenty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn chỉ cần trả 200.000 đồng.",
+  "en": "You only need to pay two hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn chỉ cần trả hai trăm năm mươi nghìn đồng.",
+  "en": "You only need to pay two hundred fifty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn chỉ cần trả 300 nghìn.",
+  "en": "You only need to pay three hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn chỉ cần trả 500k.",
+  "en": "You only need to pay five hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Bạn chỉ cần trả 1 triệu.",
+  "en": "You only need to pay one million dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua hai cái, tôi tính 10.000 đồng.",
+  "en": "If you buy two, I'll charge ten thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua hai cái, tôi tính mười lăm nghìn đồng.",
+  "en": "If you buy two, I'll charge fifteen thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua hai cái, tôi tính 20 nghìn.",
+  "en": "If you buy two, I'll charge twenty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua hai cái, tôi tính 25k.",
+  "en": "If you buy two, I'll charge twenty-five thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua hai cái, tôi tính 30.000 đồng.",
+  "en": "If you buy two, I'll charge thirty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua hai cái, tôi tính bốn mươi nghìn đồng.",
+  "en": "If you buy two, I'll charge forty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua hai cái, tôi tính 50 nghìn.",
+  "en": "If you buy two, I'll charge fifty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua hai cái, tôi tính 60k.",
+  "en": "If you buy two, I'll charge sixty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua hai cái, tôi tính 70.000 đồng.",
+  "en": "If you buy two, I'll charge seventy thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua hai cái, tôi tính tám mươi nghìn đồng.",
+  "en": "If you buy two, I'll charge eighty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua hai cái, tôi tính 100 nghìn.",
+  "en": "If you buy two, I'll charge one hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua hai cái, tôi tính 120k.",
+  "en": "If you buy two, I'll charge one hundred twenty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua hai cái, tôi tính 150.000 đồng.",
+  "en": "If you buy two, I'll charge one hundred fifty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua hai cái, tôi tính hai trăm nghìn đồng.",
+  "en": "If you buy two, I'll charge two hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua hai cái, tôi tính 250 nghìn.",
+  "en": "If you buy two, I'll charge two hundred fifty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua hai cái, tôi tính 300k.",
+  "en": "If you buy two, I'll charge three hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua hai cái, tôi tính 500.000 đồng.",
+  "en": "If you buy two, I'll charge five hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Mua hai cái, tôi tính 1.000.000 đồng.",
+  "en": "If you buy two, I'll charge one million dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Một ký giá mười nghìn đồng.",
+  "en": "It's ten thousand dong per kilo."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Một ký giá 15 nghìn.",
+  "en": "It's fifteen thousand dong per kilo."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Một ký giá 20k.",
+  "en": "It's twenty thousand dong per kilo."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Một ký giá 25.000 đồng.",
+  "en": "It's twenty-five thousand dong per kilo."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Một ký giá ba mươi nghìn đồng.",
+  "en": "It's thirty thousand dong per kilo."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Một ký giá 40 nghìn.",
+  "en": "It's forty thousand dong per kilo."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Một ký giá 50k.",
+  "en": "It's fifty thousand dong per kilo."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Một ký giá 60.000 đồng.",
+  "en": "It's sixty thousand dong per kilo."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Một ký giá bảy mươi nghìn đồng.",
+  "en": "It's seventy thousand dong per kilo."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Một ký giá 80 nghìn.",
+  "en": "It's eighty thousand dong per kilo."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Một ký giá 100k.",
+  "en": "It's one hundred thousand dong per kilo."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Một ký giá 120.000 đồng.",
+  "en": "It's one hundred twenty thousand dong per kilo."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Một ký giá một trăm năm mươi nghìn đồng.",
+  "en": "It's one hundred fifty thousand dong per kilo."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Một ký giá 200 nghìn.",
+  "en": "It's two hundred thousand dong per kilo."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Một ký giá 300.000 đồng.",
+  "en": "It's three hundred thousand dong per kilo."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Một ký giá năm trăm nghìn đồng.",
+  "en": "It's five hundred thousand dong per kilo."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái kia giá 10 nghìn.",
+  "en": "That one is ten thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái kia giá 15k.",
+  "en": "That one is fifteen thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái kia giá 20.000 đồng.",
+  "en": "That one is twenty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái kia giá hai mươi lăm nghìn đồng.",
+  "en": "That one is twenty-five thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái kia giá 30 nghìn.",
+  "en": "That one is thirty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái kia giá 40k.",
+  "en": "That one is forty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái kia giá 50.000 đồng.",
+  "en": "That one is fifty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái kia giá sáu mươi nghìn đồng.",
+  "en": "That one is sixty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái kia giá 70 nghìn.",
+  "en": "That one is seventy thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái kia giá 80k.",
+  "en": "That one is eighty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái kia giá 100.000 đồng.",
+  "en": "That one is one hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái kia giá một trăm hai mươi nghìn đồng.",
+  "en": "That one is one hundred twenty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái kia giá 150 nghìn.",
+  "en": "That one is one hundred fifty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái kia giá 200k.",
+  "en": "That one is two hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái kia giá 250.000 đồng.",
+  "en": "That one is two hundred fifty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái kia giá ba trăm nghìn đồng.",
+  "en": "That one is three hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái kia giá 500 nghìn.",
+  "en": "That one is five hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái kia giá 1 triệu.",
+  "en": "That one is one million dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây mọi thứ đều 10k.",
+  "en": "Everything here is ten thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây mọi thứ đều 15.000 đồng.",
+  "en": "Everything here is fifteen thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây mọi thứ đều hai mươi nghìn đồng.",
+  "en": "Everything here is twenty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây mọi thứ đều 25 nghìn.",
+  "en": "Everything here is twenty-five thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây mọi thứ đều 30k.",
+  "en": "Everything here is thirty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây mọi thứ đều 40.000 đồng.",
+  "en": "Everything here is forty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây mọi thứ đều năm mươi nghìn đồng.",
+  "en": "Everything here is fifty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây mọi thứ đều 60 nghìn.",
+  "en": "Everything here is sixty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây mọi thứ đều 70k.",
+  "en": "Everything here is seventy thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây mọi thứ đều 80.000 đồng.",
+  "en": "Everything here is eighty thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Ở đây mọi thứ đều một trăm nghìn đồng.",
+  "en": "Everything here is one hundred thousand dong."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này giá 10.000 đồng một cái.",
+  "en": "This is ten thousand dong each."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này giá mười lăm nghìn đồng một cái.",
+  "en": "This is fifteen thousand dong each."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này giá 20 nghìn một cái.",
+  "en": "This is twenty thousand dong each."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này giá 25k một cái.",
+  "en": "This is twenty-five thousand dong each."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này giá 30.000 đồng một cái.",
+  "en": "This is thirty thousand dong each."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này giá bốn mươi nghìn đồng một cái.",
+  "en": "This is forty thousand dong each."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này giá 50 nghìn một cái.",
+  "en": "This is fifty thousand dong each."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này giá 60k một cái.",
+  "en": "This is sixty thousand dong each."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này giá 70.000 đồng một cái.",
+  "en": "This is seventy thousand dong each."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này giá tám mươi nghìn đồng một cái.",
+  "en": "This is eighty thousand dong each."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này giá 100 nghìn một cái.",
+  "en": "This is one hundred thousand dong each."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này giá 120k một cái.",
+  "en": "This is one hundred twenty thousand dong each."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này giá 150.000 đồng một cái.",
+  "en": "This is one hundred fifty thousand dong each."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này giá hai trăm nghìn đồng một cái.",
+  "en": "This is two hundred thousand dong each."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này giá 250 nghìn một cái.",
+  "en": "This is two hundred fifty thousand dong each."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này giá 300k một cái.",
+  "en": "This is three hundred thousand dong each."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này giá 500.000 đồng một cái.",
+  "en": "This is five hundred thousand dong each."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Cái này giá một triệu đồng một cái.",
+  "en": "This is one million dong each."
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá mười nghìn đồng đúng không?",
+  "en": "Is that ten thousand dong, right?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá 15 nghìn đúng không?",
+  "en": "Is that fifteen thousand dong, right?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá 20k đúng không?",
+  "en": "Is that twenty thousand dong, right?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá 25.000 đồng đúng không?",
+  "en": "Is that twenty-five thousand dong, right?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá ba mươi nghìn đồng đúng không?",
+  "en": "Is that thirty thousand dong, right?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá 40 nghìn đúng không?",
+  "en": "Is that forty thousand dong, right?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá 50k đúng không?",
+  "en": "Is that fifty thousand dong, right?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá 60.000 đồng đúng không?",
+  "en": "Is that sixty thousand dong, right?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá bảy mươi nghìn đồng đúng không?",
+  "en": "Is that seventy thousand dong, right?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá 80 nghìn đúng không?",
+  "en": "Is that eighty thousand dong, right?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá 100k đúng không?",
+  "en": "Is that one hundred thousand dong, right?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá 120.000 đồng đúng không?",
+  "en": "Is that one hundred twenty thousand dong, right?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá một trăm năm mươi nghìn đồng đúng không?",
+  "en": "Is that one hundred fifty thousand dong, right?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá 200 nghìn đúng không?",
+  "en": "Is that two hundred thousand dong, right?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá 250k đúng không?",
+  "en": "Is that two hundred fifty thousand dong, right?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá 300.000 đồng đúng không?",
+  "en": "Is that three hundred thousand dong, right?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá năm trăm nghìn đồng đúng không?",
+  "en": "Is that five hundred thousand dong, right?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Giá 1 triệu đúng không?",
+  "en": "Is that one million dong, right?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Anh muốn mua gì?",
+  "en": "What would you like to buy?"
+ },
+ {
+  "topic": "shopping_prices",
+  "vi": "Chị muốn mua gì?",
+  "en": "What would you like to buy?"
+ }
+]

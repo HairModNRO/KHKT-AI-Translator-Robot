@@ -1,0 +1,2027 @@
+[
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn bắt taxi.",
+  "en": "I'd like to catch a taxi."
+ },
+ {
+  "topic": "transport",
+  "vi": "Taxi ở đâu vậy?",
+  "en": "Where can I find a taxi?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh gọi giúp tôi một chiếc taxi được không?",
+  "en": "Can you call a taxi for me?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Chị gọi giúp tôi xe Grab được không?",
+  "en": "Can you book a Grab for me?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi đã đặt xe Grab rồi.",
+  "en": "I've booked a Grab."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe Grab của tôi tới chưa?",
+  "en": "Has my Grab arrived yet?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh là tài xế Grab phải không?",
+  "en": "Are you the Grab driver?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Biển số xe là gì vậy?",
+  "en": "What's the license plate?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi đứng ở trước cổng chợ.",
+  "en": "I'm standing in front of the market gate."
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh đang ở đâu vậy?",
+  "en": "Where are you now?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi thấy anh rồi.",
+  "en": "I can see you."
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh vui lòng đợi tôi hai phút.",
+  "en": "Please wait for me two minutes."
+ },
+ {
+  "topic": "transport",
+  "vi": "Làm ơn bật đồng hồ tính tiền.",
+  "en": "Please turn on the meter."
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh nhớ bật đồng hồ nhé.",
+  "en": "Please remember to use the meter."
+ },
+ {
+  "topic": "transport",
+  "vi": "Đồng hồ chưa bật à?",
+  "en": "Isn't the meter on?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Giá chạy theo đồng hồ hay giá cố định?",
+  "en": "Is it by meter or a fixed price?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi đến sân bay giá bao nhiêu?",
+  "en": "How much to the airport?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi đến khách sạn này bao nhiêu tiền?",
+  "en": "How much to this hotel?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Giá này có hợp lý không?",
+  "en": "Is this price reasonable?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đắt quá, bớt cho tôi đi.",
+  "en": "Too expensive, give me a discount."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi chỉ trả giá này thôi.",
+  "en": "I'll only pay this much."
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chạy theo bản đồ nhé.",
+  "en": "Please follow the map."
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh đi đường nào vậy?",
+  "en": "Which way are you taking?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh đi đường này hơi vòng.",
+  "en": "This route is a bit roundabout."
+ },
+ {
+  "topic": "transport",
+  "vi": "Đừng đi đường vòng nhé.",
+  "en": "Please don't take a detour."
+ },
+ {
+  "topic": "transport",
+  "vi": "Làm ơn đi đường ngắn nhất.",
+  "en": "Please take the shortest route."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tránh đường kẹt xe giúp tôi.",
+  "en": "Please avoid the traffic jams."
+ },
+ {
+  "topic": "transport",
+  "vi": "Đường này kẹt xe quá.",
+  "en": "The traffic is terrible here."
+ },
+ {
+  "topic": "transport",
+  "vi": "Kẹt xe thế này bao lâu mới tới?",
+  "en": "With this traffic, how long until we arrive?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chạy chậm lại một chút.",
+  "en": "Please slow down a little."
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chạy nhanh lên được không?",
+  "en": "Can you go a bit faster?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi đang vội, anh chạy nhanh giúp tôi.",
+  "en": "I'm in a hurry, please go faster."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi đi trễ giờ bay rồi.",
+  "en": "I'm running late for my flight."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi có chuyến bay lúc mười giờ.",
+  "en": "I have a flight at ten o'clock."
+ },
+ {
+  "topic": "transport",
+  "vi": "Làm ơn bật máy lạnh.",
+  "en": "Please turn on the air conditioning."
+ },
+ {
+  "topic": "transport",
+  "vi": "Làm ơn tắt bớt máy lạnh.",
+  "en": "Please turn the air conditioning down."
+ },
+ {
+  "topic": "transport",
+  "vi": "Làm ơn mở cửa sổ giúp tôi.",
+  "en": "Please open the window."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi cất hành lý ở cốp xe.",
+  "en": "Let me put my luggage in the trunk."
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh giúp tôi bỏ vali vào cốp xe nhé.",
+  "en": "Please help me put the suitcase in the trunk."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi chỉ có một cái ba lô.",
+  "en": "I only have one backpack."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi có hai vali lớn.",
+  "en": "I have two big suitcases."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi dừng ở đây.",
+  "en": "Please stop here."
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh dừng ở trước cửa nhé.",
+  "en": "Please stop at the front door."
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh đợi tôi ở đây một chút được không?",
+  "en": "Can you wait for me here a moment?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh đợi tôi mười phút, tôi trả thêm tiền.",
+  "en": "Wait ten minutes and I'll pay extra."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn thuê xe cả ngày.",
+  "en": "I'd like to hire a car for the day."
+ },
+ {
+  "topic": "transport",
+  "vi": "Thuê xe cả ngày giá bao nhiêu?",
+  "en": "How much to hire a car for a day?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn thuê một chiếc xe máy.",
+  "en": "I'd like to rent a motorbike."
+ },
+ {
+  "topic": "transport",
+  "vi": "Thuê xe máy một ngày bao nhiêu tiền?",
+  "en": "How much is a motorbike per day?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe này số hay tay ga?",
+  "en": "Is this bike manual or automatic?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi chỉ biết lái xe tay ga.",
+  "en": "I only know how to ride a scooter."
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh cần xem bằng lái của tôi không?",
+  "en": "Do you need to see my license?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đây là bằng lái quốc tế của tôi.",
+  "en": "This is my international license."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi cần đặt cọc bao nhiêu?",
+  "en": "How much deposit do I need?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh giữ hộ chiếu của tôi à?",
+  "en": "Will you keep my passport?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi không đưa hộ chiếu được, tôi đặt cọc tiền.",
+  "en": "I can't leave my passport, I'll leave cash."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe có mũ bảo hiểm không?",
+  "en": "Does the bike come with a helmet?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi hai cái mũ bảo hiểm.",
+  "en": "Two helmets, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe này còn đầy xăng không?",
+  "en": "Is the tank full?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi đổ đầy bình.",
+  "en": "Please fill it up."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi đổ ba mươi nghìn tiền xăng.",
+  "en": "Thirty thousand dong of gas, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe bị xẹp lốp rồi.",
+  "en": "The tire is flat."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe bị hỏng rồi.",
+  "en": "The bike has broken down."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe tôi không nổ máy.",
+  "en": "My bike won't start."
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh sửa xe giúp tôi được không?",
+  "en": "Can you fix my bike?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Sửa xe hết bao nhiêu tiền?",
+  "en": "How much for the repair?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Bao lâu thì sửa xong?",
+  "en": "How long will it take?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi xe ôm.",
+  "en": "I'd like to take a motorbike taxi."
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh ơi, đi xe ôm đến chợ giá bao nhiêu?",
+  "en": "How much by motorbike taxi to the market?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chở tôi đến bến xe được không?",
+  "en": "Can you take me to the bus station?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Có mũ bảo hiểm cho tôi không?",
+  "en": "Do you have a helmet for me?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chạy chậm thôi nhé.",
+  "en": "Please ride slowly."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chạy cẩn thận giúp tôi.",
+  "en": "Please drive carefully."
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh ơi, cho tôi đi cùng một đoạn.",
+  "en": "Could I ride along for a bit?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe buýt số mấy đi đến chợ Bến Thành?",
+  "en": "Which bus goes to Ben Thanh Market?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Trạm xe buýt gần nhất ở đâu?",
+  "en": "Where is the nearest bus stop?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe buýt này có đi sân bay không?",
+  "en": "Does this bus go to the airport?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe buýt đi sân bay chạy mấy giờ?",
+  "en": "When does the airport bus leave?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Mấy giờ có chuyến xe buýt kế tiếp?",
+  "en": "When is the next bus?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe buýt chạy bao lâu một chuyến?",
+  "en": "How often does the bus run?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe buýt cuối cùng chạy lúc mấy giờ?",
+  "en": "When is the last bus?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé xe buýt bao nhiêu tiền?",
+  "en": "How much is the bus fare?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Mua vé xe buýt ở đâu?",
+  "en": "Where do I buy a bus ticket?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi trả tiền cho tài xế được không?",
+  "en": "Can I pay the driver?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe này có dừng ở trạm đó không?",
+  "en": "Does this bus stop there?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Làm ơn báo tôi biết khi tới trạm.",
+  "en": "Please tell me when we reach the stop."
+ },
+ {
+  "topic": "transport",
+  "vi": "Trạm sau là trạm nào?",
+  "en": "What is the next stop?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi xuống trạm sau.",
+  "en": "I'm getting off at the next stop."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi xuống ở trạm này.",
+  "en": "Let me off at this stop."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đông quá.",
+  "en": "It's very crowded."
+ },
+ {
+  "topic": "transport",
+  "vi": "Còn chỗ trống không?",
+  "en": "Is there a seat free?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi ngồi chỗ này được không?",
+  "en": "May I sit here?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Chỗ này có người ngồi chưa?",
+  "en": "Is this seat taken?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Nhường chỗ cho cụ bà đi.",
+  "en": "Please give your seat to the elderly lady."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn mua vé tàu.",
+  "en": "I'd like to buy a train ticket."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn mua vé xe khách.",
+  "en": "I'd like to buy a coach ticket."
+ },
+ {
+  "topic": "transport",
+  "vi": "Quầy bán vé ở đâu?",
+  "en": "Where is the ticket counter?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn mua một vé một chiều.",
+  "en": "I'd like a one-way ticket."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn mua vé khứ hồi.",
+  "en": "I'd like a return ticket."
+ },
+ {
+  "topic": "transport",
+  "vi": "Còn vé cho hôm nay không?",
+  "en": "Are there tickets left for today?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Còn vé cho ngày mai không?",
+  "en": "Are there tickets left for tomorrow?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Hết vé rồi.",
+  "en": "Tickets are sold out."
+ },
+ {
+  "topic": "transport",
+  "vi": "Còn hai vé cuối cùng.",
+  "en": "There are two tickets left."
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé này có đổi được không?",
+  "en": "Can this ticket be changed?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé này có hoàn tiền được không?",
+  "en": "Is this ticket refundable?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đổi sang chuyến khác.",
+  "en": "I'd like to switch to another trip."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn hủy vé.",
+  "en": "I'd like to cancel my ticket."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi bị mất vé rồi.",
+  "en": "I've lost my ticket."
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé của tôi ở trong điện thoại.",
+  "en": "My ticket is on my phone."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi xem vé của anh.",
+  "en": "May I see your ticket?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn ngồi cạnh cửa sổ.",
+  "en": "I'd like a window seat."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn ngồi ở lối đi.",
+  "en": "I'd like an aisle seat."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn giường nằm tầng dưới.",
+  "en": "I'd like a lower berth."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tàu có giường nằm không?",
+  "en": "Does the train have sleeper berths?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tàu có máy lạnh không?",
+  "en": "Is the train air-conditioned?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tàu này đi mất bao lâu?",
+  "en": "How long does this train take?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Chuyến này chạy mất khoảng mười hai tiếng.",
+  "en": "This trip takes about twelve hours."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tàu chạy từ ga nào?",
+  "en": "Which station does the train leave from?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tàu chạy từ sân ga số mấy?",
+  "en": "Which platform does the train leave from?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tàu sẽ đến trễ hai mươi phút.",
+  "en": "The train will be twenty minutes late."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tàu bị hoãn chuyến rồi.",
+  "en": "The train has been delayed."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chuyến tàu bị hủy rồi.",
+  "en": "The train has been cancelled."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe sắp chạy rồi.",
+  "en": "The bus is about to leave."
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh lên xe đi, sắp chạy rồi.",
+  "en": "Get on, it's about to leave."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi lỡ chuyến xe rồi.",
+  "en": "I missed the bus."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chờ tôi với, tôi chưa lên xe.",
+  "en": "Wait for me, I'm not on yet."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe này đi đâu vậy?",
+  "en": "Where does this bus go?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe này có đi Đà Nẵng không?",
+  "en": "Does this bus go to Da Nang?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe có dừng nghỉ dọc đường không?",
+  "en": "Does the bus stop along the way?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe nghỉ ở đâu mười lăm phút.",
+  "en": "The bus rests fifteen minutes here."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe có nhà vệ sinh không?",
+  "en": "Is there a toilet on the bus?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe có wifi không?",
+  "en": "Does the bus have wifi?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi say xe, cho tôi ngồi phía trước.",
+  "en": "I get carsick, please seat me at the front."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi một cái túi nhựa.",
+  "en": "A plastic bag, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Hành lý để ở đâu?",
+  "en": "Where do I put my luggage?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Hành lý này có phải trả thêm tiền không?",
+  "en": "Do I pay extra for this luggage?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn gửi hành lý.",
+  "en": "I'd like to leave my luggage."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chỗ gửi hành lý ở đâu?",
+  "en": "Where is the left-luggage office?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Gửi hành lý một ngày bao nhiêu tiền?",
+  "en": "How much to store luggage for a day?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đến sân bay Tân Sơn Nhất.",
+  "en": "I'd like to go to Tan Son Nhat Airport."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đến sân bay Nội Bài.",
+  "en": "I'd like to go to Noi Bai Airport."
+ },
+ {
+  "topic": "transport",
+  "vi": "Từ đây ra sân bay mất bao lâu?",
+  "en": "How long to the airport from here?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Sân bay cách đây bao xa?",
+  "en": "How far is the airport?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Quầy làm thủ tục ở đâu?",
+  "en": "Where is the check-in counter?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Cổng ra máy bay ở đâu?",
+  "en": "Where is the boarding gate?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Chuyến bay của tôi bị hoãn.",
+  "en": "My flight has been delayed."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chuyến bay này đến mấy giờ?",
+  "en": "When does this flight arrive?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi cần bắt xe đến trung tâm thành phố.",
+  "en": "I need to get to the city center."
+ },
+ {
+  "topic": "transport",
+  "vi": "Có xe đưa đón của khách sạn không?",
+  "en": "Is there a hotel shuttle?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Có xe buýt từ sân bay vào thành phố không?",
+  "en": "Is there a bus from the airport to the city?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi phà qua sông.",
+  "en": "I want to take the ferry across the river."
+ },
+ {
+  "topic": "transport",
+  "vi": "Phà chạy mấy giờ?",
+  "en": "When does the ferry leave?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé phà bao nhiêu tiền?",
+  "en": "How much is the ferry ticket?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi thuyền trên sông.",
+  "en": "I'd like a boat ride on the river."
+ },
+ {
+  "topic": "transport",
+  "vi": "Thuê thuyền một giờ bao nhiêu tiền?",
+  "en": "How much to hire a boat for an hour?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn thuê xe đạp.",
+  "en": "I'd like to rent a bicycle."
+ },
+ {
+  "topic": "transport",
+  "vi": "Thuê xe đạp một ngày bao nhiêu?",
+  "en": "How much to rent a bicycle for a day?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi xích lô một vòng phố cổ giá bao nhiêu?",
+  "en": "How much for a cyclo ride around the old quarter?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xích lô đi một vòng mất bao lâu?",
+  "en": "How long is a cyclo tour?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi tour trong ngày.",
+  "en": "I'd like a day tour."
+ },
+ {
+  "topic": "transport",
+  "vi": "Có xe đi chợ nổi không?",
+  "en": "Is there a ride to the floating market?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đón tôi ở khách sạn được không?",
+  "en": "Can you pick me up at my hotel?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Mấy giờ xe đón tôi?",
+  "en": "What time will you pick me up?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi cần xe bảy chỗ.",
+  "en": "I need a seven-seater car."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi cần xe cho bốn người.",
+  "en": "I need a car for four people."
+ },
+ {
+  "topic": "transport",
+  "vi": "Có thể chở xe đạp lên xe không?",
+  "en": "Can I bring a bicycle on board?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đây là đường cao tốc phải không?",
+  "en": "Is this the expressway?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Có phải trả phí cầu đường không?",
+  "en": "Are there road tolls?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi hóa đơn nhé.",
+  "en": "Please give me a receipt."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi biên lai nhé.",
+  "en": "Could I have a receipt?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi sẽ trả bằng tiền mặt.",
+  "en": "I'll pay in cash."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi sẽ trả qua ứng dụng.",
+  "en": "I'll pay through the app."
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh có tiền thối không?",
+  "en": "Do you have change?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Không cần thối lại đâu.",
+  "en": "Keep the change."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cảm ơn anh, chuyến đi rất tốt.",
+  "en": "Thank you, it was a good ride."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi sẽ đánh giá năm sao cho anh.",
+  "en": "I'll give you five stars."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chúc anh một ngày tốt lành.",
+  "en": "Have a good day."
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh có thể chở khách nước ngoài không?",
+  "en": "Can you take foreign passengers?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Chị muốn đi đâu?",
+  "en": "Where would you like to go?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh ơi, đi đâu đó?",
+  "en": "Where are you headed?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Mời anh lên xe.",
+  "en": "Please get in."
+ },
+ {
+  "topic": "transport",
+  "vi": "Mời chị lên xe.",
+  "en": "Please get in, ma'am."
+ },
+ {
+  "topic": "transport",
+  "vi": "Hôm nay xe đông khách.",
+  "en": "It's busy today."
+ },
+ {
+  "topic": "transport",
+  "vi": "Hôm nay đường đông lắm.",
+  "en": "The roads are crowded today."
+ },
+ {
+  "topic": "transport",
+  "vi": "Đường đang ngập, xe đi chậm.",
+  "en": "The road is flooded, traffic is slow."
+ },
+ {
+  "topic": "transport",
+  "vi": "Hôm nay mưa to, xe khó đi.",
+  "en": "Heavy rain today, hard to drive."
+ },
+ {
+  "topic": "transport",
+  "vi": "Hôm nay có lễ hội nên cấm đường.",
+  "en": "Roads are closed for a festival today."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi Hà Nội.",
+  "en": "I want to go to Hanoi."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi một vé đi Hà Nội.",
+  "en": "One ticket to Hanoi, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé đi Hà Nội giá bao nhiêu?",
+  "en": "How much is a ticket to Hanoi?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Hà Nội chạy mấy giờ?",
+  "en": "When does the bus to Hanoi leave?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi Hà Nội mất bao lâu?",
+  "en": "How long does it take to get to Hanoi?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Hà Nội còn chỗ không?",
+  "en": "Are there seats to Hanoi?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chở tôi đi Hà Nội nhé.",
+  "en": "Please take me to Hanoi."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi Sài Gòn.",
+  "en": "I want to go to Saigon."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi một vé đi Sài Gòn.",
+  "en": "One ticket to Saigon, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé đi Sài Gòn giá bao nhiêu?",
+  "en": "How much is a ticket to Saigon?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Sài Gòn chạy mấy giờ?",
+  "en": "When does the bus to Saigon leave?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi Sài Gòn mất bao lâu?",
+  "en": "How long does it take to get to Saigon?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Sài Gòn còn chỗ không?",
+  "en": "Are there seats to Saigon?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chở tôi đi Sài Gòn nhé.",
+  "en": "Please take me to Saigon."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi Đà Nẵng.",
+  "en": "I want to go to Da Nang."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi một vé đi Đà Nẵng.",
+  "en": "One ticket to Da Nang, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé đi Đà Nẵng giá bao nhiêu?",
+  "en": "How much is a ticket to Da Nang?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Đà Nẵng chạy mấy giờ?",
+  "en": "When does the bus to Da Nang leave?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi Đà Nẵng mất bao lâu?",
+  "en": "How long does it take to get to Da Nang?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Đà Nẵng còn chỗ không?",
+  "en": "Are there seats to Da Nang?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chở tôi đi Đà Nẵng nhé.",
+  "en": "Please take me to Da Nang."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi Huế.",
+  "en": "I want to go to Hue."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi một vé đi Huế.",
+  "en": "One ticket to Hue, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé đi Huế giá bao nhiêu?",
+  "en": "How much is a ticket to Hue?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Huế chạy mấy giờ?",
+  "en": "When does the bus to Hue leave?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi Huế mất bao lâu?",
+  "en": "How long does it take to get to Hue?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Huế còn chỗ không?",
+  "en": "Are there seats to Hue?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chở tôi đi Huế nhé.",
+  "en": "Please take me to Hue."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi Nha Trang.",
+  "en": "I want to go to Nha Trang."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi một vé đi Nha Trang.",
+  "en": "One ticket to Nha Trang, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé đi Nha Trang giá bao nhiêu?",
+  "en": "How much is a ticket to Nha Trang?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Nha Trang chạy mấy giờ?",
+  "en": "When does the bus to Nha Trang leave?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi Nha Trang mất bao lâu?",
+  "en": "How long does it take to get to Nha Trang?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Nha Trang còn chỗ không?",
+  "en": "Are there seats to Nha Trang?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chở tôi đi Nha Trang nhé.",
+  "en": "Please take me to Nha Trang."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi Đà Lạt.",
+  "en": "I want to go to Da Lat."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi một vé đi Đà Lạt.",
+  "en": "One ticket to Da Lat, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé đi Đà Lạt giá bao nhiêu?",
+  "en": "How much is a ticket to Da Lat?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Đà Lạt chạy mấy giờ?",
+  "en": "When does the bus to Da Lat leave?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi Đà Lạt mất bao lâu?",
+  "en": "How long does it take to get to Da Lat?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Đà Lạt còn chỗ không?",
+  "en": "Are there seats to Da Lat?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chở tôi đi Đà Lạt nhé.",
+  "en": "Please take me to Da Lat."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi Hội An.",
+  "en": "I want to go to Hoi An."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi một vé đi Hội An.",
+  "en": "One ticket to Hoi An, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé đi Hội An giá bao nhiêu?",
+  "en": "How much is a ticket to Hoi An?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Hội An chạy mấy giờ?",
+  "en": "When does the bus to Hoi An leave?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi Hội An mất bao lâu?",
+  "en": "How long does it take to get to Hoi An?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Hội An còn chỗ không?",
+  "en": "Are there seats to Hoi An?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chở tôi đi Hội An nhé.",
+  "en": "Please take me to Hoi An."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi Hải Phòng.",
+  "en": "I want to go to Hai Phong."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi một vé đi Hải Phòng.",
+  "en": "One ticket to Hai Phong, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé đi Hải Phòng giá bao nhiêu?",
+  "en": "How much is a ticket to Hai Phong?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Hải Phòng chạy mấy giờ?",
+  "en": "When does the bus to Hai Phong leave?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi Hải Phòng mất bao lâu?",
+  "en": "How long does it take to get to Hai Phong?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Hải Phòng còn chỗ không?",
+  "en": "Are there seats to Hai Phong?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chở tôi đi Hải Phòng nhé.",
+  "en": "Please take me to Hai Phong."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi Cần Thơ.",
+  "en": "I want to go to Can Tho."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi một vé đi Cần Thơ.",
+  "en": "One ticket to Can Tho, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé đi Cần Thơ giá bao nhiêu?",
+  "en": "How much is a ticket to Can Tho?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Cần Thơ chạy mấy giờ?",
+  "en": "When does the bus to Can Tho leave?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi Cần Thơ mất bao lâu?",
+  "en": "How long does it take to get to Can Tho?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Cần Thơ còn chỗ không?",
+  "en": "Are there seats to Can Tho?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chở tôi đi Cần Thơ nhé.",
+  "en": "Please take me to Can Tho."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi Vũng Tàu.",
+  "en": "I want to go to Vung Tau."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi một vé đi Vũng Tàu.",
+  "en": "One ticket to Vung Tau, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé đi Vũng Tàu giá bao nhiêu?",
+  "en": "How much is a ticket to Vung Tau?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Vũng Tàu chạy mấy giờ?",
+  "en": "When does the bus to Vung Tau leave?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi Vũng Tàu mất bao lâu?",
+  "en": "How long does it take to get to Vung Tau?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Vũng Tàu còn chỗ không?",
+  "en": "Are there seats to Vung Tau?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chở tôi đi Vũng Tàu nhé.",
+  "en": "Please take me to Vung Tau."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi Sa Pa.",
+  "en": "I want to go to Sapa."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi một vé đi Sa Pa.",
+  "en": "One ticket to Sapa, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé đi Sa Pa giá bao nhiêu?",
+  "en": "How much is a ticket to Sapa?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Sa Pa chạy mấy giờ?",
+  "en": "When does the bus to Sapa leave?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi Sa Pa mất bao lâu?",
+  "en": "How long does it take to get to Sapa?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Sa Pa còn chỗ không?",
+  "en": "Are there seats to Sapa?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chở tôi đi Sa Pa nhé.",
+  "en": "Please take me to Sapa."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi Phú Quốc.",
+  "en": "I want to go to Phu Quoc."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi một vé đi Phú Quốc.",
+  "en": "One ticket to Phu Quoc, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé đi Phú Quốc giá bao nhiêu?",
+  "en": "How much is a ticket to Phu Quoc?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Phú Quốc chạy mấy giờ?",
+  "en": "When does the bus to Phu Quoc leave?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi Phú Quốc mất bao lâu?",
+  "en": "How long does it take to get to Phu Quoc?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi Phú Quốc còn chỗ không?",
+  "en": "Are there seats to Phu Quoc?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chở tôi đi Phú Quốc nhé.",
+  "en": "Please take me to Phu Quoc."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi sân bay.",
+  "en": "I want to go to the airport."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi một vé đi sân bay.",
+  "en": "One ticket to the airport, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé đi sân bay giá bao nhiêu?",
+  "en": "How much is a ticket to the airport?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi sân bay chạy mấy giờ?",
+  "en": "When does the bus to the airport leave?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi sân bay mất bao lâu?",
+  "en": "How long does it take to get to the airport?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi sân bay còn chỗ không?",
+  "en": "Are there seats to the airport?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chở tôi đi sân bay nhé.",
+  "en": "Please take me to the airport."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi bến xe miền Đông.",
+  "en": "I want to go to the Eastern bus station."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi một vé đi bến xe miền Đông.",
+  "en": "One ticket to the Eastern bus station, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé đi bến xe miền Đông giá bao nhiêu?",
+  "en": "How much is a ticket to the Eastern bus station?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi bến xe miền Đông chạy mấy giờ?",
+  "en": "When does the bus to the Eastern bus station leave?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi bến xe miền Đông mất bao lâu?",
+  "en": "How long does it take to get to the Eastern bus station?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi bến xe miền Đông còn chỗ không?",
+  "en": "Are there seats to the Eastern bus station?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chở tôi đi bến xe miền Đông nhé.",
+  "en": "Please take me to the Eastern bus station."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi ga Sài Gòn.",
+  "en": "I want to go to Saigon station."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi một vé đi ga Sài Gòn.",
+  "en": "One ticket to Saigon station, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé đi ga Sài Gòn giá bao nhiêu?",
+  "en": "How much is a ticket to Saigon station?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi ga Sài Gòn chạy mấy giờ?",
+  "en": "When does the bus to Saigon station leave?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi ga Sài Gòn mất bao lâu?",
+  "en": "How long does it take to get to Saigon station?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi ga Sài Gòn còn chỗ không?",
+  "en": "Are there seats to Saigon station?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chở tôi đi ga Sài Gòn nhé.",
+  "en": "Please take me to Saigon station."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi trung tâm thành phố.",
+  "en": "I want to go to the city center."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi một vé đi trung tâm thành phố.",
+  "en": "One ticket to the city center, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé đi trung tâm thành phố giá bao nhiêu?",
+  "en": "How much is a ticket to the city center?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi trung tâm thành phố chạy mấy giờ?",
+  "en": "When does the bus to the city center leave?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi trung tâm thành phố mất bao lâu?",
+  "en": "How long does it take to get to the city center?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi trung tâm thành phố còn chỗ không?",
+  "en": "Are there seats to the city center?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chở tôi đi trung tâm thành phố nhé.",
+  "en": "Please take me to the city center."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi khách sạn của tôi.",
+  "en": "I want to go to my hotel."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi một vé đi khách sạn của tôi.",
+  "en": "One ticket to my hotel, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé đi khách sạn của tôi giá bao nhiêu?",
+  "en": "How much is a ticket to my hotel?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi khách sạn của tôi chạy mấy giờ?",
+  "en": "When does the bus to my hotel leave?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi khách sạn của tôi mất bao lâu?",
+  "en": "How long does it take to get to my hotel?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi khách sạn của tôi còn chỗ không?",
+  "en": "Are there seats to my hotel?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chở tôi đi khách sạn của tôi nhé.",
+  "en": "Please take me to my hotel."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi muốn đi chợ Bến Thành.",
+  "en": "I want to go to Ben Thanh Market."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi một vé đi chợ Bến Thành.",
+  "en": "One ticket to Ben Thanh Market, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Vé đi chợ Bến Thành giá bao nhiêu?",
+  "en": "How much is a ticket to Ben Thanh Market?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi chợ Bến Thành chạy mấy giờ?",
+  "en": "When does the bus to Ben Thanh Market leave?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi chợ Bến Thành mất bao lâu?",
+  "en": "How long does it take to get to Ben Thanh Market?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe đi chợ Bến Thành còn chỗ không?",
+  "en": "Are there seats to Ben Thanh Market?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh chở tôi đi chợ Bến Thành nhé.",
+  "en": "Please take me to Ben Thanh Market."
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh đi đâu vậy?",
+  "en": "Where are you going, sir?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh đi mấy người?",
+  "en": "How many people are traveling, sir?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Anh có mang nhiều hành lý không?",
+  "en": "Do you have much luggage, sir?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Chị đi đâu vậy?",
+  "en": "Where are you going, ma'am?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Chị đi mấy người?",
+  "en": "How many people are traveling, ma'am?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Chị có mang nhiều hành lý không?",
+  "en": "Do you have much luggage, ma'am?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Em đi đâu vậy?",
+  "en": "Where are you going?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Em đi mấy người?",
+  "en": "How many people are traveling?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Em có mang nhiều hành lý không?",
+  "en": "Do you have much luggage?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Bạn đi đâu vậy?",
+  "en": "Where are you going, my friend?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Bạn đi mấy người?",
+  "en": "How many people are traveling, my friend?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Bạn có mang nhiều hành lý không?",
+  "en": "Do you have much luggage, my friend?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Cô đi đâu vậy?",
+  "en": "Where are you going, miss?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Cô đi mấy người?",
+  "en": "How many people are traveling, miss?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Cô có mang nhiều hành lý không?",
+  "en": "Do you have much luggage, miss?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Chú đi đâu vậy?",
+  "en": "Where are you going, sir?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Chú đi mấy người?",
+  "en": "How many people are traveling, sir?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Chú có mang nhiều hành lý không?",
+  "en": "Do you have much luggage, sir?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Bác đi đâu vậy?",
+  "en": "Where are you going, sir?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Bác đi mấy người?",
+  "en": "How many people are traveling, sir?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Bác có mang nhiều hành lý không?",
+  "en": "Do you have much luggage, sir?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Ông đi đâu vậy?",
+  "en": "Where are you going, sir?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Ông đi mấy người?",
+  "en": "How many people are traveling, sir?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Ông có mang nhiều hành lý không?",
+  "en": "Do you have much luggage, sir?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Bà đi đâu vậy?",
+  "en": "Where are you going, ma'am?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Bà đi mấy người?",
+  "en": "How many people are traveling, ma'am?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Bà có mang nhiều hành lý không?",
+  "en": "Do you have much luggage, ma'am?"
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe chạy lúc năm giờ sáng.",
+  "en": "The bus leaves at 5 a.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chuyến sớm nhất lúc năm giờ sáng.",
+  "en": "The earliest trip is at 5 a.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe chạy lúc sáu giờ sáng.",
+  "en": "The bus leaves at 6 a.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chuyến sớm nhất lúc sáu giờ sáng.",
+  "en": "The earliest trip is at 6 a.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe chạy lúc bảy giờ sáng.",
+  "en": "The bus leaves at 7 a.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chuyến sớm nhất lúc bảy giờ sáng.",
+  "en": "The earliest trip is at 7 a.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe chạy lúc tám giờ sáng.",
+  "en": "The bus leaves at 8 a.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chuyến sớm nhất lúc tám giờ sáng.",
+  "en": "The earliest trip is at 8 a.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe chạy lúc chín giờ sáng.",
+  "en": "The bus leaves at 9 a.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chuyến sớm nhất lúc chín giờ sáng.",
+  "en": "The earliest trip is at 9 a.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe chạy lúc mười giờ sáng.",
+  "en": "The bus leaves at 10 a.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chuyến sớm nhất lúc mười giờ sáng.",
+  "en": "The earliest trip is at 10 a.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe chạy lúc mười một giờ sáng.",
+  "en": "The bus leaves at 11 a.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chuyến sớm nhất lúc mười một giờ sáng.",
+  "en": "The earliest trip is at 11 a.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe chạy lúc một giờ chiều.",
+  "en": "The bus leaves at 1 p.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chuyến tàu lúc một giờ tối.",
+  "en": "The train is at 1 p.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe chạy lúc hai giờ chiều.",
+  "en": "The bus leaves at 2 p.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chuyến tàu lúc hai giờ tối.",
+  "en": "The train is at 2 p.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe chạy lúc ba giờ chiều.",
+  "en": "The bus leaves at 3 p.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chuyến tàu lúc ba giờ tối.",
+  "en": "The train is at 3 p.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe chạy lúc bốn giờ chiều.",
+  "en": "The bus leaves at 4 p.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chuyến tàu lúc bốn giờ tối.",
+  "en": "The train is at 4 p.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe chạy lúc năm giờ chiều.",
+  "en": "The bus leaves at 5 p.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chuyến tàu lúc năm giờ tối.",
+  "en": "The train is at 5 p.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe chạy lúc sáu giờ chiều.",
+  "en": "The bus leaves at 6 p.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chuyến tàu lúc sáu giờ tối.",
+  "en": "The train is at 6 p.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe chạy lúc bảy giờ chiều.",
+  "en": "The bus leaves at 7 p.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chuyến tàu lúc bảy giờ tối.",
+  "en": "The train is at 7 p.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe chạy lúc tám giờ chiều.",
+  "en": "The bus leaves at 8 p.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chuyến tàu lúc tám giờ tối.",
+  "en": "The train is at 8 p.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe chạy lúc chín giờ chiều.",
+  "en": "The bus leaves at 9 p.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Chuyến tàu lúc chín giờ tối.",
+  "en": "The train is at 9 p.m."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi hai vé.",
+  "en": "Two tickets, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi ba vé.",
+  "en": "Three tickets, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi bốn vé.",
+  "en": "Four tickets, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi năm vé.",
+  "en": "Five tickets, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Cho tôi sáu vé.",
+  "en": "Six tickets, please."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe tới trong mười phút nữa.",
+  "en": "The vehicle arrives in 10 minutes."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi sẽ đến sau mười phút.",
+  "en": "I'll be there in 10 minutes."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe tới trong mười lăm phút nữa.",
+  "en": "The vehicle arrives in 15 minutes."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi sẽ đến sau mười lăm phút.",
+  "en": "I'll be there in 15 minutes."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe tới trong hai mươi phút nữa.",
+  "en": "The vehicle arrives in 20 minutes."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi sẽ đến sau hai mươi phút.",
+  "en": "I'll be there in 20 minutes."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe tới trong ba mươi phút nữa.",
+  "en": "The vehicle arrives in 30 minutes."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi sẽ đến sau ba mươi phút.",
+  "en": "I'll be there in 30 minutes."
+ },
+ {
+  "topic": "transport",
+  "vi": "Xe tới trong bốn mươi lăm phút nữa.",
+  "en": "The vehicle arrives in 45 minutes."
+ },
+ {
+  "topic": "transport",
+  "vi": "Tôi sẽ đến sau bốn mươi lăm phút.",
+  "en": "I'll be there in 45 minutes."
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi xe ôm khoảng hai mươi nghìn đồng.",
+  "en": "A motorbike taxi is about 20 thousand dong."
+ },
+ {
+  "topic": "transport",
+  "vi": "Taxi đi khoảng hai mươi nghìn.",
+  "en": "A taxi costs about 20 thousand."
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi xe ôm khoảng ba mươi nghìn đồng.",
+  "en": "A motorbike taxi is about 30 thousand dong."
+ },
+ {
+  "topic": "transport",
+  "vi": "Taxi đi khoảng ba mươi nghìn.",
+  "en": "A taxi costs about 30 thousand."
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi xe ôm khoảng bốn mươi nghìn đồng.",
+  "en": "A motorbike taxi is about 40 thousand dong."
+ },
+ {
+  "topic": "transport",
+  "vi": "Taxi đi khoảng bốn mươi nghìn.",
+  "en": "A taxi costs about 40 thousand."
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi xe ôm khoảng năm mươi nghìn đồng.",
+  "en": "A motorbike taxi is about 50 thousand dong."
+ },
+ {
+  "topic": "transport",
+  "vi": "Taxi đi khoảng năm mươi nghìn.",
+  "en": "A taxi costs about 50 thousand."
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi xe ôm khoảng sáu mươi nghìn đồng.",
+  "en": "A motorbike taxi is about 60 thousand dong."
+ },
+ {
+  "topic": "transport",
+  "vi": "Taxi đi khoảng sáu mươi nghìn.",
+  "en": "A taxi costs about 60 thousand."
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi xe ôm khoảng tám mươi nghìn đồng.",
+  "en": "A motorbike taxi is about 80 thousand dong."
+ },
+ {
+  "topic": "transport",
+  "vi": "Taxi đi khoảng tám mươi nghìn.",
+  "en": "A taxi costs about 80 thousand."
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi xe ôm khoảng một trăm nghìn đồng.",
+  "en": "A motorbike taxi is about 100 thousand dong."
+ },
+ {
+  "topic": "transport",
+  "vi": "Taxi đi khoảng một trăm nghìn.",
+  "en": "A taxi costs about 100 thousand."
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi xe ôm khoảng một trăm năm mươi nghìn đồng.",
+  "en": "A motorbike taxi is about 150 thousand dong."
+ },
+ {
+  "topic": "transport",
+  "vi": "Taxi đi khoảng một trăm năm mươi nghìn.",
+  "en": "A taxi costs about 150 thousand."
+ },
+ {
+  "topic": "transport",
+  "vi": "Đi xe ôm khoảng hai trăm nghìn đồng.",
+  "en": "A motorbike taxi is about 200 thousand dong."
+ },
+ {
+  "topic": "transport",
+  "vi": "Taxi đi khoảng hai trăm nghìn.",
+  "en": "A taxi costs about 200 thousand."
+ }
+]

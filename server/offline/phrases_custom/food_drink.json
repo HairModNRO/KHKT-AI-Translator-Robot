@@ -1,0 +1,2332 @@
+[
+ {
+  "topic": "food_drink",
+  "vi": "Quán mình có món gì ngon?",
+  "en": "What's good at your place?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Hôm nay quán có món gì đặc biệt?",
+  "en": "What are today's specials?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi xem thực đơn.",
+  "en": "Please show me the menu."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Quán có thực đơn tiếng Anh không?",
+  "en": "Do you have an English menu?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món này là món gì vậy?",
+  "en": "What dish is this?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món này làm bằng gì?",
+  "en": "What is this dish made of?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món này có cay không?",
+  "en": "Is this dish spicy?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Làm ơn đừng cho cay.",
+  "en": "Please don't make it spicy."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi ít cay thôi.",
+  "en": "Just a little spice, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi thêm ớt.",
+  "en": "Please give me more chili."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi không ăn được cay.",
+  "en": "I can't eat spicy food."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi ăn chay.",
+  "en": "I'm a vegetarian."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Có món chay nào không?",
+  "en": "Do you have any vegetarian dishes?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi bị dị ứng đậu phộng.",
+  "en": "I'm allergic to peanuts."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Trong món này có đậu phộng không?",
+  "en": "Does this dish contain peanuts?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi dị ứng hải sản.",
+  "en": "I'm allergic to seafood."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi không ăn thịt heo.",
+  "en": "I don't eat pork."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi không ăn thịt bò.",
+  "en": "I don't eat beef."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Làm ơn đừng cho hành.",
+  "en": "Please leave out the onions."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Làm ơn đừng cho ngò.",
+  "en": "Please leave out the cilantro."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Đừng cho bột ngọt nhé.",
+  "en": "Please don't add MSG."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi ít đường thôi.",
+  "en": "Just a little sugar, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Đừng cho đường.",
+  "en": "No sugar, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi nhiều đá.",
+  "en": "Lots of ice, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Không cần đá, cảm ơn.",
+  "en": "No ice, thank you."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi thêm đá.",
+  "en": "More ice, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một ly nước lọc.",
+  "en": "A glass of water, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một chai nước suối.",
+  "en": "A bottle of water, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Nước này có phải nước đun sôi không?",
+  "en": "Is this water boiled?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Có nước ấm không?",
+  "en": "Do you have warm water?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một ly cà phê sữa đá.",
+  "en": "An iced coffee with milk, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một ly cà phê đen nóng.",
+  "en": "A hot black coffee, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cà phê này đắng quá.",
+  "en": "This coffee is too bitter."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cà phê này thơm quá.",
+  "en": "This coffee smells great."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một ly trà đá.",
+  "en": "An iced tea, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một ly trà nóng.",
+  "en": "A hot tea, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một ly nước mía.",
+  "en": "A glass of sugarcane juice, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một trái dừa.",
+  "en": "A coconut, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một ly sinh tố bơ.",
+  "en": "An avocado smoothie, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một ly nước cam ép.",
+  "en": "A fresh orange juice, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một chai bia.",
+  "en": "A bottle of beer, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một lon bia lạnh.",
+  "en": "A can of cold beer, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bia có lạnh không?",
+  "en": "Is the beer cold?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một lon nước ngọt.",
+  "en": "A can of soda, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một ly sữa tươi.",
+  "en": "A glass of fresh milk, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một ly rượu vang đỏ.",
+  "en": "A glass of red wine, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi không uống rượu.",
+  "en": "I don't drink alcohol."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi sẽ lái xe nên không uống bia.",
+  "en": "I'm driving, so no beer for me."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Quán còn bàn trống không?",
+  "en": "Do you have a free table?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một bàn cho hai người.",
+  "en": "A table for two, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một bàn cho bốn người.",
+  "en": "A table for four, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chúng tôi có năm người.",
+  "en": "There are five of us."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi ngồi ở ngoài được không?",
+  "en": "Can I sit outside?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi ngồi gần cửa sổ.",
+  "en": "I'd like to sit by the window."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có phòng máy lạnh không?",
+  "en": "Is there an air-conditioned room?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi đã đặt bàn rồi.",
+  "en": "I have a reservation."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chúng tôi chưa đặt bàn.",
+  "en": "We don't have a reservation."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Phải chờ bao lâu?",
+  "en": "How long is the wait?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi sẽ chờ ở đây.",
+  "en": "I'll wait here."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi gọi món.",
+  "en": "I'd like to order."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chúng tôi chưa gọi món được.",
+  "en": "We're not ready to order yet."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho chúng tôi thêm vài phút.",
+  "en": "Give us a few more minutes."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Anh gợi ý món nào đi.",
+  "en": "What do you recommend?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món nào bán chạy nhất?",
+  "en": "What's your most popular dish?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món này đủ cho hai người ăn không?",
+  "en": "Is this enough for two people?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một phần nhỏ.",
+  "en": "A small portion, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một phần lớn.",
+  "en": "A large portion, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi ăn thử một chút được không?",
+  "en": "Can I try a little first?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món này ăn thế nào?",
+  "en": "How do you eat this?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ăn món này phải chấm nước mắm.",
+  "en": "You eat this with fish sauce."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cuốn rau sống với bánh tráng rồi chấm.",
+  "en": "Wrap it with herbs and rice paper, then dip."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cái này ăn bằng tay được.",
+  "en": "You can eat this with your hands."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một đôi đũa.",
+  "en": "A pair of chopsticks, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một cái muỗng.",
+  "en": "A spoon, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một cái nĩa.",
+  "en": "A fork, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một con dao.",
+  "en": "A knife, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi thêm một cái chén.",
+  "en": "One more bowl, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một cái đĩa sạch.",
+  "en": "A clean plate, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi giấy ăn.",
+  "en": "Some napkins, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi cái ống hút.",
+  "en": "A straw, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một cái ly khác.",
+  "en": "Another glass, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cái ly này chưa sạch.",
+  "en": "This glass isn't clean."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Có tăm không?",
+  "en": "Do you have toothpicks?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi thêm nước dùng.",
+  "en": "More broth, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi thêm rau.",
+  "en": "More vegetables, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi thêm một ít bánh mì.",
+  "en": "A little more bread, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi thêm một chén cơm.",
+  "en": "Another bowl of rice, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi thêm chanh.",
+  "en": "More lime, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi thêm nước mắm.",
+  "en": "More fish sauce, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi chai tương ớt.",
+  "en": "The chili sauce, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món này mặn quá.",
+  "en": "This is too salty."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món này nhạt quá.",
+  "en": "This is too bland."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món này ngọt quá.",
+  "en": "This is too sweet."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món này chua quá.",
+  "en": "This is too sour."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món này cay quá.",
+  "en": "This is too spicy."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món này nóng quá.",
+  "en": "This is too hot."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món này nguội rồi.",
+  "en": "This has gone cold."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Làm ơn hâm nóng lại giúp tôi.",
+  "en": "Please heat this up for me."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món này rất ngon.",
+  "en": "This is delicious."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ngon quá, cảm ơn chị.",
+  "en": "Delicious, thank you, ma'am."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ngon lắm, tôi sẽ quay lại.",
+  "en": "Very tasty, I'll come back."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi rất thích món này.",
+  "en": "I really like this dish."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món này ngon nhất tôi từng ăn.",
+  "en": "This is the best I've ever had."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi chưa gọi món này.",
+  "en": "I didn't order this."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món của tôi chưa lên.",
+  "en": "My dish hasn't come yet."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món của tôi đâu rồi?",
+  "en": "Where is my food?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Làm ơn nhanh giúp tôi, tôi đang vội.",
+  "en": "Please hurry, I'm in a rush."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi bị gọi thiếu món.",
+  "en": "One dish is missing from my order."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Trong món này có sợi tóc.",
+  "en": "There's a hair in this dish."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Thịt này chưa chín.",
+  "en": "This meat isn't cooked through."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi đổi món khác được không?",
+  "en": "Can I change to another dish?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hủy món này.",
+  "en": "Please cancel this dish."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi no rồi, cảm ơn.",
+  "en": "I'm full, thank you."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi ăn chưa hết, cho tôi mang về.",
+  "en": "I didn't finish, I'll take it home."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi mang về.",
+  "en": "I'd like it to go."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một hộp để mang về.",
+  "en": "A takeaway box, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Làm ơn gói lại giúp tôi.",
+  "en": "Please pack it up for me."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ăn tại đây hay mang về?",
+  "en": "Eat here or take away?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ăn tại đây.",
+  "en": "Eat here."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Mang về.",
+  "en": "Takeaway."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tính tiền giúp tôi.",
+  "en": "The bill, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chia hóa đơn ra giúp tôi được không?",
+  "en": "Can you split the bill?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi mời bữa này.",
+  "en": "This meal is on me."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chúc ngon miệng!",
+  "en": "Enjoy your meal!"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Mời anh chị dùng cơm.",
+  "en": "Please enjoy your meal."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Mời bạn ăn thử.",
+  "en": "Please try some."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món này tôi tự làm đó.",
+  "en": "I made this myself."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Quán tôi mở cửa từ sáng sớm.",
+  "en": "My stall opens early in the morning."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Quán tôi bán đến tối.",
+  "en": "My stall stays open until evening."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Hôm nay hết món này rồi.",
+  "en": "We're sold out of this today."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món này bán hết rồi.",
+  "en": "This dish is sold out."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Xin lỗi, hôm nay quán không có món đó.",
+  "en": "Sorry, we don't have that today."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chờ tôi một chút, sắp xong rồi.",
+  "en": "Wait a moment, it's almost ready."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món này làm mất khoảng mười phút.",
+  "en": "This dish takes about ten minutes."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món này nấu theo kiểu miền Bắc.",
+  "en": "This is cooked northern style."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món này là đặc sản miền Trung.",
+  "en": "This is a central Vietnam specialty."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Anh nên thử món này.",
+  "en": "You should try this dish."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Phở là món nổi tiếng nhất của Việt Nam.",
+  "en": "Pho is Vietnam's most famous dish."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Người Việt hay ăn phở vào buổi sáng.",
+  "en": "Vietnamese people often eat pho in the morning."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Nước phở này hầm xương bò mười tiếng.",
+  "en": "This pho broth simmers beef bones for ten hours."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bánh mì này giòn lắm.",
+  "en": "This bread is very crispy."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bánh mì có nhân gì?",
+  "en": "What's in the sandwich?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi bánh mì thịt nguội.",
+  "en": "A cold-cut sandwich, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi bánh mì trứng ốp la.",
+  "en": "A fried-egg sandwich, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi bánh mì không cho rau mùi.",
+  "en": "A sandwich without cilantro, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cà phê trứng là gì vậy?",
+  "en": "What is egg coffee?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn thử cà phê trứng.",
+  "en": "I'd like to try egg coffee."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Trái cây hôm nay có gì?",
+  "en": "What fruit do you have today?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Xoài này chín chưa?",
+  "en": "Is this mango ripe?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một chùm nho.",
+  "en": "A bunch of grapes, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Sầu riêng này có mùi rất nặng.",
+  "en": "This durian smells very strong."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Anh ăn sầu riêng được không?",
+  "en": "Can you eat durian?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chôm chôm này ngọt lắm.",
+  "en": "These rambutans are very sweet."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một dĩa trái cây.",
+  "en": "A plate of fruit, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một ly chè.",
+  "en": "A glass of sweet dessert soup, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một cây kem.",
+  "en": "An ice cream, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một ly sữa chua.",
+  "en": "A cup of yogurt, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có đồ ăn vặt gì?",
+  "en": "What snacks do you have?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một gói hạt điều.",
+  "en": "A bag of cashews, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Đây là bánh gì vậy?",
+  "en": "What kind of cake is this?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bánh này làm bằng bột gạo.",
+  "en": "This cake is made of rice flour."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bánh này có nhân đậu xanh.",
+  "en": "This cake has mung bean filling."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cái này ăn nóng hay lạnh?",
+  "en": "Do you eat this hot or cold?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Em bé ăn món này được không?",
+  "en": "Can a child eat this?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một chén cháo cho em bé.",
+  "en": "A bowl of porridge for the baby, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Có ghế cho em bé không?",
+  "en": "Do you have a high chair?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Nhà vệ sinh ở đâu vậy chị?",
+  "en": "Where is the restroom, ma'am?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chỗ rửa tay ở đâu?",
+  "en": "Where can I wash my hands?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Quán có wifi không?",
+  "en": "Does the place have wifi?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Mật khẩu wifi là gì?",
+  "en": "What's the wifi password?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Quán có nhận thẻ không?",
+  "en": "Do you take cards?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Quán có nhận tiền mặt không?",
+  "en": "Do you take cash?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có được hút thuốc không?",
+  "en": "Is smoking allowed here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Làm ơn tắt quạt giúp tôi.",
+  "en": "Please turn off the fan."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Làm ơn bật quạt lên giúp tôi.",
+  "en": "Please turn on the fan."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai phần giống nhau.",
+  "en": "Two of the same, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai phần cơm.",
+  "en": "Two portions of rice, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi ba ly cà phê.",
+  "en": "Three coffees, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Món này tôi ăn lần đầu.",
+  "en": "This is my first time eating this."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bữa nay anh ăn gì?",
+  "en": "What are you having today?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi gọi lại món cũ.",
+  "en": "I'll have the same as before."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chị cho tôi như bàn bên kia.",
+  "en": "I'll have what they're having."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một phở bò.",
+  "en": "One bowl of beef pho, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai phở bò.",
+  "en": "Two bowls of beef pho, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Phở bò bao nhiêu tiền?",
+  "en": "How much is a bowl of beef pho?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi phở bò.",
+  "en": "I'd like to order a bowl of beef pho."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có phở bò không?",
+  "en": "Do you have beef pho here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Phở bò ở đây rất ngon.",
+  "en": "The beef pho here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một phở gà.",
+  "en": "One bowl of chicken pho, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai phở gà.",
+  "en": "Two bowls of chicken pho, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Phở gà bao nhiêu tiền?",
+  "en": "How much is a bowl of chicken pho?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi phở gà.",
+  "en": "I'd like to order a bowl of chicken pho."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có phở gà không?",
+  "en": "Do you have chicken pho here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Phở gà ở đây rất ngon.",
+  "en": "The chicken pho here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một bún chả.",
+  "en": "One bowl of grilled pork with noodles, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai bún chả.",
+  "en": "Two bowls of grilled pork with noodles, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bún chả bao nhiêu tiền?",
+  "en": "How much is a bowl of grilled pork with noodles?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi bún chả.",
+  "en": "I'd like some grilled pork noodles."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có bún chả không?",
+  "en": "Do you have grilled pork with noodles here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bún chả ở đây rất ngon.",
+  "en": "The grilled pork with noodles here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một bún bò Huế.",
+  "en": "One bowl of Hue beef noodle soup, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai bún bò Huế.",
+  "en": "Two bowls of Hue beef noodle soup, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bún bò Huế bao nhiêu tiền?",
+  "en": "How much is a bowl of Hue beef noodle soup?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi bún bò Huế.",
+  "en": "I'd like to order a bowl of Hue beef noodle soup."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có bún bò Huế không?",
+  "en": "Do you have Hue beef noodle soup here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bún bò Huế ở đây rất ngon.",
+  "en": "The Hue beef noodle soup here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một bánh mì.",
+  "en": "One Vietnamese sandwich, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai bánh mì.",
+  "en": "Two Vietnamese sandwiches, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bánh mì bao nhiêu tiền?",
+  "en": "How much is a Vietnamese sandwich?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi bánh mì.",
+  "en": "I'd like to order a Vietnamese sandwich."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có bánh mì không?",
+  "en": "Do you have Vietnamese sandwiches here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bánh mì ở đây rất ngon.",
+  "en": "The Vietnamese sandwiches here are very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một bánh xèo.",
+  "en": "One sizzling pancake (bánh xèo), please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai bánh xèo.",
+  "en": "Two sizzling pancakes (bánh xèo), please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bánh xèo bao nhiêu tiền?",
+  "en": "How much is a sizzling pancake (bánh xèo)?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi bánh xèo.",
+  "en": "I'd like to order a sizzling pancake (bánh xèo)."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có bánh xèo không?",
+  "en": "Do you have sizzling pancakes (bánh xèo) here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bánh xèo ở đây rất ngon.",
+  "en": "The sizzling pancakes (bánh xèo) here are very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một gỏi cuốn.",
+  "en": "One order of fresh spring rolls, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai gỏi cuốn.",
+  "en": "Two orders of fresh spring rolls, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Gỏi cuốn bao nhiêu tiền?",
+  "en": "How much is an order of fresh spring rolls?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi gỏi cuốn.",
+  "en": "I'd like to order an order of fresh spring rolls."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có gỏi cuốn không?",
+  "en": "Do you have fresh spring rolls here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Gỏi cuốn ở đây rất ngon.",
+  "en": "The fresh spring rolls here are very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một chả giò.",
+  "en": "One order of fried spring rolls, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai chả giò.",
+  "en": "Two orders of fried spring rolls, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chả giò bao nhiêu tiền?",
+  "en": "How much is an order of fried spring rolls?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi chả giò.",
+  "en": "I'd like to order an order of fried spring rolls."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có chả giò không?",
+  "en": "Do you have fried spring rolls here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chả giò ở đây rất ngon.",
+  "en": "The fried spring rolls here are very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một cơm tấm.",
+  "en": "One plate of broken rice (cơm tấm), please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai cơm tấm.",
+  "en": "Two plates of broken rice (cơm tấm), please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cơm tấm bao nhiêu tiền?",
+  "en": "How much is a plate of broken rice (cơm tấm)?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi cơm tấm.",
+  "en": "I'd like to order a plate of broken rice (cơm tấm)."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có cơm tấm không?",
+  "en": "Do you have broken rice (cơm tấm) here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cơm tấm ở đây rất ngon.",
+  "en": "The broken rice (cơm tấm) here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một cơm chiên.",
+  "en": "One plate of fried rice, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai cơm chiên.",
+  "en": "Two plates of fried rice, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cơm chiên bao nhiêu tiền?",
+  "en": "How much is a plate of fried rice?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi cơm chiên.",
+  "en": "I'd like to order a plate of fried rice."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có cơm chiên không?",
+  "en": "Do you have fried rice here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cơm chiên ở đây rất ngon.",
+  "en": "The fried rice here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một mì xào.",
+  "en": "One plate of stir-fried noodles, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai mì xào.",
+  "en": "Two plates of stir-fried noodles, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Mì xào bao nhiêu tiền?",
+  "en": "How much is a plate of stir-fried noodles?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi mì xào.",
+  "en": "I'd like to order a plate of stir-fried noodles."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có mì xào không?",
+  "en": "Do you have stir-fried noodles here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Mì xào ở đây rất ngon.",
+  "en": "The stir-fried noodles here are very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một hủ tiếu.",
+  "en": "One bowl of hu tieu noodle soup, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai hủ tiếu.",
+  "en": "Two bowls of hu tieu noodle soup, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Hủ tiếu bao nhiêu tiền?",
+  "en": "How much is a bowl of hu tieu noodle soup?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi hủ tiếu.",
+  "en": "I'd like to order a bowl of hu tieu noodle soup."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có hủ tiếu không?",
+  "en": "Do you have hu tieu noodle soup here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Hủ tiếu ở đây rất ngon.",
+  "en": "The hu tieu noodle soup here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một bún riêu.",
+  "en": "One bowl of crab noodle soup, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai bún riêu.",
+  "en": "Two bowls of crab noodle soup, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bún riêu bao nhiêu tiền?",
+  "en": "How much is a bowl of crab noodle soup?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi bún riêu.",
+  "en": "I'd like to order a bowl of crab noodle soup."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có bún riêu không?",
+  "en": "Do you have crab noodle soup here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bún riêu ở đây rất ngon.",
+  "en": "The crab noodle soup here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một cháo gà.",
+  "en": "One bowl of chicken porridge, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai cháo gà.",
+  "en": "Two bowls of chicken porridge, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cháo gà bao nhiêu tiền?",
+  "en": "How much is a bowl of chicken porridge?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi cháo gà.",
+  "en": "I'd like to order a bowl of chicken porridge."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có cháo gà không?",
+  "en": "Do you have chicken porridge here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cháo gà ở đây rất ngon.",
+  "en": "The chicken porridge here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một xôi.",
+  "en": "One serving of sticky rice, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai xôi.",
+  "en": "Two servings of sticky rice, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Xôi bao nhiêu tiền?",
+  "en": "How much is a serving of sticky rice?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi xôi.",
+  "en": "I'd like to order sticky rice."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có xôi không?",
+  "en": "Do you have sticky rice here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Xôi ở đây rất ngon.",
+  "en": "The sticky rice here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một bánh cuốn.",
+  "en": "One plate of steamed rice rolls, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai bánh cuốn.",
+  "en": "Two plates of steamed rice rolls, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bánh cuốn bao nhiêu tiền?",
+  "en": "How much is a plate of steamed rice rolls?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi bánh cuốn.",
+  "en": "I'd like to order a plate of steamed rice rolls."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có bánh cuốn không?",
+  "en": "Do you have steamed rice rolls here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bánh cuốn ở đây rất ngon.",
+  "en": "The steamed rice rolls here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một bún đậu mắm tôm.",
+  "en": "One plate of tofu and noodles with shrimp paste, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai bún đậu mắm tôm.",
+  "en": "Two plates of tofu and noodles with shrimp paste, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bún đậu mắm tôm bao nhiêu tiền?",
+  "en": "How much is a plate of tofu and noodles with shrimp paste?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi bún đậu mắm tôm.",
+  "en": "I'd like to order a plate of tofu and noodles with shrimp paste."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có bún đậu mắm tôm không?",
+  "en": "Do you have tofu and noodles with shrimp paste here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bún đậu mắm tôm ở đây rất ngon.",
+  "en": "The tofu and noodles with shrimp paste here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một cà phê sữa đá.",
+  "en": "One glass of iced milk coffee, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai cà phê sữa đá.",
+  "en": "Two glasses of iced milk coffee, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cà phê sữa đá bao nhiêu tiền?",
+  "en": "How much is a glass of iced milk coffee?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi cà phê sữa đá.",
+  "en": "I'd like to order a glass of iced milk coffee."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có cà phê sữa đá không?",
+  "en": "Do you have iced milk coffee here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cà phê sữa đá ở đây rất ngon.",
+  "en": "The iced milk coffee here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một cà phê đen.",
+  "en": "One cup of black coffee, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai cà phê đen.",
+  "en": "Two cups of black coffee, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cà phê đen bao nhiêu tiền?",
+  "en": "How much is a cup of black coffee?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi cà phê đen.",
+  "en": "I'd like to order a cup of black coffee."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có cà phê đen không?",
+  "en": "Do you have black coffee here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cà phê đen ở đây rất ngon.",
+  "en": "The black coffee here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một trà đá.",
+  "en": "One glass of iced tea, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai trà đá.",
+  "en": "Two glasses of iced tea, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Trà đá bao nhiêu tiền?",
+  "en": "How much is a glass of iced tea?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi trà đá.",
+  "en": "I'd like to order a glass of iced tea."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có trà đá không?",
+  "en": "Do you have iced tea here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Trà đá ở đây rất ngon.",
+  "en": "The iced tea here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một trà chanh.",
+  "en": "One glass of lemon tea, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai trà chanh.",
+  "en": "Two glasses of lemon tea, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Trà chanh bao nhiêu tiền?",
+  "en": "How much is a glass of lemon tea?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi trà chanh.",
+  "en": "I'd like to order a glass of lemon tea."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có trà chanh không?",
+  "en": "Do you have lemon tea here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Trà chanh ở đây rất ngon.",
+  "en": "The lemon tea here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một nước mía.",
+  "en": "One glass of sugarcane juice, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai nước mía.",
+  "en": "Two glasses of sugarcane juice, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Nước mía bao nhiêu tiền?",
+  "en": "How much is a glass of sugarcane juice?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi nước mía.",
+  "en": "I'd like to order a glass of sugarcane juice."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có nước mía không?",
+  "en": "Do you have sugarcane juice here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Nước mía ở đây rất ngon.",
+  "en": "The sugarcane juice here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một sinh tố xoài.",
+  "en": "One glass of mango smoothie, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai sinh tố xoài.",
+  "en": "Two glasses of mango smoothie, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Sinh tố xoài bao nhiêu tiền?",
+  "en": "How much is a glass of mango smoothie?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi sinh tố xoài.",
+  "en": "I'd like to order a glass of mango smoothie."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có sinh tố xoài không?",
+  "en": "Do you have mango smoothie here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Sinh tố xoài ở đây rất ngon.",
+  "en": "The mango smoothie here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một nước dừa.",
+  "en": "One glass of coconut water, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai nước dừa.",
+  "en": "Two glasses of coconut water, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Nước dừa bao nhiêu tiền?",
+  "en": "How much is a glass of coconut water?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi nước dừa.",
+  "en": "I'd like to order a glass of coconut water."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có nước dừa không?",
+  "en": "Do you have coconut water here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Nước dừa ở đây rất ngon.",
+  "en": "The coconut water here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một bia hơi.",
+  "en": "One glass of draft beer, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai bia hơi.",
+  "en": "Two glasses of draft beer, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bia hơi bao nhiêu tiền?",
+  "en": "How much is a glass of draft beer?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi bia hơi.",
+  "en": "I'd like to order a glass of draft beer."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có bia hơi không?",
+  "en": "Do you have draft beer here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bia hơi ở đây rất ngon.",
+  "en": "The draft beer here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một nước cam.",
+  "en": "One glass of orange juice, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai nước cam.",
+  "en": "Two glasses of orange juice, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Nước cam bao nhiêu tiền?",
+  "en": "How much is a glass of orange juice?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi nước cam.",
+  "en": "I'd like to order a glass of orange juice."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có nước cam không?",
+  "en": "Do you have orange juice here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Nước cam ở đây rất ngon.",
+  "en": "The orange juice here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một sữa chua.",
+  "en": "One cup of yogurt, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai sữa chua.",
+  "en": "Two cups of yogurt, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Sữa chua bao nhiêu tiền?",
+  "en": "How much is a cup of yogurt?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi sữa chua.",
+  "en": "I'd like to order a cup of yogurt."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có sữa chua không?",
+  "en": "Do you have yogurt here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Sữa chua ở đây rất ngon.",
+  "en": "The yogurt here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một chè.",
+  "en": "One cup of sweet dessert soup, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai chè.",
+  "en": "Two cups of sweet dessert soup, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chè bao nhiêu tiền?",
+  "en": "How much is a cup of sweet dessert soup?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi chè.",
+  "en": "I'd like to order sweet dessert soup."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có chè không?",
+  "en": "Do you have sweet dessert soup here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chè ở đây rất ngon.",
+  "en": "The sweet dessert soup here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một kem.",
+  "en": "One ice cream, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai kem.",
+  "en": "Two ice creams, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Kem bao nhiêu tiền?",
+  "en": "How much is an ice cream?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi kem.",
+  "en": "I'd like to order an ice cream."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có kem không?",
+  "en": "Do you have ice creams here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Kem ở đây rất ngon.",
+  "en": "The ice creams here are very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một canh chua cá.",
+  "en": "One bowl of sour fish soup, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai canh chua cá.",
+  "en": "Two bowls of sour fish soup, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Canh chua cá bao nhiêu tiền?",
+  "en": "How much is a bowl of sour fish soup?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi canh chua cá.",
+  "en": "I'd like to order a bowl of sour fish soup."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có canh chua cá không?",
+  "en": "Do you have sour fish soup here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Canh chua cá ở đây rất ngon.",
+  "en": "The sour fish soup here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một cá kho.",
+  "en": "One serving of braised fish, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai cá kho.",
+  "en": "Two servings of braised fish, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cá kho bao nhiêu tiền?",
+  "en": "How much is a serving of braised fish?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi cá kho.",
+  "en": "I'd like to order a serving of braised fish."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có cá kho không?",
+  "en": "Do you have braised fish here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cá kho ở đây rất ngon.",
+  "en": "The braised fish here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một thịt kho.",
+  "en": "One serving of braised pork, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai thịt kho.",
+  "en": "Two servings of braised pork, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Thịt kho bao nhiêu tiền?",
+  "en": "How much is a serving of braised pork?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi thịt kho.",
+  "en": "I'd like to order a serving of braised pork."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có thịt kho không?",
+  "en": "Do you have braised pork here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Thịt kho ở đây rất ngon.",
+  "en": "The braised pork here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một rau muống xào.",
+  "en": "One plate of stir-fried morning glory, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai rau muống xào.",
+  "en": "Two plates of stir-fried morning glory, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Rau muống xào bao nhiêu tiền?",
+  "en": "How much is a plate of stir-fried morning glory?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi rau muống xào.",
+  "en": "I'd like to order a plate of stir-fried morning glory."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có rau muống xào không?",
+  "en": "Do you have stir-fried morning glory here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Rau muống xào ở đây rất ngon.",
+  "en": "The stir-fried morning glory here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một mực nướng.",
+  "en": "One plate of grilled squid, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai mực nướng.",
+  "en": "Two plates of grilled squid, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Mực nướng bao nhiêu tiền?",
+  "en": "How much is a plate of grilled squid?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi mực nướng.",
+  "en": "I'd like to order a plate of grilled squid."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có mực nướng không?",
+  "en": "Do you have grilled squid here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Mực nướng ở đây rất ngon.",
+  "en": "The grilled squid here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một tôm nướng.",
+  "en": "One plate of grilled shrimp, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai tôm nướng.",
+  "en": "Two plates of grilled shrimp, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôm nướng bao nhiêu tiền?",
+  "en": "How much is a plate of grilled shrimp?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi tôm nướng.",
+  "en": "I'd like to order a plate of grilled shrimp."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có tôm nướng không?",
+  "en": "Do you have grilled shrimp here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôm nướng ở đây rất ngon.",
+  "en": "The grilled shrimp here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một bò lúc lắc.",
+  "en": "One plate of shaking beef (bò lúc lắc), please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai bò lúc lắc.",
+  "en": "Two plates of shaking beef (bò lúc lắc), please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bò lúc lắc bao nhiêu tiền?",
+  "en": "How much is a plate of shaking beef (bò lúc lắc)?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi bò lúc lắc.",
+  "en": "I'd like to order a plate of shaking beef (bò lúc lắc)."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có bò lúc lắc không?",
+  "en": "Do you have shaking beef (bò lúc lắc) here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bò lúc lắc ở đây rất ngon.",
+  "en": "The shaking beef (bò lúc lắc) here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một lẩu.",
+  "en": "One hot pot, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai lẩu.",
+  "en": "Two hot pots, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Lẩu bao nhiêu tiền?",
+  "en": "How much is a hot pot?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi lẩu.",
+  "en": "I'd like to order a hot pot."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có lẩu không?",
+  "en": "Do you have hot pots here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Lẩu ở đây rất ngon.",
+  "en": "The hot pots here are very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một bún thịt nướng.",
+  "en": "One bowl of grilled pork vermicelli, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai bún thịt nướng.",
+  "en": "Two bowls of grilled pork vermicelli, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bún thịt nướng bao nhiêu tiền?",
+  "en": "How much is a bowl of grilled pork vermicelli?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi bún thịt nướng.",
+  "en": "I'd like to order a bowl of grilled pork vermicelli."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có bún thịt nướng không?",
+  "en": "Do you have grilled pork vermicelli here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bún thịt nướng ở đây rất ngon.",
+  "en": "The grilled pork vermicelli here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một bánh bao.",
+  "en": "One steamed bun, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai bánh bao.",
+  "en": "Two steamed buns, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bánh bao bao nhiêu tiền?",
+  "en": "How much is a steamed bun?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi bánh bao.",
+  "en": "I'd like to order a steamed bun."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có bánh bao không?",
+  "en": "Do you have steamed buns here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bánh bao ở đây rất ngon.",
+  "en": "The steamed buns here are very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi một bắp nướng.",
+  "en": "One ear of grilled corn, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cho tôi hai bắp nướng.",
+  "en": "Two ears of grilled corn, please."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bắp nướng bao nhiêu tiền?",
+  "en": "How much is an ear of grilled corn?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Tôi muốn gọi bắp nướng.",
+  "en": "I'd like to order an ear of grilled corn."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ở đây có bắp nướng không?",
+  "en": "Do you have grilled corn here?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bắp nướng ở đây rất ngon.",
+  "en": "The grilled corn here is very good."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Anh muốn ăn gì?",
+  "en": "What would you like to eat, sir?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Anh muốn uống gì?",
+  "en": "What would you like to drink, sir?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Anh dùng gì ạ?",
+  "en": "What will you have, sir?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Mời anh ngồi.",
+  "en": "Please have a seat, sir."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Anh ăn cay được không?",
+  "en": "Can you eat spicy food, sir?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chị muốn ăn gì?",
+  "en": "What would you like to eat, ma'am?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chị muốn uống gì?",
+  "en": "What would you like to drink, ma'am?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chị dùng gì ạ?",
+  "en": "What will you have, ma'am?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Mời chị ngồi.",
+  "en": "Please have a seat, ma'am."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chị ăn cay được không?",
+  "en": "Can you eat spicy food, ma'am?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Em muốn ăn gì?",
+  "en": "What would you like to eat?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Em muốn uống gì?",
+  "en": "What would you like to drink?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Em dùng gì ạ?",
+  "en": "What will you have?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Mời em ngồi.",
+  "en": "Please have a seat."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Em ăn cay được không?",
+  "en": "Can you eat spicy food?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bạn muốn uống gì?",
+  "en": "What would you like to drink, my friend?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bạn dùng gì ạ?",
+  "en": "What will you have, my friend?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bạn ăn cay được không?",
+  "en": "Can you eat spicy food, my friend?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cô muốn ăn gì?",
+  "en": "What would you like to eat, miss?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cô muốn uống gì?",
+  "en": "What would you like to drink, miss?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cô dùng gì ạ?",
+  "en": "What will you have, miss?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Mời cô ngồi.",
+  "en": "Please have a seat, miss."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Cô ăn cay được không?",
+  "en": "Can you eat spicy food, miss?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chú muốn ăn gì?",
+  "en": "What would you like to eat, sir?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chú muốn uống gì?",
+  "en": "What would you like to drink, sir?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chú dùng gì ạ?",
+  "en": "What will you have, sir?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Mời chú ngồi.",
+  "en": "Please have a seat, sir."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Chú ăn cay được không?",
+  "en": "Can you eat spicy food, sir?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bác muốn ăn gì?",
+  "en": "What would you like to eat, sir?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bác muốn uống gì?",
+  "en": "What would you like to drink, sir?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bác dùng gì ạ?",
+  "en": "What will you have, sir?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Mời bác ngồi.",
+  "en": "Please have a seat, sir."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bác ăn cay được không?",
+  "en": "Can you eat spicy food, sir?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ông muốn ăn gì?",
+  "en": "What would you like to eat, sir?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ông muốn uống gì?",
+  "en": "What would you like to drink, sir?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ông dùng gì ạ?",
+  "en": "What will you have, sir?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Mời ông ngồi.",
+  "en": "Please have a seat, sir."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Ông ăn cay được không?",
+  "en": "Can you eat spicy food, sir?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bà muốn ăn gì?",
+  "en": "What would you like to eat, ma'am?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bà muốn uống gì?",
+  "en": "What would you like to drink, ma'am?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bà dùng gì ạ?",
+  "en": "What will you have, ma'am?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Mời bà ngồi.",
+  "en": "Please have a seat, ma'am."
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bà ăn cay được không?",
+  "en": "Can you eat spicy food, ma'am?"
+ },
+ {
+  "topic": "food_drink",
+  "vi": "Bạn muốn ăn gì?",
+  "en": "What would you like to eat?"
+ }
+]

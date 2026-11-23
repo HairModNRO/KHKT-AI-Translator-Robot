@@ -1,0 +1,1387 @@
+[
+ {
+  "topic": "payment",
+  "vi": "Bạn trả bằng tiền mặt hay chuyển khoản?",
+  "en": "Will you pay by cash or bank transfer?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi trả bằng tiền mặt.",
+  "en": "I'll pay in cash."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi muốn trả bằng thẻ.",
+  "en": "I'd like to pay by card."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn có nhận thẻ tín dụng không?",
+  "en": "Do you accept credit cards?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn có nhận thẻ Visa không?",
+  "en": "Do you accept Visa?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn có nhận Mastercard không?",
+  "en": "Do you accept Mastercard?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Chúng tôi không nhận thẻ.",
+  "en": "We don't accept cards."
+ },
+ {
+  "topic": "payment",
+  "vi": "Chỉ nhận tiền mặt thôi.",
+  "en": "Cash only."
+ },
+ {
+  "topic": "payment",
+  "vi": "Chúng tôi nhận chuyển khoản.",
+  "en": "We accept bank transfers."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi chuyển khoản được không?",
+  "en": "Can I pay by bank transfer?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi quét mã QR được không?",
+  "en": "Can I scan a QR code?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Đây là mã QR của tôi.",
+  "en": "Here is my QR code."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn quét mã này nhé.",
+  "en": "Please scan this code."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn có dùng MoMo không?",
+  "en": "Do you use MoMo?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn nhận ZaloPay không?",
+  "en": "Do you accept ZaloPay?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi thanh toán bằng điện thoại được không?",
+  "en": "Can I pay with my phone?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn nhận đô la Mỹ không?",
+  "en": "Do you accept US dollars?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn nhận euro không?",
+  "en": "Do you accept euros?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn chỉ nhận tiền Việt thôi à?",
+  "en": "Do you only accept Vietnamese money?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi chỉ có đô la.",
+  "en": "I only have dollars."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tỷ giá hôm nay là bao nhiêu?",
+  "en": "What's today's exchange rate?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Một đô la đổi được bao nhiêu đồng?",
+  "en": "How many dong is one dollar?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi muốn đổi tiền.",
+  "en": "I'd like to change money."
+ },
+ {
+  "topic": "payment",
+  "vi": "Chỗ đổi tiền ở đâu?",
+  "en": "Where can I exchange money?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Máy rút tiền ATM ở đâu?",
+  "en": "Where is the ATM?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi cần rút tiền.",
+  "en": "I need to withdraw cash."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tổng cộng là bao nhiêu?",
+  "en": "What's the total?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Cho tôi tính tiền.",
+  "en": "I'd like to pay, please."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn tính tiền cho tôi nhé.",
+  "en": "Please add it up for me."
+ },
+ {
+  "topic": "payment",
+  "vi": "Giá đã bao gồm thuế VAT chưa?",
+  "en": "Is VAT included?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Đã tính phí dịch vụ chưa?",
+  "en": "Is the service charge included?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn có xuất hóa đơn không?",
+  "en": "Can you issue an invoice?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Cho tôi xin hóa đơn.",
+  "en": "May I have a receipt?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn lấy hóa đơn không?",
+  "en": "Would you like a receipt?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi không cần hóa đơn.",
+  "en": "I don't need a receipt."
+ },
+ {
+  "topic": "payment",
+  "vi": "Đây là hóa đơn của bạn.",
+  "en": "Here is your receipt."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tiền đây.",
+  "en": "Here is the money."
+ },
+ {
+  "topic": "payment",
+  "vi": "Của bạn đây.",
+  "en": "Here you go."
+ },
+ {
+  "topic": "payment",
+  "vi": "Đây là tiền của bạn.",
+  "en": "Here's your money."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn đếm lại giúp tôi nhé.",
+  "en": "Please count it again."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn kiểm tra lại giúp tôi nhé.",
+  "en": "Please check it again."
+ },
+ {
+  "topic": "payment",
+  "vi": "Hình như bạn tính nhầm.",
+  "en": "It seems you made a mistake."
+ },
+ {
+  "topic": "payment",
+  "vi": "Để tôi tính lại.",
+  "en": "Let me recalculate."
+ },
+ {
+  "topic": "payment",
+  "vi": "Xin lỗi, tôi tính nhầm.",
+  "en": "Sorry, I made a mistake."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tiền thừa của bạn đây.",
+  "en": "Here's your change."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi được thối lại bao nhiêu?",
+  "en": "How much change do I get back?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn thối tiền thiếu rồi.",
+  "en": "You gave me too little change."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn thối dư rồi.",
+  "en": "You gave me too much change."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn có tiền lẻ không?",
+  "en": "Do you have small change?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi không có tiền lẻ.",
+  "en": "I don't have small change."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi không có tiền thối lại.",
+  "en": "I don't have change to give back."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn có tiền nhỏ hơn không?",
+  "en": "Do you have smaller bills?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Tờ này lớn quá, tôi không thối được.",
+  "en": "This note is too big, I can't give change."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi chỉ có tờ năm trăm nghìn.",
+  "en": "I only have a 500,000 note."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn đổi tiền lẻ giúp tôi được không?",
+  "en": "Can you break this note for me?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Đợi tôi đi đổi tiền lẻ nhé.",
+  "en": "Wait, I'll go get change."
+ },
+ {
+  "topic": "payment",
+  "vi": "Giữ lại tiền thừa đi.",
+  "en": "Keep the change."
+ },
+ {
+  "topic": "payment",
+  "vi": "Không cần thối đâu.",
+  "en": "No need for change."
+ },
+ {
+  "topic": "payment",
+  "vi": "Cảm ơn, đây là tiền boa cho bạn.",
+  "en": "Thanks, this tip is for you."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tờ tiền này bị rách.",
+  "en": "This banknote is torn."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tờ này bị rách, bạn đổi tờ khác nhé.",
+  "en": "This one is torn, please give another."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi không nhận tiền rách.",
+  "en": "I don't accept torn bills."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi trả trước một nửa được không?",
+  "en": "Can I pay half in advance?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi đặt cọc được không?",
+  "en": "Can I leave a deposit?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn cần đặt cọc bao nhiêu?",
+  "en": "How much deposit is needed?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Tiền đặt cọc có hoàn lại không?",
+  "en": "Is the deposit refundable?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn trả trước hay trả sau?",
+  "en": "Do you pay now or later?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn đã trả đủ rồi.",
+  "en": "You've paid in full."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn đưa thừa tiền rồi.",
+  "en": "You gave too much."
+ },
+ {
+  "topic": "payment",
+  "vi": "Thanh toán thành công.",
+  "en": "Payment successful."
+ },
+ {
+  "topic": "payment",
+  "vi": "Thanh toán không thành công.",
+  "en": "Payment failed."
+ },
+ {
+  "topic": "payment",
+  "vi": "Thẻ của bạn bị từ chối.",
+  "en": "Your card was declined."
+ },
+ {
+  "topic": "payment",
+  "vi": "Thử lại lần nữa nhé.",
+  "en": "Please try again."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn thử thẻ khác nhé.",
+  "en": "Please try another card."
+ },
+ {
+  "topic": "payment",
+  "vi": "Máy quẹt thẻ bị hỏng.",
+  "en": "The card machine is broken."
+ },
+ {
+  "topic": "payment",
+  "vi": "Mạng yếu quá, không chuyển khoản được.",
+  "en": "The network is weak, I can't transfer."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn nhập mã PIN nhé.",
+  "en": "Please enter your PIN."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn ký tên vào đây nhé.",
+  "en": "Please sign here."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi chuyển xong rồi, bạn xem giúp nhé.",
+  "en": "I've transferred it, please check."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn xem tiền đã vào chưa?",
+  "en": "Has the money arrived?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Tiền đã vào tài khoản rồi.",
+  "en": "The money is in the account."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi chưa nhận được tiền.",
+  "en": "I haven't received the money."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn cho tôi xem màn hình chuyển khoản nhé.",
+  "en": "Please show me the transfer screen."
+ },
+ {
+  "topic": "payment",
+  "vi": "Đây là số tài khoản của tôi.",
+  "en": "This is my account number."
+ },
+ {
+  "topic": "payment",
+  "vi": "Chuyển khoản vào số này nhé.",
+  "en": "Transfer to this number."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi thanh toán ở đâu?",
+  "en": "Where do I pay?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Quầy thu ngân ở đâu?",
+  "en": "Where is the cashier?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn thanh toán ở quầy kia nhé.",
+  "en": "Please pay at that counter."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi muốn hoàn tiền.",
+  "en": "I'd like a refund."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn hoàn tiền cho tôi được không?",
+  "en": "Can you refund me?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi trả lại hàng để lấy lại tiền.",
+  "en": "I'm returning this to get my money back."
+ },
+ {
+  "topic": "payment",
+  "vi": "Chúng tôi không hoàn tiền.",
+  "en": "We don't give refunds."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn có thể đổi sang hàng khác.",
+  "en": "You can exchange it for another item."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn có thể tách hóa đơn không?",
+  "en": "Can you split the bill?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Chia hóa đơn làm đôi nhé.",
+  "en": "Let's split the bill in two."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi trả phần của tôi.",
+  "en": "I'll pay my share."
+ },
+ {
+  "topic": "payment",
+  "vi": "Hôm nay tôi mời.",
+  "en": "It's my treat today."
+ },
+ {
+  "topic": "payment",
+  "vi": "Để tôi trả.",
+  "en": "Let me pay."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi nợ bạn bao nhiêu?",
+  "en": "How much do I owe you?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Ghi sổ nhé, mai tôi trả.",
+  "en": "Put it on my tab, I'll pay tomorrow."
+ },
+ {
+  "topic": "payment",
+  "vi": "Chúng tôi không bán chịu.",
+  "en": "We don't sell on credit."
+ },
+ {
+  "topic": "payment",
+  "vi": "Cảm ơn bạn đã thanh toán.",
+  "en": "Thank you for your payment."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn trả đủ tiền chưa?",
+  "en": "Have you paid the full amount?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Tiền này bạn nhận nhé.",
+  "en": "Please accept this money."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn đưa tôi tờ hai trăm nghìn.",
+  "en": "You gave me a 200,000 note."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi đưa bạn tờ một trăm nghìn.",
+  "en": "I gave you a 100,000 note."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi đã đưa bạn tờ năm mươi nghìn rồi mà.",
+  "en": "But I already gave you a 50,000 note."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn nhận tiền đô à?",
+  "en": "Do you take dollars?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi trả bằng tiền đô được không?",
+  "en": "Can I pay in dollars?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Tính ra tiền đô là bao nhiêu?",
+  "en": "How much is that in dollars?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Tính ra tiền euro là bao nhiêu?",
+  "en": "How much is that in euros?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Tỷ giá ở đây thấp hơn ngân hàng.",
+  "en": "The rate here is lower than at the bank."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn làm tròn tiền giúp tôi nhé.",
+  "en": "Please round the amount."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn gói hàng sau khi tôi trả tiền nhé.",
+  "en": "Please wrap it after I pay."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi trả tiền trước rồi lấy hàng sau.",
+  "en": "I'll pay first and pick up later."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi sẽ quay lại lấy hàng và trả tiền.",
+  "en": "I'll come back for the goods and pay."
+ },
+ {
+  "topic": "payment",
+  "vi": "Trả tiền xong bạn có thể lấy hàng.",
+  "en": "After you pay, you can take the goods."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn đợi một chút, tôi lấy tiền.",
+  "en": "Wait a moment, I'll get the money."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi bỏ quên ví ở khách sạn.",
+  "en": "I left my wallet at the hotel."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi quên mang tiền rồi.",
+  "en": "I forgot to bring money."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi sẽ quay lại trả tiền ngay.",
+  "en": "I'll come right back to pay."
+ },
+ {
+  "topic": "payment",
+  "vi": "Anh trả bằng tiền mặt hay thẻ?",
+  "en": "Will you pay cash or card, sir?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Chị trả bằng tiền mặt hay thẻ?",
+  "en": "Will you pay cash or card, ma'am?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Em trả bằng tiền mặt hay thẻ?",
+  "en": "Will you pay cash or card?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn trả bằng tiền mặt hay thẻ?",
+  "en": "Will you pay cash or card, my friend?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Cô trả bằng tiền mặt hay thẻ?",
+  "en": "Will you pay cash or card, miss?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Chú trả bằng tiền mặt hay thẻ?",
+  "en": "Will you pay cash or card, sir?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bác trả bằng tiền mặt hay thẻ?",
+  "en": "Will you pay cash or card, sir?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Ông trả bằng tiền mặt hay thẻ?",
+  "en": "Will you pay cash or card, sir?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bà trả bằng tiền mặt hay thẻ?",
+  "en": "Will you pay cash or card, ma'am?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Anh cần hóa đơn không?",
+  "en": "Do you need a receipt, sir?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Chị cần hóa đơn không?",
+  "en": "Do you need a receipt, ma'am?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Em cần hóa đơn không?",
+  "en": "Do you need a receipt?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn cần hóa đơn không?",
+  "en": "Do you need a receipt, my friend?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Cô cần hóa đơn không?",
+  "en": "Do you need a receipt, miss?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Chú cần hóa đơn không?",
+  "en": "Do you need a receipt, sir?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bác cần hóa đơn không?",
+  "en": "Do you need a receipt, sir?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Ông cần hóa đơn không?",
+  "en": "Do you need a receipt, sir?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bà cần hóa đơn không?",
+  "en": "Do you need a receipt, ma'am?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Anh có tiền lẻ không?",
+  "en": "Do you have small change, sir?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Chị có tiền lẻ không?",
+  "en": "Do you have small change, ma'am?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Em có tiền lẻ không?",
+  "en": "Do you have small change?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Cô có tiền lẻ không?",
+  "en": "Do you have small change, miss?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Chú có tiền lẻ không?",
+  "en": "Do you have small change, sir?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bác có tiền lẻ không?",
+  "en": "Do you have small change, sir?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Ông có tiền lẻ không?",
+  "en": "Do you have small change, sir?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Bà có tiền lẻ không?",
+  "en": "Do you have small change, ma'am?"
+ },
+ {
+  "topic": "payment",
+  "vi": "Cảm ơn anh, tiền vừa đủ.",
+  "en": "Thank you, sir, that's the exact amount."
+ },
+ {
+  "topic": "payment",
+  "vi": "Cảm ơn chị, tiền vừa đủ.",
+  "en": "Thank you, ma'am, that's the exact amount."
+ },
+ {
+  "topic": "payment",
+  "vi": "Cảm ơn em, tiền vừa đủ.",
+  "en": "Thank you, that's the exact amount."
+ },
+ {
+  "topic": "payment",
+  "vi": "Cảm ơn bạn, tiền vừa đủ.",
+  "en": "Thank you, my friend, that's the exact amount."
+ },
+ {
+  "topic": "payment",
+  "vi": "Cảm ơn cô, tiền vừa đủ.",
+  "en": "Thank you, miss, that's the exact amount."
+ },
+ {
+  "topic": "payment",
+  "vi": "Cảm ơn chú, tiền vừa đủ.",
+  "en": "Thank you, sir, that's the exact amount."
+ },
+ {
+  "topic": "payment",
+  "vi": "Cảm ơn bác, tiền vừa đủ.",
+  "en": "Thank you, sir, that's the exact amount."
+ },
+ {
+  "topic": "payment",
+  "vi": "Cảm ơn ông, tiền vừa đủ.",
+  "en": "Thank you, sir, that's the exact amount."
+ },
+ {
+  "topic": "payment",
+  "vi": "Cảm ơn bà, tiền vừa đủ.",
+  "en": "Thank you, ma'am, that's the exact amount."
+ },
+ {
+  "topic": "payment",
+  "vi": "Anh chờ tôi thối tiền nhé.",
+  "en": "Please wait while I get your change, sir."
+ },
+ {
+  "topic": "payment",
+  "vi": "Chị chờ tôi thối tiền nhé.",
+  "en": "Please wait while I get your change, ma'am."
+ },
+ {
+  "topic": "payment",
+  "vi": "Em chờ tôi thối tiền nhé.",
+  "en": "Please wait while I get your change."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn chờ tôi thối tiền nhé.",
+  "en": "Please wait while I get your change, my friend."
+ },
+ {
+  "topic": "payment",
+  "vi": "Cô chờ tôi thối tiền nhé.",
+  "en": "Please wait while I get your change, miss."
+ },
+ {
+  "topic": "payment",
+  "vi": "Chú chờ tôi thối tiền nhé.",
+  "en": "Please wait while I get your change, sir."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bác chờ tôi thối tiền nhé.",
+  "en": "Please wait while I get your change, sir."
+ },
+ {
+  "topic": "payment",
+  "vi": "Ông chờ tôi thối tiền nhé.",
+  "en": "Please wait while I get your change, sir."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bà chờ tôi thối tiền nhé.",
+  "en": "Please wait while I get your change, ma'am."
+ },
+ {
+  "topic": "payment",
+  "vi": "Anh quét mã QR ở đây nhé.",
+  "en": "Please scan the QR code here, sir."
+ },
+ {
+  "topic": "payment",
+  "vi": "Chị quét mã QR ở đây nhé.",
+  "en": "Please scan the QR code here, ma'am."
+ },
+ {
+  "topic": "payment",
+  "vi": "Em quét mã QR ở đây nhé.",
+  "en": "Please scan the QR code here."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn quét mã QR ở đây nhé.",
+  "en": "Please scan the QR code here, my friend."
+ },
+ {
+  "topic": "payment",
+  "vi": "Cô quét mã QR ở đây nhé.",
+  "en": "Please scan the QR code here, miss."
+ },
+ {
+  "topic": "payment",
+  "vi": "Chú quét mã QR ở đây nhé.",
+  "en": "Please scan the QR code here, sir."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bác quét mã QR ở đây nhé.",
+  "en": "Please scan the QR code here, sir."
+ },
+ {
+  "topic": "payment",
+  "vi": "Ông quét mã QR ở đây nhé.",
+  "en": "Please scan the QR code here, sir."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bà quét mã QR ở đây nhé.",
+  "en": "Please scan the QR code here, ma'am."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tổng cộng là 10.000 đồng.",
+  "en": "The total is ten thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tổng cộng là hai mươi nghìn đồng.",
+  "en": "The total is twenty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tổng cộng là 30 nghìn.",
+  "en": "The total is thirty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tổng cộng là 50k.",
+  "en": "The total is fifty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tổng cộng là 70.000 đồng.",
+  "en": "The total is seventy thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tổng cộng là một trăm nghìn đồng.",
+  "en": "The total is one hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tổng cộng là 150 nghìn.",
+  "en": "The total is one hundred fifty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tổng cộng là 200k.",
+  "en": "The total is two hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tổng cộng là 300.000 đồng.",
+  "en": "The total is three hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tổng cộng là bốn trăm nghìn đồng.",
+  "en": "The total is four hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tổng cộng là 500 nghìn.",
+  "en": "The total is five hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tổng cộng là 800k.",
+  "en": "The total is eight hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tất cả là mười nghìn đồng.",
+  "en": "That's ten thousand dong altogether."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tất cả là 20 nghìn.",
+  "en": "That's twenty thousand dong altogether."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tất cả là 50.000 đồng.",
+  "en": "That's fifty thousand dong altogether."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tất cả là bảy mươi nghìn đồng.",
+  "en": "That's seventy thousand dong altogether."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tất cả là 100 nghìn.",
+  "en": "That's one hundred thousand dong altogether."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tất cả là 200.000 đồng.",
+  "en": "That's two hundred thousand dong altogether."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tất cả là ba trăm nghìn đồng.",
+  "en": "That's three hundred thousand dong altogether."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tất cả là 400 nghìn.",
+  "en": "That's four hundred thousand dong altogether."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tất cả là 800.000 đồng.",
+  "en": "That's eight hundred thousand dong altogether."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn trả 10 nghìn nhé.",
+  "en": "That will be ten thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn trả 20k nhé.",
+  "en": "That will be twenty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn trả 30.000 đồng nhé.",
+  "en": "That will be thirty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn trả năm mươi nghìn đồng nhé.",
+  "en": "That will be fifty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn trả 70 nghìn nhé.",
+  "en": "That will be seventy thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn trả 100k nhé.",
+  "en": "That will be one hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn trả 150.000 đồng nhé.",
+  "en": "That will be one hundred fifty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn trả hai trăm nghìn đồng nhé.",
+  "en": "That will be two hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn trả 300 nghìn nhé.",
+  "en": "That will be three hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn trả 400k nhé.",
+  "en": "That will be four hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn trả 500.000 đồng nhé.",
+  "en": "That will be five hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn trả tám trăm nghìn đồng nhé.",
+  "en": "That will be eight hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Của bạn hết 10k.",
+  "en": "Yours comes to ten thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Của bạn hết 20.000 đồng.",
+  "en": "Yours comes to twenty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Của bạn hết ba mươi nghìn đồng.",
+  "en": "Yours comes to thirty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Của bạn hết 50 nghìn.",
+  "en": "Yours comes to fifty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Của bạn hết 70k.",
+  "en": "Yours comes to seventy thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Của bạn hết 100.000 đồng.",
+  "en": "Yours comes to one hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Của bạn hết một trăm năm mươi nghìn đồng.",
+  "en": "Yours comes to one hundred fifty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Của bạn hết 200 nghìn.",
+  "en": "Yours comes to two hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Của bạn hết 400.000 đồng.",
+  "en": "Yours comes to four hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Của bạn hết năm trăm nghìn đồng.",
+  "en": "Yours comes to five hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Của bạn hết 800 nghìn.",
+  "en": "Yours comes to eight hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi đưa bạn 10.000 đồng.",
+  "en": "I'm giving you ten thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi đưa bạn hai mươi nghìn đồng.",
+  "en": "I'm giving you twenty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi đưa bạn 30 nghìn.",
+  "en": "I'm giving you thirty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi đưa bạn 50k.",
+  "en": "I'm giving you fifty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi đưa bạn 70.000 đồng.",
+  "en": "I'm giving you seventy thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi đưa bạn một trăm nghìn đồng.",
+  "en": "I'm giving you one hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi đưa bạn 150 nghìn.",
+  "en": "I'm giving you one hundred fifty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi đưa bạn 200k.",
+  "en": "I'm giving you two hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi đưa bạn 300.000 đồng.",
+  "en": "I'm giving you three hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi đưa bạn bốn trăm nghìn đồng.",
+  "en": "I'm giving you four hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi đưa bạn 500 nghìn.",
+  "en": "I'm giving you five hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tiền thừa của bạn là mười nghìn đồng.",
+  "en": "Your change is ten thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tiền thừa của bạn là 20 nghìn.",
+  "en": "Your change is twenty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tiền thừa của bạn là 30k.",
+  "en": "Your change is thirty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tiền thừa của bạn là 50.000 đồng.",
+  "en": "Your change is fifty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tiền thừa của bạn là bảy mươi nghìn đồng.",
+  "en": "Your change is seventy thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tiền thừa của bạn là 100 nghìn.",
+  "en": "Your change is one hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tiền thừa của bạn là 150k.",
+  "en": "Your change is one hundred fifty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tiền thừa của bạn là 200.000 đồng.",
+  "en": "Your change is two hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tiền thừa của bạn là ba trăm nghìn đồng.",
+  "en": "Your change is three hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tiền thừa của bạn là 400 nghìn.",
+  "en": "Your change is four hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tiền thừa của bạn là 500k.",
+  "en": "Your change is five hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tiền thừa của bạn là 800.000 đồng.",
+  "en": "Your change is eight hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn còn thiếu 10 nghìn.",
+  "en": "You're still short ten thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn còn thiếu 20k.",
+  "en": "You're still short twenty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn còn thiếu 30.000 đồng.",
+  "en": "You're still short thirty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn còn thiếu năm mươi nghìn đồng.",
+  "en": "You're still short fifty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn còn thiếu 70 nghìn.",
+  "en": "You're still short seventy thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn còn thiếu 100k.",
+  "en": "You're still short one hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn còn thiếu 150.000 đồng.",
+  "en": "You're still short one hundred fifty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn còn thiếu hai trăm nghìn đồng.",
+  "en": "You're still short two hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn còn thiếu 300 nghìn.",
+  "en": "You're still short three hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn còn thiếu 400k.",
+  "en": "You're still short four hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn còn thiếu 500.000 đồng.",
+  "en": "You're still short five hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn còn thiếu tám trăm nghìn đồng.",
+  "en": "You're still short eight hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi thối lại cho bạn 10k.",
+  "en": "I'll give you ten thousand dong back."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi thối lại cho bạn 20.000 đồng.",
+  "en": "I'll give you twenty thousand dong back."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi thối lại cho bạn ba mươi nghìn đồng.",
+  "en": "I'll give you thirty thousand dong back."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi thối lại cho bạn 50 nghìn.",
+  "en": "I'll give you fifty thousand dong back."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi thối lại cho bạn 70k.",
+  "en": "I'll give you seventy thousand dong back."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi thối lại cho bạn 100.000 đồng.",
+  "en": "I'll give you one hundred thousand dong back."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi thối lại cho bạn một trăm năm mươi nghìn đồng.",
+  "en": "I'll give you one hundred fifty thousand dong back."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi thối lại cho bạn 200 nghìn.",
+  "en": "I'll give you two hundred thousand dong back."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi thối lại cho bạn 300k.",
+  "en": "I'll give you three hundred thousand dong back."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi thối lại cho bạn 400.000 đồng.",
+  "en": "I'll give you four hundred thousand dong back."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi thối lại cho bạn năm trăm nghìn đồng.",
+  "en": "I'll give you five hundred thousand dong back."
+ },
+ {
+  "topic": "payment",
+  "vi": "Tôi thối lại cho bạn 800 nghìn.",
+  "en": "I'll give you eight hundred thousand dong back."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn đã trả 10.000 đồng rồi.",
+  "en": "You've already paid ten thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn đã trả hai mươi nghìn đồng rồi.",
+  "en": "You've already paid twenty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn đã trả 30 nghìn rồi.",
+  "en": "You've already paid thirty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn đã trả 50k rồi.",
+  "en": "You've already paid fifty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn đã trả 70.000 đồng rồi.",
+  "en": "You've already paid seventy thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn đã trả một trăm nghìn đồng rồi.",
+  "en": "You've already paid one hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn đã trả 150 nghìn rồi.",
+  "en": "You've already paid one hundred fifty thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn đã trả 200k rồi.",
+  "en": "You've already paid two hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn đã trả 300.000 đồng rồi.",
+  "en": "You've already paid three hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn đã trả bốn trăm nghìn đồng rồi.",
+  "en": "You've already paid four hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn đã trả 500 nghìn rồi.",
+  "en": "You've already paid five hundred thousand dong."
+ },
+ {
+  "topic": "payment",
+  "vi": "Bạn đã trả 800k rồi.",
+  "en": "You've already paid eight hundred thousand dong."
+ }
+]

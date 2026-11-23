@@ -1,0 +1,104 @@
+# KHKT AI Translator Robot
+
+**Source Project Robot phiên dịch rảnh tay 2 chiều Anh - Việt của Nguyễn Hữu Hải - 12A3 - THPT A Duy Tiên**
+
+## Giới thiệu
+
+Robot nghe người nói tiếng Việt hoặc tiếng Anh, tự nhận ra ngôn ngữ, dịch sang tiếng còn lại và đọc to bản dịch qua
+loa. Người dùng chỉ cần giữ nút khi nói và thả ra khi nói xong, không cần chọn chiều dịch hay cầm điện thoại.
+
+Hệ thống gồm hai phần:
+
+- **Robot (ESP32)**: thu âm bằng micro I2S, nén âm thanh, gửi lên máy chủ qua WiFi (WebSocket) và phát bản dịch ra loa.
+- **Máy chủ trung gian (C# .NET 10)**: nhận âm thanh, nhận dạng giọng nói, dịch, tổng hợp giọng đọc rồi gửi âm thanh
+  về robot. Máy chủ còn nhớ ngữ cảnh 20 câu gần nhất, lưu lịch sử hội thoại và có chế độ chạy khi mất Internet.
+
+```
+Micro INMP441 ─I2S─> ESP32 ──WiFi/WebSocket──> Máy chủ C# :8000 ──> Gemini (nghe + dịch + đọc)
+Loa <─ MAX98357A <─I2S─ ESP32 <──────────────── âm thanh bản dịch   └─> Sidecar offline :8100 (Whisper, NLLB, Piper)
+```
+
+### Phần cứng
+
+| Linh kiện | Vai trò | Chân ESP32 |
+|---|---|---|
+| ESP32 DevKit V1 (30 chân, CP2102) | Vi điều khiển, WiFi | |
+| Micro INMP441 | Thu âm I2S 16 kHz | SCK 32, WS 25, SD 33 |
+| Ampli MAX98357A + loa 4 Ω 3 W | Phát âm thanh I2S | BCLK 18, LRC 19, DIN 21 |
+| 2 nút nhấn | Giữ để nói | GPIO 26, 27 |
+| LED đỏ / xanh | Đang thu / sẵn sàng, đang dịch | GPIO 16, 17 |
+
+Sơ đồ đấu nối chi tiết: `docs/so-do-ket-noi.md`, sơ đồ nguyên lý: `docs/so-do-nguyen-ly.pdf`.
+
+### Đèn báo
+
+- Xanh sáng: sẵn sàng hoặc đang phát bản dịch. Xanh nháy: đang dịch.
+- Đỏ sáng: đang thu âm.
+- Cả hai nháy: mất kết nối với máy chủ.
+
+## Chức năng từng module
+
+### Firmware ESP32 (`tests/`)
+
+| Thư mục | Chức năng |
+|---|---|
+| `T0_board` | Kiểm tra bo mạch, in thông tin chip |
+| `T1_led_button` | Kiểm tra nút nhấn và đèn LED |
+| `T3_mic` | Kiểm tra micro INMP441, đo mức âm |
+| `T4_speaker` | Kiểm tra ampli và loa bằng âm sin |
+| `T5_loop_3s` | Thu 3 giây rồi phát lại để thử micro và loa cùng lúc |
+| `T5_record_playback` | **Firmware chính của robot**: kết nối WiFi và máy chủ, giữ nút để thu âm, nén IMA ADPCM, gửi lên máy chủ, nhận và phát bản dịch qua bộ đệm 12 giây, điều khiển đèn, mã `boot` mỗi lần khởi động |
+
+### Máy chủ C# (`server/src/TranslatorProxy/`)
+
+| Module | Chức năng |
+|---|---|
+| `Program.cs` | Khởi tạo máy chủ, đọc cấu hình, chọn nhà cung cấp dịch vụ (Gemini / Azure / Google / Offline) |
+| `Robots/` | Quản lý kết nối WebSocket của từng robot (`RobotSession`), xác thực khoá robot, trạng thái, âm lượng, chiều dịch, gửi âm thanh về đúng nhịp |
+| `Protocol/` | Định dạng tin nhắn giữa robot và máy chủ (`hello`, `start`, `end`, `config`, `tts_start`, `tts_end`…) |
+| `Audio/` | Xử lý âm thanh: PCM, WAV, nén/giải nén IMA ADPCM, đổi tần số lấy mẫu, kéo giãn tốc độ đọc, lọc nhiễu, chuẩn hoá âm lượng cho loa, lưu file âm thanh để phân tích |
+| `Pipeline/SpeechPreprocessor.cs` | Làm sạch âm thanh micro: sửa đoạn bị xén, lọc tần thấp, phát hiện im lặng, cắt khoảng lặng, chuẩn hoá âm lượng |
+| `Pipeline/TranslationPipeline.cs` | Chuỗi xử lý một câu: làm sạch → nhận dạng → dịch → đọc |
+| `Pipeline/Gemini/` | Gọi Gemini: một lần gọi vừa chép lời vừa dịch (trả JSON), và tổng hợp giọng đọc |
+| `Pipeline/Azure/`, `Pipeline/Google/` | Các nhà cung cấp thay thế (Azure Speech, Google Cloud) |
+| `Pipeline/Offline/` | Chế độ mất mạng: tra kho câu có sẵn, gọi sidecar offline, tự chuyển giữa online và offline |
+| `History/` | Ngữ cảnh 20 câu gần nhất cho mỗi robot, lưu lịch sử vào SQLite, cache giọng đọc, học các cặp câu đã dịch |
+| `Notify/` | Giao diện gửi thông báo (dự phòng cho ứng dụng điện thoại) |
+
+### Sidecar offline (`server/offline/`, Python)
+
+| File | Chức năng |
+|---|---|
+| `sidecar.py` | Dịch vụ HTTP nội bộ cổng 8100: `/stt`, `/translate`, `/tts` |
+| `engines.py` | Nạp mô hình: Whisper (nhận dạng), NLLB-200 (dịch), Piper (đọc tiếng Việt và tiếng Anh) |
+| `phrasebook.py`, `schema.sql` | Chuẩn hoá câu và cấu trúc kho câu SQLite |
+| `build_phrasebook.py` | Dựng kho 250.000 cặp câu Việt–Anh từ Tatoeba, OpenSubtitles và bộ câu tự soạn (`phrases_custom/`) |
+| `setup_models.py` | Tải và chuyển đổi mô hình về máy |
+
+### Công cụ (`server/tools/`)
+
+- `FakeRobot`: giả lập robot gửi file WAV lên máy chủ để thử mà không cần phần cứng.
+- `make_connected_clip.py`: tạo câu "Đã kết nối thành công" nạp sẵn vào firmware.
+
+## Cách chạy
+
+### 1. Máy chủ
+
+Cần .NET SDK 10. Tạo file `server/secrets/gemini.txt` chứa API key Gemini (1 dòng), rồi:
+
+```
+cd server
+dotnet run --project src/TranslatorProxy --no-launch-profile -- --Gemini:Enabled=true --History:Enabled=true
+```
+
+Chạy kiểm thử: `dotnet test tests/TranslatorProxy.Tests`.
+
+### 2. Firmware
+
+Chép `tests/T5_record_playback/secrets.h.example` thành `secrets.h`, điền tên WiFi, mật khẩu, IP máy chủ và khoá
+robot. Mở `T5_record_playback.ino` bằng Arduino IDE (board ESP32 Dev Module, thư viện WebSockets của Links2004) và
+nạp vào bo.
+
+### 3. Chế độ offline (tuỳ chọn)
+
+Xem `server/offline/README.md`, sau đó chạy máy chủ thêm `--Offline:Enabled=true`.

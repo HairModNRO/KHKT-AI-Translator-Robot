@@ -1,0 +1,2577 @@
+[
+ {
+  "topic": "directions",
+  "vi": "Xin lỗi, cho tôi hỏi đường.",
+  "en": "Excuse me, can I ask for directions?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường giúp tôi.",
+  "en": "Please show me the way."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi bị lạc đường rồi.",
+  "en": "I'm lost."
+ },
+ {
+  "topic": "directions",
+  "vi": "Chúng tôi đang bị lạc.",
+  "en": "We are lost."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đây là đâu vậy?",
+  "en": "Where is this?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Chúng ta đang ở đâu trên bản đồ?",
+  "en": "Where are we on the map?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Anh chỉ giúp tôi trên bản đồ được không?",
+  "en": "Can you show me on the map?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm địa chỉ này.",
+  "en": "I'm looking for this address."
+ },
+ {
+  "topic": "directions",
+  "vi": "Địa chỉ này ở đâu?",
+  "en": "Where is this address?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đường này dẫn đến đâu?",
+  "en": "Where does this street lead?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi có đi đúng đường không?",
+  "en": "Am I going the right way?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường này có đúng không?",
+  "en": "Is this the right road?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Có phải đường này đi ra chợ không?",
+  "en": "Does this road lead to the market?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi thẳng đường này.",
+  "en": "Go straight along this street."
+ },
+ {
+  "topic": "directions",
+  "vi": "Cứ đi thẳng.",
+  "en": "Just keep going straight."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi thẳng khoảng một cây số.",
+  "en": "Go straight for about one kilometer."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi thẳng đến cuối đường.",
+  "en": "Go straight to the end of the street."
+ },
+ {
+  "topic": "directions",
+  "vi": "Rẽ trái ở ngã tư.",
+  "en": "Turn left at the intersection."
+ },
+ {
+  "topic": "directions",
+  "vi": "Rẽ phải ở ngã tư.",
+  "en": "Turn right at the intersection."
+ },
+ {
+  "topic": "directions",
+  "vi": "Rẽ trái ở đèn đỏ.",
+  "en": "Turn left at the traffic light."
+ },
+ {
+  "topic": "directions",
+  "vi": "Rẽ phải ở đèn đỏ.",
+  "en": "Turn right at the traffic light."
+ },
+ {
+  "topic": "directions",
+  "vi": "Rẽ trái vào con hẻm đó.",
+  "en": "Turn left into that alley."
+ },
+ {
+  "topic": "directions",
+  "vi": "Rẽ phải vào con hẻm nhỏ.",
+  "en": "Turn right into the small alley."
+ },
+ {
+  "topic": "directions",
+  "vi": "Quẹo trái ở đằng kia.",
+  "en": "Turn left over there."
+ },
+ {
+  "topic": "directions",
+  "vi": "Quẹo phải ở góc đường.",
+  "en": "Turn right at the corner."
+ },
+ {
+  "topic": "directions",
+  "vi": "Quay lại đi.",
+  "en": "Turn back."
+ },
+ {
+  "topic": "directions",
+  "vi": "Anh đi quá rồi.",
+  "en": "You've gone too far."
+ },
+ {
+  "topic": "directions",
+  "vi": "Anh đi lộn đường rồi.",
+  "en": "You've taken the wrong road."
+ },
+ {
+  "topic": "directions",
+  "vi": "Chị đi ngược hướng rồi.",
+  "en": "You're going the wrong direction."
+ },
+ {
+  "topic": "directions",
+  "vi": "Quay đầu xe lại.",
+  "en": "Make a U-turn."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi qua cầu.",
+  "en": "Cross the bridge."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi qua bùng binh.",
+  "en": "Go through the roundabout."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi qua công viên.",
+  "en": "Go past the park."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi qua hết con đường này.",
+  "en": "Go all the way down this road."
+ },
+ {
+  "topic": "directions",
+  "vi": "Băng qua đường ở chỗ vạch trắng.",
+  "en": "Cross at the zebra crossing."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi qua đường cẩn thận nhé.",
+  "en": "Be careful crossing the road."
+ },
+ {
+  "topic": "directions",
+  "vi": "Chờ đèn xanh rồi hãy qua.",
+  "en": "Wait for the green light before crossing."
+ },
+ {
+  "topic": "directions",
+  "vi": "Sang bên kia đường.",
+  "en": "Go to the other side of the street."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó ở bên trái.",
+  "en": "It's on the left."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó ở bên phải.",
+  "en": "It's on the right."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó ở ngay trước mặt.",
+  "en": "It's right in front of you."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó ở phía sau lưng anh.",
+  "en": "It's behind you."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó ở bên cạnh ngân hàng.",
+  "en": "It's next to the bank."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó ở đối diện chợ.",
+  "en": "It's opposite the market."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó ở ngay góc đường.",
+  "en": "It's right on the corner."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó nằm giữa hai tiệm cà phê.",
+  "en": "It's between two coffee shops."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó nằm sau ngôi chùa đó.",
+  "en": "It's behind that temple."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó ở tầng hai.",
+  "en": "It's on the second floor."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó ở cuối hẻm.",
+  "en": "It's at the end of the alley."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó ở đầu đường.",
+  "en": "It's at the start of the street."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó gần đây thôi.",
+  "en": "It's quite near."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó khá xa đây.",
+  "en": "It's pretty far from here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó rất gần, đi bộ được.",
+  "en": "It's very close, you can walk."
+ },
+ {
+  "topic": "directions",
+  "vi": "Gần lắm, đi bộ vài phút là tới.",
+  "en": "Very close, a few minutes' walk."
+ },
+ {
+  "topic": "directions",
+  "vi": "Xa lắm, anh nên đi xe.",
+  "en": "It's far, you should take a ride."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi bộ có xa không?",
+  "en": "Is it far to walk?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi bộ được không?",
+  "en": "Can I walk there?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi xe máy mất bao lâu?",
+  "en": "How long by motorbike?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi taxi mất bao lâu?",
+  "en": "How long by taxi?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi bộ mất bao lâu?",
+  "en": "How long on foot?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đi có xa không?",
+  "en": "Is it far from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó cách đây bao xa?",
+  "en": "How far is it from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào nhanh nhất?",
+  "en": "What's the fastest route?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Có đường nào gần hơn không?",
+  "en": "Is there a shorter way?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đường nào ít kẹt xe hơn?",
+  "en": "Which road has less traffic?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Giờ này đường có kẹt xe không?",
+  "en": "Is the traffic bad now?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đường này đang sửa, đi đường khác.",
+  "en": "This road is under repair, take another."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đường này cấm xe máy.",
+  "en": "Motorbikes aren't allowed on this road."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đường này là đường một chiều.",
+  "en": "This is a one-way street."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đường này hay bị ngập.",
+  "en": "This street often floods."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đường hẻm này đi tắt được.",
+  "en": "You can take a shortcut through this alley."
+ },
+ {
+  "topic": "directions",
+  "vi": "Anh đi theo tôi, tôi dẫn đường.",
+  "en": "Follow me, I'll show you the way."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi dẫn anh đi một đoạn.",
+  "en": "I'll walk you part of the way."
+ },
+ {
+  "topic": "directions",
+  "vi": "Chị cứ hỏi người ở đó nhé.",
+  "en": "Just ask someone over there."
+ },
+ {
+  "topic": "directions",
+  "vi": "Anh có thể viết địa chỉ ra giúp tôi không?",
+  "en": "Can you write the address down?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Cho tôi xem địa chỉ trên điện thoại.",
+  "en": "Let me show you the address on my phone."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi có bản đồ trên điện thoại.",
+  "en": "I have a map on my phone."
+ },
+ {
+  "topic": "directions",
+  "vi": "Điện thoại tôi hết pin rồi.",
+  "en": "My phone has run out of battery."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi không có mạng.",
+  "en": "I don't have a signal."
+ },
+ {
+  "topic": "directions",
+  "vi": "Anh có thể mở bản đồ giúp tôi không?",
+  "en": "Can you open the map for me?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Bản đồ chỉ đi hướng này.",
+  "en": "The map points this way."
+ },
+ {
+  "topic": "directions",
+  "vi": "Hướng bắc ở đâu?",
+  "en": "Which way is north?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi về hướng đông.",
+  "en": "Head east."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi về hướng tây.",
+  "en": "Head west."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi về hướng nam.",
+  "en": "Head south."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi về hướng bắc.",
+  "en": "Head north."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi qua hai cái đèn đỏ.",
+  "en": "Go through two traffic lights."
+ },
+ {
+  "topic": "directions",
+  "vi": "Qua khỏi ngã tư thứ hai thì rẽ trái.",
+  "en": "After the second intersection, turn left."
+ },
+ {
+  "topic": "directions",
+  "vi": "Anh sẽ thấy một cái cổng lớn.",
+  "en": "You'll see a big gate."
+ },
+ {
+  "topic": "directions",
+  "vi": "Anh sẽ thấy cây xăng bên tay phải.",
+  "en": "You'll see a gas station on your right."
+ },
+ {
+  "topic": "directions",
+  "vi": "Anh sẽ thấy một tiệm bánh mì.",
+  "en": "You'll see a bread shop."
+ },
+ {
+  "topic": "directions",
+  "vi": "Cứ đi theo biển chỉ đường.",
+  "en": "Just follow the signs."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tìm tòa nhà màu vàng.",
+  "en": "Look for the yellow building."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tìm cái bảng hiệu màu đỏ.",
+  "en": "Look for the red sign."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đến khu phố cổ.",
+  "en": "I want to go to the old quarter."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi dạo quanh hồ.",
+  "en": "I'd like to walk around the lake."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đến chợ đêm.",
+  "en": "I want to go to the night market."
+ },
+ {
+  "topic": "directions",
+  "vi": "Chợ đêm mở cửa mấy giờ?",
+  "en": "When does the night market open?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Quanh đây có gì để tham quan không?",
+  "en": "Is there anything to see around here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Quanh đây có quán ăn nào ngon không?",
+  "en": "Is there a good restaurant nearby?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Quanh đây có chỗ đổi tiền không?",
+  "en": "Is there a money exchange nearby?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Quanh đây có tiệm thuốc không?",
+  "en": "Is there a pharmacy nearby?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Gần đây có cây ATM nào không?",
+  "en": "Is there an ATM nearby?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Gần đây có nhà vệ sinh công cộng không?",
+  "en": "Is there a public restroom nearby?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Gần đây có trạm xăng không?",
+  "en": "Is there a gas station nearby?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Gần đây có tiệm sửa xe không?",
+  "en": "Is there a repair shop nearby?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Gần đây có siêu thị không?",
+  "en": "Is there a supermarket nearby?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Gần đây có chỗ đậu xe không?",
+  "en": "Is there a parking spot nearby?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Gần đây có tiệm cà phê nào có wifi không?",
+  "en": "Is there a cafe with wifi nearby?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Gần đây có khách sạn nào không?",
+  "en": "Is there a hotel nearby?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Gian hàng của tôi ở ngay lối vào.",
+  "en": "My stall is right at the entrance."
+ },
+ {
+  "topic": "directions",
+  "vi": "Gian hàng của tôi ở dãy thứ ba.",
+  "en": "My stall is on the third row."
+ },
+ {
+  "topic": "directions",
+  "vi": "Gian hàng của tôi nằm cạnh cổng chợ.",
+  "en": "My stall is next to the market gate."
+ },
+ {
+  "topic": "directions",
+  "vi": "Gian hàng của tôi ở trong cùng.",
+  "en": "My stall is at the very back."
+ },
+ {
+  "topic": "directions",
+  "vi": "Cửa chính của chợ ở đằng kia.",
+  "en": "The main entrance to the market is over there."
+ },
+ {
+  "topic": "directions",
+  "vi": "Cổng sau chợ ở bên trái.",
+  "en": "The back gate of the market is on the left."
+ },
+ {
+  "topic": "directions",
+  "vi": "Khu bán đồ lưu niệm ở đâu?",
+  "en": "Where is the souvenir section?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Khu bán đồ ăn ở đâu?",
+  "en": "Where is the food section?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Khu bán rau ở dãy nào?",
+  "en": "Which row sells vegetables?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Khu bán vải ở lầu hai.",
+  "en": "The fabric section is upstairs."
+ },
+ {
+  "topic": "directions",
+  "vi": "Lối ra ở đâu?",
+  "en": "Where is the exit?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Lối vào ở đâu?",
+  "en": "Where is the entrance?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Thang máy ở đâu?",
+  "en": "Where is the elevator?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Cầu thang ở đâu?",
+  "en": "Where are the stairs?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi lên lầu hai.",
+  "en": "Go up to the second floor."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi xuống tầng trệt.",
+  "en": "Go down to the ground floor."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang đứng ở đây.",
+  "en": "I'm standing here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đợi anh ở trước cổng.",
+  "en": "I'll wait for you in front of the gate."
+ },
+ {
+  "topic": "directions",
+  "vi": "Hẹn gặp ở cổng chợ nhé.",
+  "en": "Let's meet at the market gate."
+ },
+ {
+  "topic": "directions",
+  "vi": "Anh đứng yên, tôi tới đón.",
+  "en": "Stay where you are, I'll come get you."
+ },
+ {
+  "topic": "directions",
+  "vi": "Anh thấy gì xung quanh?",
+  "en": "What do you see around you?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Xung quanh anh có gì nổi bật?",
+  "en": "What landmarks are around you?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi thấy một ngôi chùa lớn.",
+  "en": "I see a large temple."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi thấy một cái cầu.",
+  "en": "I can see a bridge."
+ },
+ {
+  "topic": "directions",
+  "vi": "Chợ Bến Thành ở đâu?",
+  "en": "Where is Ben Thanh Market?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Chợ Bến Thành đi hướng nào?",
+  "en": "Which way to Ben Thanh Market?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Hồ Hoàn Kiếm đi hướng nào?",
+  "en": "Which way to Hoan Kiem Lake?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Hồ Gươm cách đây bao xa?",
+  "en": "How far is Hoan Kiem Lake?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Phố cổ Hà Nội đi đường nào?",
+  "en": "How do I get to Hanoi's Old Quarter?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Nhà thờ Đức Bà ở đâu?",
+  "en": "Where is Notre-Dame Cathedral?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Dinh Độc Lập đi như thế nào?",
+  "en": "How do I get to Independence Palace?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Văn Miếu ở đâu?",
+  "en": "Where is the Temple of Literature?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Bến Nhà Rồng ở đâu?",
+  "en": "Where is Nha Rong Wharf?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Phố đi bộ Nguyễn Huệ ở đâu?",
+  "en": "Where is Nguyen Hue walking street?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi bộ ra bờ sông được không?",
+  "en": "Can I walk to the river?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đường ra bãi biển đi lối nào?",
+  "en": "Which way is the beach?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Bãi biển cách đây bao xa?",
+  "en": "How far is the beach?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đường lên núi đi lối nào?",
+  "en": "Which way is the trail up the mountain?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Chùa này mở cửa mấy giờ?",
+  "en": "When does this temple open?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Vào chùa phải bỏ giày.",
+  "en": "You must take off your shoes at the temple."
+ },
+ {
+  "topic": "directions",
+  "vi": "Chụp ảnh ở đây được không?",
+  "en": "Can I take photos here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Chỗ này có phải vào cửa không?",
+  "en": "Do I need a ticket to enter here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Vé vào cửa mua ở đâu?",
+  "en": "Where do I buy entrance tickets?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Chợ này mở cửa đến mấy giờ?",
+  "en": "Until what time is this market open?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Chợ này họp từ mấy giờ?",
+  "en": "From what time does this market run?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Cho tôi hỏi đường đến chợ.",
+  "en": "Can you tell me the way to the market?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Cảm ơn anh đã chỉ đường.",
+  "en": "Thanks for showing me the way."
+ },
+ {
+  "topic": "directions",
+  "vi": "Cảm ơn chị, tôi biết đường rồi.",
+  "en": "Thanks, ma'am, I know the way now."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi không hiểu, anh nói chậm lại được không?",
+  "en": "I don't understand, can you speak slowly?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Anh nói lại lần nữa được không?",
+  "en": "Can you say that again?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Anh chỉ tay giúp tôi.",
+  "en": "Please point it out for me."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi không biết đường ở đây.",
+  "en": "I don't know the roads here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi không rành đường quanh đây.",
+  "en": "I'm not familiar with this area."
+ },
+ {
+  "topic": "directions",
+  "vi": "Xin lỗi, tôi cũng không ở đây.",
+  "en": "Sorry, I'm not from around here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi không rõ, anh hỏi người khác nhé.",
+  "en": "I'm not sure, please ask someone else."
+ },
+ {
+  "topic": "directions",
+  "vi": "Hỏi chú bảo vệ kia đi.",
+  "en": "Ask that security guard."
+ },
+ {
+  "topic": "directions",
+  "vi": "Anh hỏi chú xe ôm kia đi.",
+  "en": "Ask that motorbike taxi driver."
+ },
+ {
+  "topic": "directions",
+  "vi": "Hỏi công an ở ngã tư cũng được.",
+  "en": "You can also ask the police at the intersection."
+ },
+ {
+  "topic": "directions",
+  "vi": "Có đi bộ qua đó được không?",
+  "en": "Can I walk across there?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Có cầu vượt cho người đi bộ không?",
+  "en": "Is there a pedestrian overpass?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đường này có vỉa hè không?",
+  "en": "Does this road have a sidewalk?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Chỗ này nguy hiểm, đừng đi.",
+  "en": "It's dangerous here, don't go."
+ },
+ {
+  "topic": "directions",
+  "vi": "Ban đêm khu đó không an toàn.",
+  "en": "That area isn't safe at night."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đường tối quá, đi cẩn thận nhé.",
+  "en": "It's dark, so be careful."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi cẩn thận nhé.",
+  "en": "Take care on the road."
+ },
+ {
+  "topic": "directions",
+  "vi": "Chúc anh đi bình an.",
+  "en": "Safe travels."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đường này vòng lại chỗ cũ.",
+  "en": "This road loops back to where you started."
+ },
+ {
+  "topic": "directions",
+  "vi": "Anh đã đi qua đó rồi.",
+  "en": "You've already passed it."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó vừa nằm sau lưng anh.",
+  "en": "It's just behind you now."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đến nơi rồi.",
+  "en": "I've arrived."
+ },
+ {
+  "topic": "directions",
+  "vi": "Chúng ta đến nơi rồi.",
+  "en": "We have arrived."
+ },
+ {
+  "topic": "directions",
+  "vi": "Gần tới rồi.",
+  "en": "Almost there."
+ },
+ {
+  "topic": "directions",
+  "vi": "Còn bao xa nữa?",
+  "en": "How much farther?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Còn khoảng năm phút nữa.",
+  "en": "About five more minutes."
+ },
+ {
+  "topic": "directions",
+  "vi": "Dừng ở đây được rồi.",
+  "en": "You can stop here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Cho tôi xuống ở đây.",
+  "en": "Let me off here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn xuống ở đằng trước.",
+  "en": "I'd like to get off up ahead."
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến chợ Bến Thành.",
+  "en": "Please show me the way to the Ben Thanh market."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến chợ Bến Thành bao xa?",
+  "en": "How far is the Ben Thanh market from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến chợ Bến Thành mất bao lâu?",
+  "en": "How long to get to the Ben Thanh market?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm chợ Bến Thành.",
+  "en": "I'm looking for the Ben Thanh market."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến chợ Bến Thành?",
+  "en": "Which way to the Ben Thanh market?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến chợ Bến Thành.",
+  "en": "I want to go to the Ben Thanh market."
+ },
+ {
+  "topic": "directions",
+  "vi": "Bến xe ở đâu?",
+  "en": "Where is the bus station?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến bến xe.",
+  "en": "Please show me the way to the bus station."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến bến xe bao xa?",
+  "en": "How far is the bus station from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến bến xe mất bao lâu?",
+  "en": "How long to get to the bus station?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm bến xe.",
+  "en": "I'm looking for the bus station."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến bến xe?",
+  "en": "Which way to the bus station?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến bến xe.",
+  "en": "I want to go to the bus station."
+ },
+ {
+  "topic": "directions",
+  "vi": "Ga tàu ở đâu?",
+  "en": "Where is the train station?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến ga tàu.",
+  "en": "Please show me the way to the train station."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến ga tàu bao xa?",
+  "en": "How far is the train station from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến ga tàu mất bao lâu?",
+  "en": "How long to get to the train station?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm ga tàu.",
+  "en": "I'm looking for the train station."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến ga tàu?",
+  "en": "Which way to the train station?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến ga tàu.",
+  "en": "I want to go to the train station."
+ },
+ {
+  "topic": "directions",
+  "vi": "Sân bay ở đâu?",
+  "en": "Where is the airport?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến sân bay.",
+  "en": "Please show me the way to the airport."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến sân bay bao xa?",
+  "en": "How far is the airport from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến sân bay mất bao lâu?",
+  "en": "How long to get to the airport?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm sân bay.",
+  "en": "I'm looking for the airport."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến sân bay?",
+  "en": "Which way to the airport?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến sân bay.",
+  "en": "I want to go to the airport."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nhà vệ sinh ở đâu?",
+  "en": "Where is the restroom?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến nhà vệ sinh.",
+  "en": "Please show me the way to the restroom."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến nhà vệ sinh bao xa?",
+  "en": "How far is the restroom from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến nhà vệ sinh mất bao lâu?",
+  "en": "How long to get to the restroom?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm nhà vệ sinh.",
+  "en": "I'm looking for the restroom."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến nhà vệ sinh?",
+  "en": "Which way to the restroom?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến nhà vệ sinh.",
+  "en": "I want to go to the restroom."
+ },
+ {
+  "topic": "directions",
+  "vi": "Ngân hàng ở đâu?",
+  "en": "Where is the bank?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến ngân hàng.",
+  "en": "Please show me the way to the bank."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến ngân hàng bao xa?",
+  "en": "How far is the bank from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến ngân hàng mất bao lâu?",
+  "en": "How long to get to the bank?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm ngân hàng.",
+  "en": "I'm looking for the bank."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến ngân hàng?",
+  "en": "Which way to the bank?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến ngân hàng.",
+  "en": "I want to go to the bank."
+ },
+ {
+  "topic": "directions",
+  "vi": "Hiệu thuốc ở đâu?",
+  "en": "Where is the pharmacy?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến hiệu thuốc.",
+  "en": "Please show me the way to the pharmacy."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến hiệu thuốc bao xa?",
+  "en": "How far is the pharmacy from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến hiệu thuốc mất bao lâu?",
+  "en": "How long to get to the pharmacy?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm hiệu thuốc.",
+  "en": "I'm looking for the pharmacy."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến hiệu thuốc?",
+  "en": "Which way to the pharmacy?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến hiệu thuốc.",
+  "en": "I want to go to the pharmacy."
+ },
+ {
+  "topic": "directions",
+  "vi": "Bệnh viện ở đâu?",
+  "en": "Where is the hospital?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến bệnh viện.",
+  "en": "Please show me the way to the hospital."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến bệnh viện bao xa?",
+  "en": "How far is the hospital from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến bệnh viện mất bao lâu?",
+  "en": "How long to get to the hospital?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm bệnh viện.",
+  "en": "I'm looking for the hospital."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến bệnh viện?",
+  "en": "Which way to the hospital?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến bệnh viện.",
+  "en": "I want to go to the hospital."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đồn công an ở đâu?",
+  "en": "Where is the police station?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến đồn công an.",
+  "en": "Please show me the way to the police station."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến đồn công an bao xa?",
+  "en": "How far is the police station from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến đồn công an mất bao lâu?",
+  "en": "How long to get to the police station?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm đồn công an.",
+  "en": "I'm looking for the police station."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến đồn công an?",
+  "en": "Which way to the police station?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến đồn công an.",
+  "en": "I want to go to the police station."
+ },
+ {
+  "topic": "directions",
+  "vi": "Bưu điện ở đâu?",
+  "en": "Where is the post office?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến bưu điện.",
+  "en": "Please show me the way to the post office."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến bưu điện bao xa?",
+  "en": "How far is the post office from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến bưu điện mất bao lâu?",
+  "en": "How long to get to the post office?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm bưu điện.",
+  "en": "I'm looking for the post office."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến bưu điện?",
+  "en": "Which way to the post office?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến bưu điện.",
+  "en": "I want to go to the post office."
+ },
+ {
+  "topic": "directions",
+  "vi": "Siêu thị ở đâu?",
+  "en": "Where is the supermarket?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến siêu thị.",
+  "en": "Please show me the way to the supermarket."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến siêu thị bao xa?",
+  "en": "How far is the supermarket from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến siêu thị mất bao lâu?",
+  "en": "How long to get to the supermarket?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm siêu thị.",
+  "en": "I'm looking for the supermarket."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến siêu thị?",
+  "en": "Which way to the supermarket?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến siêu thị.",
+  "en": "I want to go to the supermarket."
+ },
+ {
+  "topic": "directions",
+  "vi": "Khách sạn ở đâu?",
+  "en": "Where is the hotel?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến khách sạn.",
+  "en": "Please show me the way to the hotel."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến khách sạn bao xa?",
+  "en": "How far is the hotel from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến khách sạn mất bao lâu?",
+  "en": "How long to get to the hotel?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm khách sạn.",
+  "en": "I'm looking for the hotel."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến khách sạn?",
+  "en": "Which way to the hotel?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến khách sạn.",
+  "en": "I want to go to the hotel."
+ },
+ {
+  "topic": "directions",
+  "vi": "Bãi đậu xe ở đâu?",
+  "en": "Where is the parking lot?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến bãi đậu xe.",
+  "en": "Please show me the way to the parking lot."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến bãi đậu xe bao xa?",
+  "en": "How far is the parking lot from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến bãi đậu xe mất bao lâu?",
+  "en": "How long to get to the parking lot?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm bãi đậu xe.",
+  "en": "I'm looking for the parking lot."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến bãi đậu xe?",
+  "en": "Which way to the parking lot?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến bãi đậu xe.",
+  "en": "I want to go to the parking lot."
+ },
+ {
+  "topic": "directions",
+  "vi": "Trạm xe buýt ở đâu?",
+  "en": "Where is the bus stop?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến trạm xe buýt.",
+  "en": "Please show me the way to the bus stop."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến trạm xe buýt bao xa?",
+  "en": "How far is the bus stop from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến trạm xe buýt mất bao lâu?",
+  "en": "How long to get to the bus stop?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm trạm xe buýt.",
+  "en": "I'm looking for the bus stop."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến trạm xe buýt?",
+  "en": "Which way to the bus stop?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến trạm xe buýt.",
+  "en": "I want to go to the bus stop."
+ },
+ {
+  "topic": "directions",
+  "vi": "Hồ Hoàn Kiếm ở đâu?",
+  "en": "Where is Hoan Kiem Lake?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến hồ Hoàn Kiếm.",
+  "en": "Please show me the way to Hoan Kiem Lake."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến hồ Hoàn Kiếm bao xa?",
+  "en": "How far is Hoan Kiem Lake from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến hồ Hoàn Kiếm mất bao lâu?",
+  "en": "How long to get to Hoan Kiem Lake?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm hồ Hoàn Kiếm.",
+  "en": "I'm looking for Hoan Kiem Lake."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến hồ Hoàn Kiếm?",
+  "en": "Which way to Hoan Kiem Lake?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến hồ Hoàn Kiếm.",
+  "en": "I want to go to Hoan Kiem Lake."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nhà thờ ở đâu?",
+  "en": "Where is the church?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến nhà thờ.",
+  "en": "Please show me the way to the church."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến nhà thờ bao xa?",
+  "en": "How far is the church from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến nhà thờ mất bao lâu?",
+  "en": "How long to get to the church?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm nhà thờ.",
+  "en": "I'm looking for the church."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến nhà thờ?",
+  "en": "Which way to the church?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến nhà thờ.",
+  "en": "I want to go to the church."
+ },
+ {
+  "topic": "directions",
+  "vi": "Ngôi chùa ở đâu?",
+  "en": "Where is the temple?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến ngôi chùa.",
+  "en": "Please show me the way to the temple."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến ngôi chùa bao xa?",
+  "en": "How far is the temple from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến ngôi chùa mất bao lâu?",
+  "en": "How long to get to the temple?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm ngôi chùa.",
+  "en": "I'm looking for the temple."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến ngôi chùa?",
+  "en": "Which way to the temple?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến ngôi chùa.",
+  "en": "I want to go to the temple."
+ },
+ {
+  "topic": "directions",
+  "vi": "Bảo tàng ở đâu?",
+  "en": "Where is the museum?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến bảo tàng.",
+  "en": "Please show me the way to the museum."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến bảo tàng bao xa?",
+  "en": "How far is the museum from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến bảo tàng mất bao lâu?",
+  "en": "How long to get to the museum?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm bảo tàng.",
+  "en": "I'm looking for the museum."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến bảo tàng?",
+  "en": "Which way to the museum?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến bảo tàng.",
+  "en": "I want to go to the museum."
+ },
+ {
+  "topic": "directions",
+  "vi": "Công viên ở đâu?",
+  "en": "Where is the park?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến công viên.",
+  "en": "Please show me the way to the park."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến công viên bao xa?",
+  "en": "How far is the park from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến công viên mất bao lâu?",
+  "en": "How long to get to the park?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm công viên.",
+  "en": "I'm looking for the park."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến công viên?",
+  "en": "Which way to the park?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến công viên.",
+  "en": "I want to go to the park."
+ },
+ {
+  "topic": "directions",
+  "vi": "Quán cà phê ở đâu?",
+  "en": "Where is the coffee shop?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến quán cà phê.",
+  "en": "Please show me the way to the coffee shop."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến quán cà phê bao xa?",
+  "en": "How far is the coffee shop from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến quán cà phê mất bao lâu?",
+  "en": "How long to get to the coffee shop?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm quán cà phê.",
+  "en": "I'm looking for the coffee shop."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến quán cà phê?",
+  "en": "Which way to the coffee shop?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến quán cà phê.",
+  "en": "I want to go to the coffee shop."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nhà hàng ở đâu?",
+  "en": "Where is the restaurant?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến nhà hàng.",
+  "en": "Please show me the way to the restaurant."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến nhà hàng bao xa?",
+  "en": "How far is the restaurant from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến nhà hàng mất bao lâu?",
+  "en": "How long to get to the restaurant?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm nhà hàng.",
+  "en": "I'm looking for the restaurant."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến nhà hàng?",
+  "en": "Which way to the restaurant?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến nhà hàng.",
+  "en": "I want to go to the restaurant."
+ },
+ {
+  "topic": "directions",
+  "vi": "Cây ATM ở đâu?",
+  "en": "Where is the ATM?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến cây ATM.",
+  "en": "Please show me the way to the ATM."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến cây ATM bao xa?",
+  "en": "How far is the ATM from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến cây ATM mất bao lâu?",
+  "en": "How long to get to the ATM?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm cây ATM.",
+  "en": "I'm looking for the ATM."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến cây ATM?",
+  "en": "Which way to the ATM?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến cây ATM.",
+  "en": "I want to go to the ATM."
+ },
+ {
+  "topic": "directions",
+  "vi": "Trạm xăng ở đâu?",
+  "en": "Where is the gas station?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến trạm xăng.",
+  "en": "Please show me the way to the gas station."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến trạm xăng bao xa?",
+  "en": "How far is the gas station from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến trạm xăng mất bao lâu?",
+  "en": "How long to get to the gas station?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm trạm xăng.",
+  "en": "I'm looking for the gas station."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến trạm xăng?",
+  "en": "Which way to the gas station?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến trạm xăng.",
+  "en": "I want to go to the gas station."
+ },
+ {
+  "topic": "directions",
+  "vi": "Cửa hàng tiện lợi ở đâu?",
+  "en": "Where is the convenience store?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến cửa hàng tiện lợi.",
+  "en": "Please show me the way to the convenience store."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến cửa hàng tiện lợi bao xa?",
+  "en": "How far is the convenience store from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến cửa hàng tiện lợi mất bao lâu?",
+  "en": "How long to get to the convenience store?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm cửa hàng tiện lợi.",
+  "en": "I'm looking for the convenience store."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến cửa hàng tiện lợi?",
+  "en": "Which way to the convenience store?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến cửa hàng tiện lợi.",
+  "en": "I want to go to the convenience store."
+ },
+ {
+  "topic": "directions",
+  "vi": "Trung tâm thành phố ở đâu?",
+  "en": "Where is the city center?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến trung tâm thành phố.",
+  "en": "Please show me the way to the city center."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến trung tâm thành phố bao xa?",
+  "en": "How far is the city center from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến trung tâm thành phố mất bao lâu?",
+  "en": "How long to get to the city center?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm trung tâm thành phố.",
+  "en": "I'm looking for the city center."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến trung tâm thành phố?",
+  "en": "Which way to the city center?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến trung tâm thành phố.",
+  "en": "I want to go to the city center."
+ },
+ {
+  "topic": "directions",
+  "vi": "Phố cổ ở đâu?",
+  "en": "Where is the old quarter?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến phố cổ.",
+  "en": "Please show me the way to the old quarter."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến phố cổ bao xa?",
+  "en": "How far is the old quarter from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến phố cổ mất bao lâu?",
+  "en": "How long to get to the old quarter?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm phố cổ.",
+  "en": "I'm looking for the old quarter."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến phố cổ?",
+  "en": "Which way to the old quarter?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến phố cổ.",
+  "en": "I want to go to the old quarter."
+ },
+ {
+  "topic": "directions",
+  "vi": "Bến tàu ở đâu?",
+  "en": "Where is the ferry pier?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến bến tàu.",
+  "en": "Please show me the way to the ferry pier."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến bến tàu bao xa?",
+  "en": "How far is the ferry pier from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến bến tàu mất bao lâu?",
+  "en": "How long to get to the ferry pier?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm bến tàu.",
+  "en": "I'm looking for the ferry pier."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến bến tàu?",
+  "en": "Which way to the ferry pier?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến bến tàu.",
+  "en": "I want to go to the ferry pier."
+ },
+ {
+  "topic": "directions",
+  "vi": "Quảng trường ở đâu?",
+  "en": "Where is the square?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến quảng trường.",
+  "en": "Please show me the way to the square."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến quảng trường bao xa?",
+  "en": "How far is the square from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến quảng trường mất bao lâu?",
+  "en": "How long to get to the square?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm quảng trường.",
+  "en": "I'm looking for the square."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến quảng trường?",
+  "en": "Which way to the square?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến quảng trường.",
+  "en": "I want to go to the square."
+ },
+ {
+  "topic": "directions",
+  "vi": "Khu chợ đêm ở đâu?",
+  "en": "Where is the night market?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến khu chợ đêm.",
+  "en": "Please show me the way to the night market."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến khu chợ đêm bao xa?",
+  "en": "How far is the night market from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến khu chợ đêm mất bao lâu?",
+  "en": "How long to get to the night market?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm khu chợ đêm.",
+  "en": "I'm looking for the night market."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến khu chợ đêm?",
+  "en": "Which way to the night market?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến khu chợ đêm.",
+  "en": "I want to go to the night market."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tiệm cắt tóc ở đâu?",
+  "en": "Where is the barber shop?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến tiệm cắt tóc.",
+  "en": "Please show me the way to the barber shop."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến tiệm cắt tóc bao xa?",
+  "en": "How far is the barber shop from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến tiệm cắt tóc mất bao lâu?",
+  "en": "How long to get to the barber shop?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm tiệm cắt tóc.",
+  "en": "I'm looking for the barber shop."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến tiệm cắt tóc?",
+  "en": "Which way to the barber shop?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến tiệm cắt tóc.",
+  "en": "I want to go to the barber shop."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tiệm bánh mì ở đâu?",
+  "en": "Where is the bakery?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến tiệm bánh mì.",
+  "en": "Please show me the way to the bakery."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến tiệm bánh mì bao xa?",
+  "en": "How far is the bakery from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến tiệm bánh mì mất bao lâu?",
+  "en": "How long to get to the bakery?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm tiệm bánh mì.",
+  "en": "I'm looking for the bakery."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến tiệm bánh mì?",
+  "en": "Which way to the bakery?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến tiệm bánh mì.",
+  "en": "I want to go to the bakery."
+ },
+ {
+  "topic": "directions",
+  "vi": "Chợ trái cây ở đâu?",
+  "en": "Where is the fruit market?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến chợ trái cây.",
+  "en": "Please show me the way to the fruit market."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến chợ trái cây bao xa?",
+  "en": "How far is the fruit market from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến chợ trái cây mất bao lâu?",
+  "en": "How long to get to the fruit market?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm chợ trái cây.",
+  "en": "I'm looking for the fruit market."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến chợ trái cây?",
+  "en": "Which way to the fruit market?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến chợ trái cây.",
+  "en": "I want to go to the fruit market."
+ },
+ {
+  "topic": "directions",
+  "vi": "Tòa nhà này ở đâu?",
+  "en": "Where is this building?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến tòa nhà này.",
+  "en": "Please show me the way to this building."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến tòa nhà này bao xa?",
+  "en": "How far is this building from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến tòa nhà này mất bao lâu?",
+  "en": "How long to get to this building?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm tòa nhà này.",
+  "en": "I'm looking for this building."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến tòa nhà này?",
+  "en": "Which way to this building?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến tòa nhà này.",
+  "en": "I want to go to this building."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nhà tôi ở đâu?",
+  "en": "Where is my house?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Làm ơn chỉ đường đến nhà tôi.",
+  "en": "Please show me the way to my house."
+ },
+ {
+  "topic": "directions",
+  "vi": "Từ đây đến nhà tôi bao xa?",
+  "en": "How far is my house from here?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đến nhà tôi mất bao lâu?",
+  "en": "How long to get to my house?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi đang tìm nhà tôi.",
+  "en": "I'm looking for my house."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi đường nào đến nhà tôi?",
+  "en": "Which way to my house?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Tôi muốn đi đến nhà tôi.",
+  "en": "I want to go to my house."
+ },
+ {
+  "topic": "directions",
+  "vi": "Anh đang tìm chỗ nào vậy?",
+  "en": "Which place are you looking for, sir?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Anh bị lạc đường à?",
+  "en": "Are you lost, sir?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Anh đi bộ hay đi xe?",
+  "en": "Are you walking or riding, sir?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Chị đang tìm chỗ nào vậy?",
+  "en": "Which place are you looking for, ma'am?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Chị bị lạc đường à?",
+  "en": "Are you lost, ma'am?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Chị đi bộ hay đi xe?",
+  "en": "Are you walking or riding, ma'am?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Em đang tìm chỗ nào vậy?",
+  "en": "Which place are you looking for?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Em bị lạc đường à?",
+  "en": "Are you lost?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Em đi bộ hay đi xe?",
+  "en": "Are you walking or riding?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Bạn đang tìm chỗ nào vậy?",
+  "en": "Which place are you looking for, my friend?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Bạn bị lạc đường à?",
+  "en": "Are you lost, my friend?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Bạn đi bộ hay đi xe?",
+  "en": "Are you walking or riding, my friend?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Cô đang tìm chỗ nào vậy?",
+  "en": "Which place are you looking for, miss?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Cô bị lạc đường à?",
+  "en": "Are you lost, miss?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Cô đi bộ hay đi xe?",
+  "en": "Are you walking or riding, miss?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Chú đang tìm chỗ nào vậy?",
+  "en": "Which place are you looking for, sir?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Chú bị lạc đường à?",
+  "en": "Are you lost, sir?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Chú đi bộ hay đi xe?",
+  "en": "Are you walking or riding, sir?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Bác đang tìm chỗ nào vậy?",
+  "en": "Which place are you looking for, sir?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Bác bị lạc đường à?",
+  "en": "Are you lost, sir?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Bác đi bộ hay đi xe?",
+  "en": "Are you walking or riding, sir?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Ông đang tìm chỗ nào vậy?",
+  "en": "Which place are you looking for, sir?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Ông bị lạc đường à?",
+  "en": "Are you lost, sir?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Ông đi bộ hay đi xe?",
+  "en": "Are you walking or riding, sir?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Bà đang tìm chỗ nào vậy?",
+  "en": "Which place are you looking for, ma'am?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Bà bị lạc đường à?",
+  "en": "Are you lost, ma'am?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Bà đi bộ hay đi xe?",
+  "en": "Are you walking or riding, ma'am?"
+ },
+ {
+  "topic": "directions",
+  "vi": "Rẽ trái ở ngã tư thứ hai.",
+  "en": "Turn left at the second intersection."
+ },
+ {
+  "topic": "directions",
+  "vi": "Rẽ phải ở ngã tư thứ hai.",
+  "en": "Turn right at the second intersection."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi qua con hẻm thứ hai.",
+  "en": "Pass the second alley."
+ },
+ {
+  "topic": "directions",
+  "vi": "Rẽ ở đèn đỏ thứ hai.",
+  "en": "Turn at the second traffic light."
+ },
+ {
+  "topic": "directions",
+  "vi": "Rẽ trái ở ngã tư thứ ba.",
+  "en": "Turn left at the third intersection."
+ },
+ {
+  "topic": "directions",
+  "vi": "Rẽ phải ở ngã tư thứ ba.",
+  "en": "Turn right at the third intersection."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi qua con hẻm thứ ba.",
+  "en": "Pass the third alley."
+ },
+ {
+  "topic": "directions",
+  "vi": "Rẽ ở đèn đỏ thứ ba.",
+  "en": "Turn at the third traffic light."
+ },
+ {
+  "topic": "directions",
+  "vi": "Rẽ trái ở ngã tư thứ bốn.",
+  "en": "Turn left at the fourth intersection."
+ },
+ {
+  "topic": "directions",
+  "vi": "Rẽ phải ở ngã tư thứ bốn.",
+  "en": "Turn right at the fourth intersection."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi qua con hẻm thứ bốn.",
+  "en": "Pass the fourth alley."
+ },
+ {
+  "topic": "directions",
+  "vi": "Rẽ ở đèn đỏ thứ bốn.",
+  "en": "Turn at the fourth traffic light."
+ },
+ {
+  "topic": "directions",
+  "vi": "Rẽ trái ở ngã tư thứ năm.",
+  "en": "Turn left at the fifth intersection."
+ },
+ {
+  "topic": "directions",
+  "vi": "Rẽ phải ở ngã tư thứ năm.",
+  "en": "Turn right at the fifth intersection."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi qua con hẻm thứ năm.",
+  "en": "Pass the fifth alley."
+ },
+ {
+  "topic": "directions",
+  "vi": "Rẽ ở đèn đỏ thứ năm.",
+  "en": "Turn at the fifth traffic light."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi thẳng khoảng năm mươi mét.",
+  "en": "Go straight for about 50 meters."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó cách đây năm mươi mét.",
+  "en": "It's 50 meters from here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi thẳng khoảng một trăm mét.",
+  "en": "Go straight for about 100 meters."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó cách đây một trăm mét.",
+  "en": "It's 100 meters from here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi thẳng khoảng một trăm năm mươi mét.",
+  "en": "Go straight for about 150 meters."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó cách đây một trăm năm mươi mét.",
+  "en": "It's 150 meters from here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi thẳng khoảng hai trăm mét.",
+  "en": "Go straight for about 200 meters."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó cách đây hai trăm mét.",
+  "en": "It's 200 meters from here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi thẳng khoảng ba trăm mét.",
+  "en": "Go straight for about 300 meters."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó cách đây ba trăm mét.",
+  "en": "It's 300 meters from here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi thẳng khoảng năm trăm mét.",
+  "en": "Go straight for about 500 meters."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó cách đây năm trăm mét.",
+  "en": "It's 500 meters from here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi thẳng khoảng tám trăm mét.",
+  "en": "Go straight for about 800 meters."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó cách đây tám trăm mét.",
+  "en": "It's 800 meters from here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó cách đây một cây số.",
+  "en": "It's 1 kilometers from here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Còn khoảng một cây số nữa.",
+  "en": "About 1 more kilometers."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó cách đây hai cây số.",
+  "en": "It's 2 kilometers from here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Còn khoảng hai cây số nữa.",
+  "en": "About 2 more kilometers."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó cách đây ba cây số.",
+  "en": "It's 3 kilometers from here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Còn khoảng ba cây số nữa.",
+  "en": "About 3 more kilometers."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó cách đây bốn cây số.",
+  "en": "It's 4 kilometers from here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Còn khoảng bốn cây số nữa.",
+  "en": "About 4 more kilometers."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó cách đây năm cây số.",
+  "en": "It's 5 kilometers from here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Còn khoảng năm cây số nữa.",
+  "en": "About 5 more kilometers."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó cách đây sáu cây số.",
+  "en": "It's 6 kilometers from here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Còn khoảng sáu cây số nữa.",
+  "en": "About 6 more kilometers."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó cách đây bảy cây số.",
+  "en": "It's 7 kilometers from here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Còn khoảng bảy cây số nữa.",
+  "en": "About 7 more kilometers."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó cách đây tám cây số.",
+  "en": "It's 8 kilometers from here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Còn khoảng tám cây số nữa.",
+  "en": "About 8 more kilometers."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó cách đây chín cây số.",
+  "en": "It's 9 kilometers from here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Còn khoảng chín cây số nữa.",
+  "en": "About 9 more kilometers."
+ },
+ {
+  "topic": "directions",
+  "vi": "Nó cách đây mười cây số.",
+  "en": "It's 10 kilometers from here."
+ },
+ {
+  "topic": "directions",
+  "vi": "Còn khoảng mười cây số nữa.",
+  "en": "About 10 more kilometers."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi bộ khoảng hai phút.",
+  "en": "It's about 2 minutes on foot."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi xe khoảng hai phút.",
+  "en": "It's about 2 minutes by vehicle."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi bộ khoảng ba phút.",
+  "en": "It's about 3 minutes on foot."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi xe khoảng ba phút.",
+  "en": "It's about 3 minutes by vehicle."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi bộ khoảng năm phút.",
+  "en": "It's about 5 minutes on foot."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi xe khoảng năm phút.",
+  "en": "It's about 5 minutes by vehicle."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi bộ khoảng mười phút.",
+  "en": "It's about 10 minutes on foot."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi xe khoảng mười phút.",
+  "en": "It's about 10 minutes by vehicle."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi bộ khoảng mười lăm phút.",
+  "en": "It's about 15 minutes on foot."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi xe khoảng mười lăm phút.",
+  "en": "It's about 15 minutes by vehicle."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi bộ khoảng hai mươi phút.",
+  "en": "It's about 20 minutes on foot."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi xe khoảng hai mươi phút.",
+  "en": "It's about 20 minutes by vehicle."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi bộ khoảng ba mươi phút.",
+  "en": "It's about 30 minutes on foot."
+ },
+ {
+  "topic": "directions",
+  "vi": "Đi xe khoảng ba mươi phút.",
+  "en": "It's about 30 minutes by vehicle."
+ }
+]

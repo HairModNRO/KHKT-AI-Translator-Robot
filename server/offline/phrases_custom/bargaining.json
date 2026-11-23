@@ -1,0 +1,1777 @@
+[
+ {
+  "topic": "bargaining",
+  "vi": "Đắt quá, bớt chút đi.",
+  "en": "It's too expensive, lower it a bit."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt giá cho tôi được không?",
+  "en": "Can you lower the price for me?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt chút đi.",
+  "en": "Come down a little."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giảm giá cho tôi nhé.",
+  "en": "Give me a discount, please."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Có giảm giá không?",
+  "en": "Is there a discount?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn giảm được bao nhiêu?",
+  "en": "How much can you reduce it?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá cuối cùng là bao nhiêu?",
+  "en": "What's your final price?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá tốt nhất là bao nhiêu?",
+  "en": "What's your best price?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Cho tôi giá tốt nhất đi.",
+  "en": "Give me your best price."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này không bớt được đâu.",
+  "en": "I can't lower this price."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này là giá rẻ nhất rồi.",
+  "en": "This is already the lowest price."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi không bớt được nữa.",
+  "en": "I can't go any lower."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt thêm chút nữa đi.",
+  "en": "Come down a little more."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt thêm một chút nữa thôi.",
+  "en": "Just a little bit more."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán lỗ vốn rồi, không bớt được.",
+  "en": "I'd lose money, I can't reduce it."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi lấy giá vốn thôi.",
+  "en": "I'm only charging the cost price."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ lời chút ít thôi.",
+  "en": "I only make a small profit."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn là khách đầu tiên hôm nay, tôi bớt cho.",
+  "en": "You're my first customer today, I'll give a discount."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Mở hàng cho tôi nhé, tôi bớt cho.",
+  "en": "Be my first sale today and I'll give a discount."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Mua nhiều thì tôi bớt.",
+  "en": "If you buy more, I'll reduce it."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Nếu tôi mua hai cái thì giá bao nhiêu?",
+  "en": "If I buy two, what's the price?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Nếu mua ba cái thì giảm bao nhiêu?",
+  "en": "How much off if I buy three?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Mua cả bộ thì giá sao?",
+  "en": "What's the price for the whole set?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Mua cả hai cái giá bao nhiêu?",
+  "en": "How much for both?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi mua nhiều, giảm cho tôi nhé.",
+  "en": "I'm buying a lot, so give me a discount."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này hơi cao so với chợ khác.",
+  "en": "This price is higher than other markets."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Ở chỗ khác bán rẻ hơn.",
+  "en": "It's cheaper at other places."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Chỗ bên kia bán rẻ hơn nhiều.",
+  "en": "The place over there is much cheaper."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này tôi không mua nổi.",
+  "en": "I can't afford this price."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Vượt quá ngân sách của tôi.",
+  "en": "That's over my budget."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Ngân sách của tôi chỉ có chừng này.",
+  "en": "This is all I have in my budget."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ có chừng này thôi.",
+  "en": "This is all I have."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi không đủ tiền.",
+  "en": "I don't have enough money."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thôi, tôi không mua nữa.",
+  "en": "Never mind, I won't buy it."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Vậy thôi, tôi đi chỗ khác.",
+  "en": "Then I'll go somewhere else."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thôi để lần sau.",
+  "en": "Maybe next time."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Khoan đã, đừng đi. Tôi bớt cho.",
+  "en": "Wait, don't go. I'll lower it."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Được rồi, tôi bán cho bạn.",
+  "en": "All right, I'll sell it to you."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thôi được, tôi lấy.",
+  "en": "Okay, I'll take it."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Được, chốt giá đó.",
+  "en": "Okay, deal at that price."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Chốt nhé!",
+  "en": "Deal!"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thỏa thuận nhé.",
+  "en": "It's a deal."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Đồng ý.",
+  "en": "Agreed."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi đồng ý với giá này.",
+  "en": "I agree to this price."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi không đồng ý với giá này.",
+  "en": "I don't agree to this price."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này hợp lý, tôi lấy.",
+  "en": "This price is fair, I'll take it."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn trả giá hơi thấp.",
+  "en": "Your offer is a bit low."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn trả giá thấp quá.",
+  "en": "Your offer is too low."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thấp quá, tôi không bán được.",
+  "en": "Too low, I can't sell."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Cao quá, tôi không mua được.",
+  "en": "Too high, I can't buy."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn trả cao hơn chút nữa đi.",
+  "en": "Offer a bit higher."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thêm chút nữa đi.",
+  "en": "Add a little more."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thêm năm nghìn nữa nhé.",
+  "en": "Add five thousand more."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thêm 10k nữa là tôi bán.",
+  "en": "Add 10k more and I'll sell."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt cho tôi năm nghìn nhé.",
+  "en": "Take five thousand off for me."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt cho tôi mười nghìn nhé.",
+  "en": "Take ten thousand off for me."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt hai chục nghìn được không?",
+  "en": "Can you take twenty thousand off?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Làm tròn cho tôi nhé.",
+  "en": "Please round it off."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tính tròn trăm nghìn nhé.",
+  "en": "Let's make it a round hundred thousand."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bỏ phần lẻ đi, tính cho tôi số tròn.",
+  "en": "Drop the odd change, give me a round number."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tặng thêm cho tôi một món nhỏ nhé.",
+  "en": "Throw in a small extra for me."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Có tặng kèm gì không?",
+  "en": "Do you give anything free with it?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tặng thêm một cái nữa nhé.",
+  "en": "Add one more as a gift."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Cho thêm chút nữa đi.",
+  "en": "Give a little extra."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Cho tôi thêm một cái làm quà nhé.",
+  "en": "Give me one more as a freebie."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi là khách quen mà.",
+  "en": "But I'm a regular customer."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi mua thường xuyên mà.",
+  "en": "I buy here often."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi ở đây lâu rồi, bớt cho tôi đi.",
+  "en": "I've been here a while, give me a discount."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá người địa phương là bao nhiêu?",
+  "en": "What's the local price?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi không phải khách du lịch đâu.",
+  "en": "I'm not a tourist."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Xin đừng nói thách.",
+  "en": "Please don't overcharge."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn nói thách quá.",
+  "en": "You're asking too much."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn nói giá cao quá.",
+  "en": "Your price is too high."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi trả một nửa giá thôi.",
+  "en": "I'll pay only half price."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giảm một nửa được không?",
+  "en": "Can you take half off?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này đã là giảm rồi.",
+  "en": "This price is already discounted."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này đã rẻ lắm rồi.",
+  "en": "This price is already very cheap."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Cái này không mặc cả được.",
+  "en": "This can't be bargained."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Ở đây giá cố định, không mặc cả.",
+  "en": "Fixed prices here, no bargaining."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Ở đây có thể mặc cả không?",
+  "en": "Can I bargain here?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi có thể trả giá không?",
+  "en": "May I negotiate the price?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Trả giá được không?",
+  "en": "Can I haggle?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Mình mặc cả một chút nhé.",
+  "en": "Let's bargain a little."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn mặc cả giỏi quá!",
+  "en": "You bargain really well!"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn mặc cả cứng quá.",
+  "en": "You're a tough bargainer."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Mỗi người nhường một chút nhé.",
+  "en": "Let's each give a little."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Chia đôi chênh lệch nhé.",
+  "en": "Let's split the difference."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán một giá thôi.",
+  "en": "One price only."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Cuối ngày rồi, tôi bán rẻ cho bạn.",
+  "en": "It's the end of the day, I'll give you a cheap price."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Chợ sắp đóng cửa, bán rẻ cho bạn.",
+  "en": "The market is closing soon, cheap for you."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Hàng này đang xả kho.",
+  "en": "This is a clearance item."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Nếu bạn mua thêm cái nữa thì tôi giảm.",
+  "en": "If you buy one more, I'll discount it."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi đi cả ngày chưa mua được gì, bớt cho tôi nhé.",
+  "en": "I haven't bought anything all day, so take a little off."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán cho bạn lấy hên.",
+  "en": "I'll sell it to you for luck."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi trả bằng tiền mặt thì có giảm không?",
+  "en": "Is there a discount if I pay cash?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Trả tiền mặt thì tôi giảm cho.",
+  "en": "I'll give a discount for cash."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Trả bằng thẻ thì không giảm.",
+  "en": "No discount if you pay by card."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Lấy hết cho tôi giá bao nhiêu?",
+  "en": "What's the price if I take everything?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá sỉ là bao nhiêu?",
+  "en": "What's the wholesale price?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Được, tôi lấy hai cái với giá đó.",
+  "en": "Fine, I'll take two at that price."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá đó tôi lấy được.",
+  "en": "I can take that price."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn nói giá đi, tôi suy nghĩ.",
+  "en": "Tell me the price and I'll think about it."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn trả bao nhiêu thì được?",
+  "en": "How much are you willing to pay?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn muốn trả bao nhiêu?",
+  "en": "How much do you want to pay?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này bạn thấy sao?",
+  "en": "What do you think of this price?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn thấy giá này được không?",
+  "en": "Do you find this price acceptable?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này tôi chấp nhận được.",
+  "en": "I can accept this price."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này thì tôi chịu.",
+  "en": "I give up at that price."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này tôi chịu không nổi.",
+  "en": "I can't take that price."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi cho bạn giá hữu nghị.",
+  "en": "I'll give you a friendly price."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi cho bạn giá đặc biệt.",
+  "en": "I'll give you a special price."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi tính giá rẻ hơn cho bạn.",
+  "en": "I'll charge you a lower price."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này chỉ hôm nay thôi.",
+  "en": "This price is for today only."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Mai giá sẽ khác đấy.",
+  "en": "Tomorrow the price will be different."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Anh bớt giá chút nhé.",
+  "en": "Please lower the price a little, sir."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Chị bớt giá chút nhé.",
+  "en": "Please lower the price a little, ma'am."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Em bớt giá chút nhé.",
+  "en": "Please lower the price a little."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn bớt giá chút nhé.",
+  "en": "Please lower the price a little, my friend."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Cô bớt giá chút nhé.",
+  "en": "Please lower the price a little, miss."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Chú bớt giá chút nhé.",
+  "en": "Please lower the price a little, sir."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bác bớt giá chút nhé.",
+  "en": "Please lower the price a little, sir."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Ông bớt giá chút nhé.",
+  "en": "Please lower the price a little, sir."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bà bớt giá chút nhé.",
+  "en": "Please lower the price a little, ma'am."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Anh giảm giá cho tôi được không?",
+  "en": "Can you give me a discount, sir?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Chị giảm giá cho tôi được không?",
+  "en": "Can you give me a discount, ma'am?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Em giảm giá cho tôi được không?",
+  "en": "Can you give me a discount?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn giảm giá cho tôi được không?",
+  "en": "Can you give me a discount, my friend?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Cô giảm giá cho tôi được không?",
+  "en": "Can you give me a discount, miss?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Chú giảm giá cho tôi được không?",
+  "en": "Can you give me a discount, sir?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bác giảm giá cho tôi được không?",
+  "en": "Can you give me a discount, sir?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Ông giảm giá cho tôi được không?",
+  "en": "Can you give me a discount, sir?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bà giảm giá cho tôi được không?",
+  "en": "Can you give me a discount, ma'am?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán rẻ cho tôi đi anh.",
+  "en": "Sell it cheaper to me, sir."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán rẻ cho tôi đi chị.",
+  "en": "Sell it cheaper to me, ma'am."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán rẻ cho tôi đi em.",
+  "en": "Sell it cheaper to me."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán rẻ cho tôi đi bạn.",
+  "en": "Sell it cheaper to me, my friend."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán rẻ cho tôi đi cô.",
+  "en": "Sell it cheaper to me, miss."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán rẻ cho tôi đi chú.",
+  "en": "Sell it cheaper to me, sir."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán rẻ cho tôi đi bác.",
+  "en": "Sell it cheaper to me, sir."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán rẻ cho tôi đi ông.",
+  "en": "Sell it cheaper to me, sir."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán rẻ cho tôi đi bà.",
+  "en": "Sell it cheaper to me, ma'am."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Anh cho giá tốt nhất đi.",
+  "en": "Give me your best price, sir."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Chị cho giá tốt nhất đi.",
+  "en": "Give me your best price, ma'am."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Em cho giá tốt nhất đi.",
+  "en": "Give me your best price."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn cho giá tốt nhất đi.",
+  "en": "Give me your best price, my friend."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Cô cho giá tốt nhất đi.",
+  "en": "Give me your best price, miss."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Chú cho giá tốt nhất đi.",
+  "en": "Give me your best price, sir."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bác cho giá tốt nhất đi.",
+  "en": "Give me your best price, sir."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Ông cho giá tốt nhất đi.",
+  "en": "Give me your best price, sir."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bà cho giá tốt nhất đi.",
+  "en": "Give me your best price, ma'am."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này anh bán lỗ rồi.",
+  "en": "At this price I would lose money, sir."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này chị bán lỗ rồi.",
+  "en": "At this price I would lose money, ma'am."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này em bán lỗ rồi.",
+  "en": "At this price I would lose money."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này bạn bán lỗ rồi.",
+  "en": "At this price I would lose money, my friend."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này cô bán lỗ rồi.",
+  "en": "At this price I would lose money, miss."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này chú bán lỗ rồi.",
+  "en": "At this price I would lose money, sir."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này bác bán lỗ rồi.",
+  "en": "At this price I would lose money, sir."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này ông bán lỗ rồi.",
+  "en": "At this price I would lose money, sir."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá này bà bán lỗ rồi.",
+  "en": "At this price I would lose money, ma'am."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Anh trả giá bao nhiêu?",
+  "en": "What price will you pay, sir?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Chị trả giá bao nhiêu?",
+  "en": "What price will you pay, ma'am?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Em trả giá bao nhiêu?",
+  "en": "What price will you pay?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn trả giá bao nhiêu?",
+  "en": "What price will you pay, my friend?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Cô trả giá bao nhiêu?",
+  "en": "What price will you pay, miss?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Chú trả giá bao nhiêu?",
+  "en": "What price will you pay, sir?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bác trả giá bao nhiêu?",
+  "en": "What price will you pay, sir?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Ông trả giá bao nhiêu?",
+  "en": "What price will you pay, sir?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bà trả giá bao nhiêu?",
+  "en": "What price will you pay, ma'am?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi giảm cho anh mười phần trăm.",
+  "en": "I'll give you ten percent off, sir."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi giảm cho chị mười phần trăm.",
+  "en": "I'll give you ten percent off, ma'am."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi giảm cho em mười phần trăm.",
+  "en": "I'll give you ten percent off."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi giảm cho bạn mười phần trăm.",
+  "en": "I'll give you ten percent off, my friend."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi giảm cho cô mười phần trăm.",
+  "en": "I'll give you ten percent off, miss."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi giảm cho chú mười phần trăm.",
+  "en": "I'll give you ten percent off, sir."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi giảm cho bác mười phần trăm.",
+  "en": "I'll give you ten percent off, sir."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi giảm cho ông mười phần trăm.",
+  "en": "I'll give you ten percent off, sir."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi giảm cho bà mười phần trăm.",
+  "en": "I'll give you ten percent off, ma'am."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt cho tôi còn 20.000 đồng được không?",
+  "en": "Can you lower it to twenty thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt cho tôi còn ba mươi nghìn đồng được không?",
+  "en": "Can you lower it to thirty thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt cho tôi còn 40 nghìn được không?",
+  "en": "Can you lower it to forty thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt cho tôi còn 50k được không?",
+  "en": "Can you lower it to fifty thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt cho tôi còn 60.000 đồng được không?",
+  "en": "Can you lower it to sixty thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt cho tôi còn bảy mươi nghìn đồng được không?",
+  "en": "Can you lower it to seventy thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt cho tôi còn 80 nghìn được không?",
+  "en": "Can you lower it to eighty thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt cho tôi còn 100k được không?",
+  "en": "Can you lower it to one hundred thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt cho tôi còn 120.000 đồng được không?",
+  "en": "Can you lower it to one hundred twenty thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt cho tôi còn một trăm năm mươi nghìn đồng được không?",
+  "en": "Can you lower it to one hundred fifty thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt cho tôi còn 200 nghìn được không?",
+  "en": "Can you lower it to two hundred thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt cho tôi còn 250k được không?",
+  "en": "Can you lower it to two hundred fifty thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt cho tôi còn 300.000 đồng được không?",
+  "en": "Can you lower it to three hundred thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bớt cho tôi còn năm trăm nghìn đồng được không?",
+  "en": "Can you lower it to five hundred thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ trả hai mươi nghìn đồng thôi.",
+  "en": "I'll only pay twenty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ trả 30 nghìn thôi.",
+  "en": "I'll only pay thirty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ trả 40k thôi.",
+  "en": "I'll only pay forty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ trả 50.000 đồng thôi.",
+  "en": "I'll only pay fifty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ trả sáu mươi nghìn đồng thôi.",
+  "en": "I'll only pay sixty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ trả 70 nghìn thôi.",
+  "en": "I'll only pay seventy thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ trả 80k thôi.",
+  "en": "I'll only pay eighty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ trả 100.000 đồng thôi.",
+  "en": "I'll only pay one hundred thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ trả một trăm hai mươi nghìn đồng thôi.",
+  "en": "I'll only pay one hundred twenty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ trả 150 nghìn thôi.",
+  "en": "I'll only pay one hundred fifty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ trả 200k thôi.",
+  "en": "I'll only pay two hundred thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ trả 250.000 đồng thôi.",
+  "en": "I'll only pay two hundred fifty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ trả ba trăm nghìn đồng thôi.",
+  "en": "I'll only pay three hundred thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ trả 500 nghìn thôi.",
+  "en": "I'll only pay five hundred thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi trả 20 nghìn, được không?",
+  "en": "I'll pay twenty thousand dong, all right?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi trả 30k, được không?",
+  "en": "I'll pay thirty thousand dong, all right?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi trả 40.000 đồng, được không?",
+  "en": "I'll pay forty thousand dong, all right?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi trả năm mươi nghìn đồng, được không?",
+  "en": "I'll pay fifty thousand dong, all right?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi trả 60 nghìn, được không?",
+  "en": "I'll pay sixty thousand dong, all right?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi trả 70k, được không?",
+  "en": "I'll pay seventy thousand dong, all right?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi trả 80.000 đồng, được không?",
+  "en": "I'll pay eighty thousand dong, all right?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi trả một trăm nghìn đồng, được không?",
+  "en": "I'll pay one hundred thousand dong, all right?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi trả 120 nghìn, được không?",
+  "en": "I'll pay one hundred twenty thousand dong, all right?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi trả 150k, được không?",
+  "en": "I'll pay one hundred fifty thousand dong, all right?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi trả 200.000 đồng, được không?",
+  "en": "I'll pay two hundred thousand dong, all right?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi trả hai trăm năm mươi nghìn đồng, được không?",
+  "en": "I'll pay two hundred fifty thousand dong, all right?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi trả 300 nghìn, được không?",
+  "en": "I'll pay three hundred thousand dong, all right?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi trả 500k, được không?",
+  "en": "I'll pay five hundred thousand dong, all right?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "30.000 đồng nhé, bán đi.",
+  "en": "Make it thirty thousand dong, and we have a deal."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "bốn mươi nghìn đồng nhé, bán đi.",
+  "en": "Make it forty thousand dong, and we have a deal."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "50 nghìn nhé, bán đi.",
+  "en": "Make it fifty thousand dong, and we have a deal."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "70.000 đồng nhé, bán đi.",
+  "en": "Make it seventy thousand dong, and we have a deal."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "tám mươi nghìn đồng nhé, bán đi.",
+  "en": "Make it eighty thousand dong, and we have a deal."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "100 nghìn nhé, bán đi.",
+  "en": "Make it one hundred thousand dong, and we have a deal."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "150.000 đồng nhé, bán đi.",
+  "en": "Make it one hundred fifty thousand dong, and we have a deal."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "hai trăm nghìn đồng nhé, bán đi.",
+  "en": "Make it two hundred thousand dong, and we have a deal."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "500.000 đồng nhé, bán đi.",
+  "en": "Make it five hundred thousand dong, and we have a deal."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá cuối cùng là 20.000 đồng.",
+  "en": "The final price is twenty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá cuối cùng là ba mươi nghìn đồng.",
+  "en": "The final price is thirty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá cuối cùng là 40 nghìn.",
+  "en": "The final price is forty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá cuối cùng là 50k.",
+  "en": "The final price is fifty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá cuối cùng là 60.000 đồng.",
+  "en": "The final price is sixty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá cuối cùng là bảy mươi nghìn đồng.",
+  "en": "The final price is seventy thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá cuối cùng là 80 nghìn.",
+  "en": "The final price is eighty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá cuối cùng là 100k.",
+  "en": "The final price is one hundred thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá cuối cùng là 120.000 đồng.",
+  "en": "The final price is one hundred twenty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá cuối cùng là một trăm năm mươi nghìn đồng.",
+  "en": "The final price is one hundred fifty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá cuối cùng là 200 nghìn.",
+  "en": "The final price is two hundred thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá cuối cùng là 250k.",
+  "en": "The final price is two hundred fifty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá cuối cùng là 300.000 đồng.",
+  "en": "The final price is three hundred thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá cuối cùng là năm trăm nghìn đồng.",
+  "en": "The final price is five hundred thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ có hai mươi nghìn đồng thôi.",
+  "en": "I only have twenty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ có 30 nghìn thôi.",
+  "en": "I only have thirty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ có 40k thôi.",
+  "en": "I only have forty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ có 50.000 đồng thôi.",
+  "en": "I only have fifty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ có sáu mươi nghìn đồng thôi.",
+  "en": "I only have sixty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ có 70 nghìn thôi.",
+  "en": "I only have seventy thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ có 80k thôi.",
+  "en": "I only have eighty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ có 100.000 đồng thôi.",
+  "en": "I only have one hundred thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ có một trăm hai mươi nghìn đồng thôi.",
+  "en": "I only have one hundred twenty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ có 150 nghìn thôi.",
+  "en": "I only have one hundred fifty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ có 200k thôi.",
+  "en": "I only have two hundred thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ có 250.000 đồng thôi.",
+  "en": "I only have two hundred fifty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ có ba trăm nghìn đồng thôi.",
+  "en": "I only have three hundred thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi chỉ có 500 nghìn thôi.",
+  "en": "I only have five hundred thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán cho tôi 20 nghìn nhé.",
+  "en": "Sell it to me for twenty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán cho tôi 30k nhé.",
+  "en": "Sell it to me for thirty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán cho tôi 40.000 đồng nhé.",
+  "en": "Sell it to me for forty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán cho tôi năm mươi nghìn đồng nhé.",
+  "en": "Sell it to me for fifty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán cho tôi 60 nghìn nhé.",
+  "en": "Sell it to me for sixty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán cho tôi 70k nhé.",
+  "en": "Sell it to me for seventy thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán cho tôi 80.000 đồng nhé.",
+  "en": "Sell it to me for eighty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán cho tôi một trăm nghìn đồng nhé.",
+  "en": "Sell it to me for one hundred thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán cho tôi 120 nghìn nhé.",
+  "en": "Sell it to me for one hundred twenty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán cho tôi 150k nhé.",
+  "en": "Sell it to me for one hundred fifty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán cho tôi 200.000 đồng nhé.",
+  "en": "Sell it to me for two hundred thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán cho tôi hai trăm năm mươi nghìn đồng nhé.",
+  "en": "Sell it to me for two hundred fifty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán cho tôi 300 nghìn nhé.",
+  "en": "Sell it to me for three hundred thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bán cho tôi 500k nhé.",
+  "en": "Sell it to me for five hundred thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thôi được, 20k nhé.",
+  "en": "All right, twenty thousand dong then."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thôi được, 30.000 đồng nhé.",
+  "en": "All right, thirty thousand dong then."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thôi được, bốn mươi nghìn đồng nhé.",
+  "en": "All right, forty thousand dong then."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thôi được, 50 nghìn nhé.",
+  "en": "All right, fifty thousand dong then."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thôi được, 60k nhé.",
+  "en": "All right, sixty thousand dong then."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thôi được, 70.000 đồng nhé.",
+  "en": "All right, seventy thousand dong then."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thôi được, tám mươi nghìn đồng nhé.",
+  "en": "All right, eighty thousand dong then."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thôi được, 100 nghìn nhé.",
+  "en": "All right, one hundred thousand dong then."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thôi được, 120k nhé.",
+  "en": "All right, one hundred twenty thousand dong then."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thôi được, 150.000 đồng nhé.",
+  "en": "All right, one hundred fifty thousand dong then."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thôi được, hai trăm nghìn đồng nhé.",
+  "en": "All right, two hundred thousand dong then."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thôi được, 250 nghìn nhé.",
+  "en": "All right, two hundred fifty thousand dong then."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thôi được, 300k nhé.",
+  "en": "All right, three hundred thousand dong then."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Thôi được, 500.000 đồng nhé.",
+  "en": "All right, five hundred thousand dong then."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá 20.000 đồng thì tôi lỗ vốn.",
+  "en": "At twenty thousand dong I would lose money."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá ba mươi nghìn đồng thì tôi lỗ vốn.",
+  "en": "At thirty thousand dong I would lose money."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá 40 nghìn thì tôi lỗ vốn.",
+  "en": "At forty thousand dong I would lose money."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá 50k thì tôi lỗ vốn.",
+  "en": "At fifty thousand dong I would lose money."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá 60.000 đồng thì tôi lỗ vốn.",
+  "en": "At sixty thousand dong I would lose money."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá bảy mươi nghìn đồng thì tôi lỗ vốn.",
+  "en": "At seventy thousand dong I would lose money."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá 80 nghìn thì tôi lỗ vốn.",
+  "en": "At eighty thousand dong I would lose money."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá 100k thì tôi lỗ vốn.",
+  "en": "At one hundred thousand dong I would lose money."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá 120.000 đồng thì tôi lỗ vốn.",
+  "en": "At one hundred twenty thousand dong I would lose money."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá một trăm năm mươi nghìn đồng thì tôi lỗ vốn.",
+  "en": "At one hundred fifty thousand dong I would lose money."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá 200 nghìn thì tôi lỗ vốn.",
+  "en": "At two hundred thousand dong I would lose money."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá 250k thì tôi lỗ vốn.",
+  "en": "At two hundred fifty thousand dong I would lose money."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá 300.000 đồng thì tôi lỗ vốn.",
+  "en": "At three hundred thousand dong I would lose money."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá năm trăm nghìn đồng thì tôi lỗ vốn.",
+  "en": "At five hundred thousand dong I would lose money."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn trả hai mươi nghìn đồng được không?",
+  "en": "Can you pay twenty thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn trả 30 nghìn được không?",
+  "en": "Can you pay thirty thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn trả 40k được không?",
+  "en": "Can you pay forty thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn trả 50.000 đồng được không?",
+  "en": "Can you pay fifty thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn trả sáu mươi nghìn đồng được không?",
+  "en": "Can you pay sixty thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn trả 70 nghìn được không?",
+  "en": "Can you pay seventy thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn trả 80k được không?",
+  "en": "Can you pay eighty thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn trả 100.000 đồng được không?",
+  "en": "Can you pay one hundred thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn trả một trăm hai mươi nghìn đồng được không?",
+  "en": "Can you pay one hundred twenty thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn trả 150 nghìn được không?",
+  "en": "Can you pay one hundred fifty thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn trả 200k được không?",
+  "en": "Can you pay two hundred thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn trả 250.000 đồng được không?",
+  "en": "Can you pay two hundred fifty thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn trả ba trăm nghìn đồng được không?",
+  "en": "Can you pay three hundred thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Bạn trả 500 nghìn được không?",
+  "en": "Can you pay five hundred thousand dong?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi bớt cho bạn còn 20 nghìn.",
+  "en": "I'll lower it to twenty thousand dong for you."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi bớt cho bạn còn 30k.",
+  "en": "I'll lower it to thirty thousand dong for you."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi bớt cho bạn còn 40.000 đồng.",
+  "en": "I'll lower it to forty thousand dong for you."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi bớt cho bạn còn năm mươi nghìn đồng.",
+  "en": "I'll lower it to fifty thousand dong for you."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi bớt cho bạn còn 60 nghìn.",
+  "en": "I'll lower it to sixty thousand dong for you."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi bớt cho bạn còn 70k.",
+  "en": "I'll lower it to seventy thousand dong for you."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi bớt cho bạn còn 80.000 đồng.",
+  "en": "I'll lower it to eighty thousand dong for you."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi bớt cho bạn còn một trăm nghìn đồng.",
+  "en": "I'll lower it to one hundred thousand dong for you."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi bớt cho bạn còn 120 nghìn.",
+  "en": "I'll lower it to one hundred twenty thousand dong for you."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi bớt cho bạn còn 150k.",
+  "en": "I'll lower it to one hundred fifty thousand dong for you."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi bớt cho bạn còn 200.000 đồng.",
+  "en": "I'll lower it to two hundred thousand dong for you."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi bớt cho bạn còn hai trăm năm mươi nghìn đồng.",
+  "en": "I'll lower it to two hundred fifty thousand dong for you."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi bớt cho bạn còn 300 nghìn.",
+  "en": "I'll lower it to three hundred thousand dong for you."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi bớt cho bạn còn 500k.",
+  "en": "I'll lower it to five hundred thousand dong for you."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá gốc là 30.000 đồng.",
+  "en": "The original price is thirty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá gốc là bốn mươi nghìn đồng.",
+  "en": "The original price is forty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá gốc là 50 nghìn.",
+  "en": "The original price is fifty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá gốc là 70.000 đồng.",
+  "en": "The original price is seventy thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá gốc là tám mươi nghìn đồng.",
+  "en": "The original price is eighty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá gốc là 100 nghìn.",
+  "en": "The original price is one hundred thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá gốc là 150.000 đồng.",
+  "en": "The original price is one hundred fifty thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá gốc là hai trăm nghìn đồng.",
+  "en": "The original price is two hundred thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giá gốc là 500.000 đồng.",
+  "en": "The original price is five hundred thousand dong."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giảm năm phần trăm được không?",
+  "en": "Can I get five percent off?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giảm 5% được không?",
+  "en": "Can I get 5 percent off?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi giảm cho bạn năm phần trăm.",
+  "en": "I'll give you five percent off."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giảm mười phần trăm được không?",
+  "en": "Can I get ten percent off?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giảm 10% được không?",
+  "en": "Can I get 10 percent off?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giảm mười lăm phần trăm được không?",
+  "en": "Can I get fifteen percent off?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giảm 15% được không?",
+  "en": "Can I get 15 percent off?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi giảm cho bạn mười lăm phần trăm.",
+  "en": "I'll give you fifteen percent off."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giảm hai mươi phần trăm được không?",
+  "en": "Can I get twenty percent off?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giảm 20% được không?",
+  "en": "Can I get 20 percent off?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi giảm cho bạn hai mươi phần trăm.",
+  "en": "I'll give you twenty percent off."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giảm hai mươi lăm phần trăm được không?",
+  "en": "Can I get twenty-five percent off?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giảm 25% được không?",
+  "en": "Can I get 25 percent off?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi giảm cho bạn hai mươi lăm phần trăm.",
+  "en": "I'll give you twenty-five percent off."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giảm ba mươi phần trăm được không?",
+  "en": "Can I get thirty percent off?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giảm 30% được không?",
+  "en": "Can I get 30 percent off?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi giảm cho bạn ba mươi phần trăm.",
+  "en": "I'll give you thirty percent off."
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giảm năm mươi phần trăm được không?",
+  "en": "Can I get fifty percent off?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Giảm 50% được không?",
+  "en": "Can I get 50 percent off?"
+ },
+ {
+  "topic": "bargaining",
+  "vi": "Tôi giảm cho bạn năm mươi phần trăm.",
+  "en": "I'll give you fifty percent off."
+ }
+]

@@ -1,0 +1,13 @@
+[
+  {"in": "Xin chào!", "out": "xin chào"},
+  {"in": "  Món này   giá bao nhiêu?? ", "out": "món này giá bao nhiêu"},
+  {"in": "Giá 10.000, 20.000 đồng.", "out": "giá 10 000 20 000 đồng"},
+  {"in": "ĐƯỜNG NÀO ĐẾN CHỢ BẾN THÀNH?", "out": "đường nào đến chợ bến thành"},
+  {"in": "How much is this?", "out": "how much is this"},
+  {"in": "I'm fine—thanks.", "out": "i m fine thanks"},
+  {"in": "Cảm ơn\tanh\nnhiều", "out": "cảm ơn anh nhiều"},
+  {"in": "Xin cha\u0300o", "out": "xin chào"},
+  {"in": "...", "out": ""},
+  {"in": "", "out": ""},
+  {"in": "x𝐀y!", "out": "x𝐀y"}
+]
