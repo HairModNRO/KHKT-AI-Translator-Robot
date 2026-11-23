@@ -87,11 +87,14 @@ public sealed class HybridSpeechTranslator(
                 {
                     string text = r.Text.Trim();
                     bool mtFailed = false;
+                    string route = "online";
                     if (text.Length > 0 && _mt is not null)
                     {
                         try
                         {
-                            _answers[(text, r.Lang)] = await _mt.TranslateAsync(text, r.Lang, RobotSettings.OtherLang(r.Lang), ct);
+                            var answer = await _mt.TranslateAsync(text, r.Lang, RobotSettings.OtherLang(r.Lang), ct);
+                            _answers[(text, r.Lang)] = answer;
+                            route = answer.Route;
                         }
                         catch (Exception ex) when (!ct.IsCancellationRequested)
                         {
@@ -99,7 +102,7 @@ public sealed class HybridSpeechTranslator(
                             log.LogWarning("Gemini dich loi, dung offline MT: {Message}", ex.Message);
                         }
                     }
-                    log.LogInformation("Route {Route}: {Lang} \"{Text}\"", mtFailed ? "gemini+offline-mt" : "gemini", r.Lang, text);
+                    log.LogInformation("Route {Route}: {Lang} \"{Text}\"", mtFailed ? $"{route}+offline-mt" : route, r.Lang, text);
                     return r;
                 }
             }

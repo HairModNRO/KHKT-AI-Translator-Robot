@@ -21,6 +21,8 @@ public sealed class RobotSocketHandler(
 {
     readonly ConcurrentDictionary<string, RobotSession> _active = new();
 
+    public RobotSession? Find(string robotId) => _active.TryGetValue(robotId, out var s) ? s : null;
+
     public async Task HandleAsync(HttpContext ctx)
     {
         if (!ctx.WebSockets.IsWebSocketRequest)

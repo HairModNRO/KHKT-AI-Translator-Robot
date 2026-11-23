@@ -7,6 +7,7 @@ using TranslatorProxy.Pipeline.Azure;
 using TranslatorProxy.Pipeline.Gemini;
 using TranslatorProxy.Pipeline.Google;
 using TranslatorProxy.Pipeline.Offline;
+using TranslatorProxy.Pipeline.OpenRouter;
 using TranslatorProxy.Robots;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -20,6 +21,8 @@ builder.Services.AddSingleton<UtteranceDump>();
 var azure = builder.Configuration.GetSection("Azure").Get<AzureOptions>() ?? new AzureOptions();
 var google = builder.Configuration.GetSection("Google").Get<GoogleOptions>() ?? new GoogleOptions();
 var gemini = builder.Configuration.GetSection("Gemini").Get<GeminiOptions>() ?? new GeminiOptions();
+var openRouter = builder.Configuration.GetSection("OpenRouter").Get<OpenRouterOptions>() ?? new OpenRouterOptions();
+bool online = gemini.Enabled || openRouter.Enabled;
 var offline = builder.Configuration.GetSection("Offline").Get<OfflineOptions>() ?? new OfflineOptions();
 HistoryDb? historyDb = null;
 if (history.Enabled)
@@ -38,13 +41,13 @@ if (history.Enabled)
 if (historyDb is not null)
 {
     builder.Services.AddSingleton(_ => historyDb);
-    builder.Services.AddSingleton(sp => new TtsCache(historyDb, lang => lang == "en" ? gemini.VoiceEn : gemini.VoiceVi,
+    builder.Services.AddSingleton(sp => new TtsCache(historyDb, lang => openRouter.Enabled ? (lang == "en" ? openRouter.VoiceEn : openRouter.VoiceVi) : (lang == "en" ? gemini.VoiceEn : gemini.VoiceVi),
         sp.GetRequiredService<ILogger<TtsCache>>()));
 }
 if (offline.Enabled && (azure.Enabled || google.Enabled))
-    throw new InvalidOperationException("Offline:Enabled chi dung chung duoc voi Gemini, khong dung voi Azure/Google");
-if ((azure.Enabled ? 1 : 0) + (google.Enabled ? 1 : 0) + (gemini.Enabled ? 1 : 0) > 1)
-    throw new InvalidOperationException("Chi bat 1 trong Azure:Enabled / Google:Enabled / Gemini:Enabled");
+    throw new InvalidOperationException("Offline:Enabled chi dung chung duoc voi Gemini/OpenRouter, khong dung voi Azure/Google");
+if ((azure.Enabled ? 1 : 0) + (google.Enabled ? 1 : 0) + (online ? 1 : 0) > 1)
+    throw new InvalidOperationException("Chi bat 1 trong Azure:Enabled / Google:Enabled / (Gemini:Enabled va/hoac OpenRouter:Enabled)");
 if (azure.Enabled)
 {
     if (!azure.ResolveCredentials(builder.Environment.ContentRootPath))
@@ -66,20 +69,34 @@ else if (google.Enabled)
     builder.Services.AddSingleton<ITranslator, GoogleTranslator>();
     builder.Services.AddSingleton<ITextToSpeech, GoogleTextToSpeech>();
 }
-else if (gemini.Enabled)
+else if (online)
 {
-    if (!gemini.ResolveCredentials(builder.Environment.ContentRootPath))
-        throw new InvalidOperationException(
-            $"Gemini:Enabled=true nhung thieu API key (dat Gemini:ApiKey hoac tao file {gemini.KeyFile} 1 dong: key)");
-    builder.Services.AddSingleton(Options.Create(gemini));
-    builder.Services.AddHttpClient<GeminiClient>();
-    builder.Services.AddSingleton<GeminiSpeechTranslator>();
-    builder.Services.AddSingleton<GeminiTextToSpeech>();
+    if (gemini.Enabled)
+    {
+        if (!gemini.ResolveCredentials(builder.Environment.ContentRootPath))
+            throw new InvalidOperationException(
+                $"Gemini:Enabled=true nhung thieu API key (dat Gemini:ApiKey hoac tao file {gemini.KeyFile} 1 dong: key)");
+        builder.Services.AddSingleton(Options.Create(gemini));
+        builder.Services.AddHttpClient<GeminiClient>();
+        builder.Services.AddSingleton<GeminiSpeechTranslator>();
+        builder.Services.AddSingleton<GeminiTextToSpeech>();
+    }
+    if (openRouter.Enabled)
+    {
+        if (!openRouter.ResolveCredentials(builder.Environment.ContentRootPath))
+            throw new InvalidOperationException(
+                $"OpenRouter:Enabled=true nhung thieu API key (dat OpenRouter:ApiKey hoac tao file {openRouter.KeyFile} 1 dong: key)");
+        builder.Services.AddSingleton(Options.Create(openRouter));
+        builder.Services.AddHttpClient<OpenRouterClient>();
+        builder.Services.AddSingleton<OpenRouterSpeechTranslator>();
+        builder.Services.AddSingleton<OpenRouterTextToSpeech>();
+    }
+    builder.Services.AddSingleton(sp => OnlineProviders.Create(sp, gemini.Enabled, openRouter.Enabled));
     if (!offline.Enabled)
     {
-        builder.Services.AddSingleton<ISpeechToText>(sp => sp.GetRequiredService<GeminiSpeechTranslator>());
-        builder.Services.AddSingleton<ITranslator>(sp => sp.GetRequiredService<GeminiSpeechTranslator>());
-        builder.Services.AddSingleton<ITextToSpeech>(sp => sp.GetRequiredService<GeminiTextToSpeech>());
+        builder.Services.AddSingleton<ISpeechToText>(sp => sp.GetRequiredService<OnlineProviders>().Stt);
+        builder.Services.AddSingleton<ITranslator>(sp => sp.GetRequiredService<OnlineProviders>().Mt);
+        builder.Services.AddSingleton<ITextToSpeech>(sp => sp.GetRequiredService<OnlineProviders>().Tts);
     }
 }
 else if (!offline.Enabled)
@@ -136,8 +153,8 @@ if (offline.Enabled)
         return new HybridSpeechTranslator(
             sp.GetRequiredService<IOfflineSpeech>(),
             sp.GetRequiredService<IPhraseBook>(),
-            gemini.Enabled ? sp.GetRequiredService<GeminiSpeechTranslator>() : null,
-            gemini.Enabled ? sp.GetRequiredService<GeminiSpeechTranslator>() : null,
+            online ? sp.GetRequiredService<OnlineProviders>().Stt : null,
+            online ? sp.GetRequiredService<OnlineProviders>().Mt : null,
             sp.GetRequiredService<OnlineGate>(),
             sp.GetRequiredService<IOptions<OfflineOptions>>(),
             sp.GetRequiredService<ILogger<HybridSpeechTranslator>>(),
@@ -146,7 +163,7 @@ if (offline.Enabled)
     builder.Services.AddSingleton<ISpeechToText>(sp => sp.GetRequiredService<HybridSpeechTranslator>());
     builder.Services.AddSingleton<ITranslator>(sp => sp.GetRequiredService<HybridSpeechTranslator>());
     builder.Services.AddSingleton<ITextToSpeech>(sp => new HybridTextToSpeech(
-        gemini.Enabled ? sp.GetRequiredService<GeminiTextToSpeech>() : null,
+        online ? sp.GetRequiredService<OnlineProviders>().Tts : null,
         sp.GetRequiredService<IOfflineSpeech>(),
         sp.GetRequiredService<OnlineGate>(),
         sp.GetRequiredService<IOptions<OfflineOptions>>(),
@@ -165,6 +182,7 @@ app.UseWebSockets(new WebSocketOptions
 });
 app.MapGet("/health", () => Results.Json(new { ok = true }));
 app.Map("/ws/robot", (HttpContext ctx, RobotSocketHandler handler) => handler.HandleAsync(ctx));
+TestSayEndpoint.Map(app);
 app.Run();
 
 public partial class Program;

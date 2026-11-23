@@ -124,4 +124,16 @@ public class HistoryDbTests
         Assert.Equal(2, Scalar(path, "SELECT COUNT(*) FROM utterances"));
         Assert.Equal(2, Scalar(path, "SELECT CAST(weight AS INTEGER) FROM phrases"));
     }
+
+    [Fact]
+    public async Task OpenRouterRoute_IsLearnedLikeGemini()
+    {
+        string path = TempDb();
+        await using (var h = new HistoryDb(path, NullLogger.Instance))
+        {
+            h.Add(Entry("Cảm ơn nhé", "Thanks a lot", "openrouter"));
+            await h.FlushAsync();
+        }
+        Assert.Equal(1, Scalar(path, "SELECT COUNT(*) FROM phrases WHERE vi_norm = 'cảm ơn nhé'"));
+    }
 }

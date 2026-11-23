@@ -235,6 +235,35 @@ public class RobotSocketTests
         Assert.Equal(1000, u.AudioMs);
     }
 
+    sealed class LongTts : ITextToSpeech
+    {
+        public Task<TtsAudio> SynthesizeAsync(string text, string lang, CancellationToken ct) =>
+            Task.FromResult(new TtsAudio(new short[16000 * 7], 16000));
+    }
+
+    [Fact]
+    public async Task AdpcmRobot_LongTts_SendsAtMostMaxLeadAhead()
+    {
+        await using var f = new WebApplicationFactory<Program>().WithWebHostBuilder(b =>
+        {
+            b.UseSetting("Audio:TtsSpeed", "1");
+            b.ConfigureTestServices(s => s.AddSingleton<ITextToSpeech, LongTts>());
+        });
+        await using var c = await RobotTestClient.ConnectAsync(f);
+        await c.SendJsonAsync("""{"type":"hello","fw":"t5","codec":"ima-adpcm","buf":98304}""");
+        await c.WaitForAsync("config");
+
+        await c.SendJsonAsync("""{"type":"start"}""");
+        await c.SendAdpcmToneAsync(1000);
+        await c.SendJsonAsync("""{"type":"end"}""");
+        await c.WaitForAsync("tts_start");
+        var clock = System.Diagnostics.Stopwatch.StartNew();
+        await c.WaitForAsync("tts_end");
+
+        double expected = 7 - RobotSession.MaxLead.TotalSeconds;
+        Assert.InRange(clock.Elapsed.TotalSeconds, expected - 0.5, expected + 1.5);
+    }
+
     sealed class BrokenStt : ISpeechToText
     {
         public Task<SttResult> TranscribeAsync(short[] pcm, string? lang, IReadOnlyList<TranslatorProxy.History.ContextTurn> history, CancellationToken ct) =>

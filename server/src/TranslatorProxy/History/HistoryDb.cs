@@ -84,7 +84,7 @@ public sealed class HistoryDb : IAsyncDisposable
             cmd.Parameters.AddWithValue("$ms", e.AudioMs);
             cmd.ExecuteNonQuery();
         }
-        if (e.Route == "gemini") Learn(db, e);
+        if (e.Route is "gemini" or "openrouter") Learn(db, e);
         tx.Commit();
     });
 

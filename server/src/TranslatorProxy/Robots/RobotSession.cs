@@ -26,6 +26,7 @@ public sealed class RobotSession(
     public const string AdpcmCodec = "ima-adpcm";
     static readonly TimeSpan PlaybackLead = TimeSpan.FromMilliseconds(800);
     static readonly TimeSpan BufferMargin = TimeSpan.FromMilliseconds(500);
+    public static readonly TimeSpan MaxLead = TimeSpan.FromSeconds(3);
     static readonly TimeSpan HeartbeatInterval = TimeSpan.FromSeconds(15);
     static readonly TimeSpan StoreTimeout = TimeSpan.FromSeconds(3);
 
@@ -129,7 +130,7 @@ public sealed class RobotSession(
                 if (m.Fw is not null) await SafeAsync(() => store.SetOnlineAsync(robotId, true, m.Fw));
                 _adpcm = m.Codec == AdpcmCodec;
                 var bufferTime = TimeSpan.FromSeconds(m.Buf * 2.0 / Pcm.SampleRate) - BufferMargin;
-                _lead = _adpcm && bufferTime > PlaybackLead ? bufferTime : PlaybackLead;
+                _lead = !_adpcm || bufferTime <= PlaybackLead ? PlaybackLead : bufferTime < MaxLead ? bufferTime : MaxLead;
                 await SendTextAsync(ServerMessages.Config(_settings));
                 break;
             case "start":
@@ -223,6 +224,34 @@ public sealed class RobotSession(
                 DateTimeOffset.UtcNow, audioMs, "error", ex.Message);
             await SafeAsync(() => store.AddUtteranceAsync(robotId, failed));
             await SendTextAsync(ServerMessages.Error(ex.Message));
+        }
+        finally
+        {
+            await SetStateAsync(RobotStates.Idle);
+        }
+    }
+
+    public bool TrySay(short[] pcm)
+    {
+        if (!_processing.IsCompleted || _recording || ws.State != WebSocketState.Open) return false;
+        _processing = SayAsync(pcm);
+        return true;
+    }
+
+    async Task SayAsync(short[] pcm)
+    {
+        await Task.Yield();
+        try
+        {
+            await SetStateAsync(RobotStates.Speaking);
+            await SendTextAsync(ServerMessages.TtsStart(Pcm.SampleRate, _adpcm ? AdpcmCodec : null));
+            var stillPlaying = await StreamPcmAsync(pcm);
+            await SendTextAsync(ServerMessages.TtsEnd());
+            if (stillPlaying > TimeSpan.Zero) await Task.Delay(stillPlaying, _ct);
+        }
+        catch (Exception ex) when (!_ct.IsCancellationRequested)
+        {
+            log.LogError(ex, "Loi phat thu cho robot {RobotId}", robotId);
         }
         finally
         {

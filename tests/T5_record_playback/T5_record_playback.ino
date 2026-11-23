@@ -2,6 +2,7 @@
 #include <WebSocketsClient.h>
 #include <ESP_I2S.h>
 #include <freertos/stream_buffer.h>
+#include <esp_wifi.h>
 #include "secrets.h"
 #include "connected_vi.h"
 
@@ -370,6 +371,22 @@ bool buttonPressed() {
   return stable;
 }
 
+void adjustTxPower() {
+  static uint32_t last = 0;
+  static wifi_power_t current = WIFI_POWER_11dBm;
+  if (millis() - last < 5000 || WiFi.status() != WL_CONNECTED) return;
+  last = millis();
+  int rssi = WiFi.RSSI();
+  wifi_power_t want = rssi >= -65 ? WIFI_POWER_5dBm
+                    : rssi >= -70 ? WIFI_POWER_8_5dBm
+                    : rssi >= -75 ? WIFI_POWER_11dBm
+                    : WIFI_POWER_15dBm;
+  if (want == current) return;
+  current = want;
+  WiFi.setTxPower(want);
+  Serial.printf("[WIFI] song %d dBm -> cong suat phat %.1f dBm\n", rssi, want / 4.0f);
+}
+
 bool canStart() { return wsUp && !speaking && !strcmp(state, "idle") && millis() - ttsEndMs > 120; }
 
 void updateLeds() {
@@ -421,9 +438,13 @@ void setup() {
   Serial.printf("[LOA] dem phat %u byte (~%u ms)\n", (unsigned)spkFifoBytes, (unsigned)(spkFifoBytes * 2000 / FS));
   xTaskCreatePinnedToCore(spkTask, "spk", 4096, nullptr, 4, nullptr, 1);
 
+  btStop();
   WiFi.mode(WIFI_STA);
   WiFi.setSleep(false);
+  esp_wifi_set_protocol(WIFI_IF_STA, WIFI_PROTOCOL_11G | WIFI_PROTOCOL_11N);
+  esp_wifi_set_bandwidth(WIFI_IF_STA, WIFI_BW_HT20);
   WiFi.begin(WIFI_SSID, WIFI_PASS);
+  WiFi.setTxPower(WIFI_POWER_11dBm);
   Serial.printf("[WIFI] dang noi \"%s\"", WIFI_SSID);
   uint32_t t = millis();
   while (WiFi.status() != WL_CONNECTED && millis() - t < 20000) {
@@ -461,10 +482,11 @@ void loop() {
     }
   }
   ws.loop();
-  if (announceDue && wsUp && !recording && !speaking && millis() - wsUpMs > 300) {
+  if (announceDue && wsUp && !recording && !speaking && millis() - wsUpMs > 1000) {
     announceDue = false;
     playConnected();
   }
   updateLeds();
+  adjustTxPower();
   delay(1);
 }
