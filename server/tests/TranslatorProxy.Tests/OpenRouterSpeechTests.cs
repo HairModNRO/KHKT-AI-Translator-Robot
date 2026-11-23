@@ -87,7 +87,7 @@ public class OpenRouterSpeechTests
     {
         var (stt, h) = Stt("""{"lang":"vi","text":"Xin chào","translation":"Hello"}""");
         var r = await stt.TranscribeAsync(new short[1600], null, [], default);
-        Assert.Equal(new SttResult("Xin chào", "vi"), r);
+        Assert.Equal(new SttResult("Xin chào", "vi", 0.00015), r);
         Assert.Equal(new Translation("Hello", "openrouter"), await stt.TranslateAsync("Xin chào", "vi", "en", default));
         Assert.Single(h.Seen);
         await Assert.ThrowsAsync<InvalidOperationException>(() => stt.TranslateAsync("Xin chào", "vi", "en", default));
@@ -98,7 +98,7 @@ public class OpenRouterSpeechTests
     {
         var (stt, _) = Stt("""{"lang":"none","text":"","translation":""}""");
         var r = await stt.TranscribeAsync(new short[1600], "en", [], default);
-        Assert.Equal(new SttResult("", "en"), r);
+        Assert.Equal(new SttResult("", "en", 0.00015), r);
     }
 
     [Fact]

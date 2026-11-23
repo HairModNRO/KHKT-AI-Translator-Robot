@@ -309,6 +309,7 @@ public class RobotSocketTests
         public Task SetStateAsync(string robotId, string state) => inner.SetStateAsync(robotId, state);
         public Task AddUtteranceAsync(string robotId, Utterance utterance) => new TaskCompletionSource().Task;
         public Task<RobotSettings> GetSettingsAsync(string robotId) => inner.GetSettingsAsync(robotId);
+        public Task UpdateSettingsAsync(string robotId, RobotSettings settings) => inner.UpdateSettingsAsync(robotId, settings);
         public IAsyncDisposable WatchSettings(string robotId, Func<RobotSettings, Task> onChange) =>
             inner.WatchSettings(robotId, onChange);
     }

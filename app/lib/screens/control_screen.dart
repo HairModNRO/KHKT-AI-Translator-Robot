@@ -1,0 +1,143 @@
+import 'package:flutter/material.dart';
+
+import '../api/api_client.dart';
+import '../api/models.dart';
+
+class ControlScreen extends StatefulWidget {
+  const ControlScreen({super.key, required this.api});
+
+  final ApiClient api;
+
+  @override
+  State<ControlScreen> createState() => _ControlScreenState();
+}
+
+class _ControlScreenState extends State<ControlScreen> {
+  final _text = TextEditingController();
+  double _volume = 100;
+  String _direction = 'auto';
+  String _lang = 'en';
+  bool _sending = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadRobot();
+  }
+
+  @override
+  void dispose() {
+    _text.dispose();
+    super.dispose();
+  }
+
+  Future<void> _loadRobot() async {
+    try {
+      final info = await widget.api.getRobot(defaultRobotId);
+      if (!mounted) return;
+      setState(() {
+        _volume = info.volume.toDouble();
+        _direction = info.direction;
+      });
+    } on ApiException catch (e) {
+      _show(e.message);
+    }
+  }
+
+  Future<void> _apply({int? volume, String? direction}) async {
+    try {
+      final s = await widget.api.putSettings(defaultRobotId, volume: volume, direction: direction);
+      if (!mounted) return;
+      setState(() {
+        _volume = s.volume.toDouble();
+        _direction = s.direction;
+      });
+    } on ApiException catch (e) {
+      _show(e.message);
+    }
+  }
+
+  Future<void> _say() async {
+    final text = _text.text.trim();
+    if (text.isEmpty) {
+      _show('Nhập câu cho robot nói');
+      return;
+    }
+    setState(() => _sending = true);
+    try {
+      await widget.api.say(defaultRobotId, text, _lang);
+      _show('Đã gửi cho robot');
+    } on ApiException catch (e) {
+      _show(e.message);
+    } finally {
+      if (mounted) setState(() => _sending = false);
+    }
+  }
+
+  void _show(String message) {
+    if (!mounted) return;
+    ScaffoldMessenger.of(context)
+      ..hideCurrentSnackBar()
+      ..showSnackBar(SnackBar(content: Text(message)));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final title = Theme.of(context).textTheme.titleMedium;
+    return ListView(
+      padding: const EdgeInsets.all(16),
+      children: [
+        Text('Âm lượng: ${_volume.round()}%', style: title),
+        Slider(
+          key: const Key('volume'),
+          value: _volume,
+          min: 0,
+          max: 100,
+          divisions: 20,
+          label: '${_volume.round()}',
+          onChanged: (v) => setState(() => _volume = v),
+          onChangeEnd: (v) => _apply(volume: v.round()),
+        ),
+        const SizedBox(height: 16),
+        Text('Hướng dịch', style: title),
+        const SizedBox(height: 8),
+        SegmentedButton<String>(
+          segments: const [
+            ButtonSegment(value: 'auto', label: Text('Tự động')),
+            ButtonSegment(value: 'vi-en', label: Text('Việt → Anh')),
+            ButtonSegment(value: 'en-vi', label: Text('Anh → Việt')),
+          ],
+          selected: {_direction},
+          onSelectionChanged: (s) => _apply(direction: s.first),
+        ),
+        const SizedBox(height: 24),
+        Text('Cho robot nói', style: title),
+        const SizedBox(height: 8),
+        TextField(
+          key: const Key('say-text'),
+          controller: _text,
+          minLines: 1,
+          maxLines: 4,
+          maxLength: 500,
+          decoration: const InputDecoration(hintText: 'Nhập câu', border: OutlineInputBorder()),
+        ),
+        const SizedBox(height: 8),
+        SegmentedButton<String>(
+          segments: const [
+            ButtonSegment(value: 'vi', label: Text('Tiếng Việt')),
+            ButtonSegment(value: 'en', label: Text('Tiếng Anh')),
+          ],
+          selected: {_lang},
+          onSelectionChanged: (s) => setState(() => _lang = s.first),
+        ),
+        const SizedBox(height: 8),
+        FilledButton.icon(
+          key: const Key('say'),
+          onPressed: _sending ? null : _say,
+          icon: const Icon(Icons.record_voice_over),
+          label: const Text('Robot nói'),
+        ),
+      ],
+    );
+  }
+}

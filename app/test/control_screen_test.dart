@@ -1,0 +1,78 @@
+import 'dart:convert';
+
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
+import 'package:translator/api/api_client.dart';
+import 'package:translator/screens/control_screen.dart';
+
+import 'helpers.dart';
+
+Map<String, dynamic> robotJson({int volume = 60, bool online = true}) => {
+      'id': 'robot-01',
+      'online': online,
+      'state': 'idle',
+      'volume': volume,
+      'direction': 'auto',
+      'fw': '1',
+      'boot': 'b',
+    };
+
+void main() {
+  testWidgets('loads settings, changes direction and volume, says text', (tester) async {
+    final requests = <http.Request>[];
+    final api = ApiClient(testConnection, client: MockClient((r) async {
+      requests.add(r);
+      if (r.method == 'GET') return jsonResponse(robotJson());
+      if (r.method == 'PUT') {
+        final b = jsonDecode(r.body) as Map<String, dynamic>;
+        return jsonResponse({'volume': b['volume'] ?? 60, 'direction': b['direction'] ?? 'auto'});
+      }
+      return jsonResponse({'ok': true, 'ms': 900});
+    }));
+    await tester.pumpWidget(MaterialApp(home: Scaffold(body: ControlScreen(api: api))));
+    await tester.pumpAndSettle();
+    expect(find.text('Âm lượng: 60%'), findsOneWidget);
+
+    await tester.tap(find.text('Anh → Việt'));
+    await tester.pumpAndSettle();
+    expect(requests.last.method, 'PUT');
+    expect(jsonDecode(requests.last.body), {'direction': 'en-vi'});
+
+    await tester.drag(find.byKey(const Key('volume')), const Offset(-1000, 0));
+    await tester.pumpAndSettle();
+    expect(jsonDecode(requests.last.body), {'volume': 0});
+    expect(find.text('Âm lượng: 0%'), findsOneWidget);
+
+    await tester.enterText(find.byKey(const Key('say-text')), 'Xin chào các bạn');
+    await tester.tap(find.text('Tiếng Việt'));
+    await tester.pump();
+    await tester.tap(find.byKey(const Key('say')));
+    await tester.pumpAndSettle();
+    expect(requests.last.url.path, '/api/robots/robot-01/say');
+    expect(jsonDecode(requests.last.body), {'text': 'Xin chào các bạn', 'lang': 'vi'});
+    expect(find.text('Đã gửi cho robot'), findsOneWidget);
+  });
+
+  testWidgets('say validates the text and shows server errors', (tester) async {
+    final requests = <http.Request>[];
+    final api = ApiClient(testConnection, client: MockClient((r) async {
+      requests.add(r);
+      if (r.method == 'GET') return jsonResponse(robotJson(online: false));
+      return jsonResponse({'error': 'robot_offline'}, 404);
+    }));
+    await tester.pumpWidget(MaterialApp(home: Scaffold(body: ControlScreen(api: api))));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.byKey(const Key('say')));
+    await tester.pumpAndSettle();
+    expect(find.text('Nhập câu cho robot nói'), findsOneWidget);
+    expect(requests.where((r) => r.method == 'POST'), isEmpty);
+
+    await tester.enterText(find.byKey(const Key('say-text')), 'Hello');
+    await tester.tap(find.byKey(const Key('say')));
+    await tester.pumpAndSettle();
+    expect(find.text('Robot đang ngoại tuyến'), findsOneWidget);
+  });
+}

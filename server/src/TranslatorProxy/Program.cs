@@ -1,6 +1,8 @@
 using TranslatorProxy.Audio;
+using TranslatorProxy.Dashboard;
 using TranslatorProxy.History;
 using TranslatorProxy.Notify;
+using Microsoft.Extensions.Hosting.WindowsServices;
 using Microsoft.Extensions.Options;
 using TranslatorProxy.Pipeline;
 using TranslatorProxy.Pipeline.Azure;
@@ -10,8 +12,15 @@ using TranslatorProxy.Pipeline.Offline;
 using TranslatorProxy.Pipeline.OpenRouter;
 using TranslatorProxy.Robots;
 
-var builder = WebApplication.CreateBuilder(args);
+var builder = WebApplication.CreateBuilder(new WebApplicationOptions
+{
+    Args = args,
+    ContentRootPath = OperatingSystem.IsWindows() && WindowsServiceHelpers.IsWindowsService() ? AppContext.BaseDirectory : null,
+});
+if (OperatingSystem.IsWindows()) builder.Services.AddWindowsService(o => o.ServiceName = "RobotServer");
+bool robotKeyLoaded = false;
 builder.Services.Configure<RobotOptions>(builder.Configuration.GetSection("Robot"));
+builder.Services.PostConfigure<RobotOptions>(o => robotKeyLoaded = o.ResolveCredentials(builder.Environment.ContentRootPath));
 builder.Services.Configure<AudioOptions>(builder.Configuration.GetSection("Audio"));
 var history = builder.Configuration.GetSection("History").Get<HistoryOptions>() ?? new HistoryOptions();
 builder.Services.AddSingleton(Options.Create(history));
@@ -24,6 +33,8 @@ var gemini = builder.Configuration.GetSection("Gemini").Get<GeminiOptions>() ?? 
 var openRouter = builder.Configuration.GetSection("OpenRouter").Get<OpenRouterOptions>() ?? new OpenRouterOptions();
 bool online = gemini.Enabled || openRouter.Enabled;
 var offline = builder.Configuration.GetSection("Offline").Get<OfflineOptions>() ?? new OfflineOptions();
+var appOptions = builder.Configuration.GetSection("App").Get<AppOptions>() ?? new AppOptions();
+appOptions.ResolveCredentials(builder.Environment.ContentRootPath);
 HistoryDb? historyDb = null;
 if (history.Enabled)
 {
@@ -172,17 +183,27 @@ if (offline.Enabled)
 builder.Services.AddSingleton<TranslationPipeline>();
 builder.Services.AddSingleton<IRobotStore, InMemoryRobotStore>();
 builder.Services.AddSingleton<INotifier, NullNotifier>();
+builder.Services.AddSingleton<AppEvents>();
 builder.Services.AddSingleton<RobotSocketHandler>();
+builder.Services.AddSingleton<AppSocketHandler>();
 
 var app = builder.Build();
+var robotOptions = app.Services.GetRequiredService<IOptions<RobotOptions>>().Value;
+RobotOptions.RequireFileKey(Microsoft.Extensions.Hosting.WindowsServices.WindowsServiceHelpers.IsWindowsService(), robotKeyLoaded, robotOptions.KeyFilePath(app.Environment.ContentRootPath));
 app.UseWebSockets(new WebSocketOptions
 {
     KeepAliveInterval = TimeSpan.FromSeconds(10),
     KeepAliveTimeout = TimeSpan.FromSeconds(30),
 });
+if (appOptions.Key.Length == 0)
+    app.Logger.LogWarning("Chua co khoa app (App:Key hoac file {File}) -> /api va /ws/app tra 503", appOptions.KeyFile);
+AppAuth.Use(app, appOptions.Key);
 app.MapGet("/health", () => Results.Json(new { ok = true }));
 app.Map("/ws/robot", (HttpContext ctx, RobotSocketHandler handler) => handler.HandleAsync(ctx));
+app.Map("/ws/app", (HttpContext ctx, AppSocketHandler handler) => handler.HandleAsync(ctx));
 TestSayEndpoint.Map(app);
+RobotsApi.Map(app);
+HistoryApi.Map(app);
 app.Run();
 
 public partial class Program;

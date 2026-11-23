@@ -69,7 +69,7 @@ public sealed class OpenRouterSpeechTranslator(OpenRouterClient client, IOptions
         if (r.Text.Length > 0 && r.Translation.Length > 0) _translations[r.Text] = r.Translation;
         log.LogInformation("OpenRouter STT: {Lang} \"{Text}\" -> \"{Translation}\" (cost ${Cost})", srcLang, r.Text, r.Translation,
             reply.Cost?.ToString("0.000000", CultureInfo.InvariantCulture) ?? "?");
-        return new SttResult(r.Text, srcLang);
+        return new SttResult(r.Text, srcLang, reply.Cost);
     }
 
     public Task<Translation> TranslateAsync(string text, string from, string to, CancellationToken ct)

@@ -1,4 +1,5 @@
 using System.Globalization;
+using System.Text;
 using System.Threading.Channels;
 using Microsoft.Data.Sqlite;
 using TranslatorProxy.Audio;
@@ -7,6 +8,9 @@ using TranslatorProxy.Pipeline.Offline;
 namespace TranslatorProxy.History;
 
 public sealed record HistoryEntry(string RobotId, string? Boot, DateTimeOffset At, string SourceLang, string SourceText,
+    string TargetLang, string TranslatedText, string Route, int AudioMs);
+
+public sealed record HistoryRow(long Id, string RobotId, string? Boot, DateTimeOffset At, string SourceLang, string SourceText,
     string TargetLang, string TranslatedText, string Route, int AudioMs);
 
 public sealed class HistoryDb : IAsyncDisposable
@@ -108,6 +112,57 @@ public sealed class HistoryDb : IAsyncDisposable
         insert.Parameters.AddWithValue("$enn", enn);
         insert.ExecuteNonQuery();
     }
+
+    const string RowColumns = "id, robot_id, boot, at, src_lang, src_text, tgt_lang, tgt_text, route, audio_ms";
+
+    public IReadOnlyList<HistoryRow> Query(string? robotId, string? text, long? beforeId, int limit)
+    {
+        var sql = new StringBuilder("SELECT " + RowColumns + " FROM utterances WHERE 1 = 1");
+        lock (_readLock)
+        {
+            using var cmd = _read.CreateCommand();
+            if (robotId is { Length: > 0 })
+            {
+                sql.Append(" AND robot_id = $r");
+                cmd.Parameters.AddWithValue("$r", robotId);
+            }
+            if (text?.Trim() is { Length: > 0 } q)
+            {
+                sql.Append(@" AND (src_text LIKE $q ESCAPE '\' OR tgt_text LIKE $q ESCAPE '\')");
+                cmd.Parameters.AddWithValue("$q", "%" + EscapeLike(q) + "%");
+            }
+            if (beforeId is { } before)
+            {
+                sql.Append(" AND id < $b");
+                cmd.Parameters.AddWithValue("$b", before);
+            }
+            sql.Append(" ORDER BY id DESC LIMIT $n");
+            cmd.Parameters.AddWithValue("$n", limit);
+            cmd.CommandText = sql.ToString();
+            using var r = cmd.ExecuteReader();
+            var rows = new List<HistoryRow>();
+            while (r.Read()) rows.Add(ReadRow(r));
+            return rows;
+        }
+    }
+
+    public HistoryRow? Get(long id)
+    {
+        lock (_readLock)
+        {
+            using var cmd = _read.CreateCommand();
+            cmd.CommandText = "SELECT " + RowColumns + " FROM utterances WHERE id = $id";
+            cmd.Parameters.AddWithValue("$id", id);
+            using var r = cmd.ExecuteReader();
+            return r.Read() ? ReadRow(r) : null;
+        }
+    }
+
+    static HistoryRow ReadRow(SqliteDataReader r) => new(r.GetInt64(0), r.GetString(1), r.IsDBNull(2) ? null : r.GetString(2),
+        DateTimeOffset.Parse(r.GetString(3), CultureInfo.InvariantCulture, DateTimeStyles.AssumeUniversal),
+        r.GetString(4), r.GetString(5), r.GetString(6), r.GetString(7), r.GetString(8), r.GetInt32(9));
+
+    static string EscapeLike(string s) => s.Replace(@"\", @"\\").Replace("%", @"\%").Replace("_", @"\_");
 
     public short[]? FindTts(string text, string lang, string voice)
     {

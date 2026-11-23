@@ -45,7 +45,7 @@ public sealed class TranslationPipeline(
         if (audio.SampleRate != Pcm.SampleRate)
             throw new InvalidOperationException($"tts_rate_{audio.SampleRate}");
         var speaker = SpeakerConditioner.Process(Dsp.TimeStretch(audio.Pcm, _ttsSpeed));
-        return new(lang, target, text, translated, speaker, pre.Pcm, pre.Stats, new(preMs, sttMs, mtMs, Lap(sw)), translation.Route);
+        return new(lang, target, text, translated, speaker, pre.Pcm, pre.Stats, new(preMs, sttMs, mtMs, Lap(sw)), translation.Route, source.Cost);
     }
 
     static int Lap(Stopwatch sw)

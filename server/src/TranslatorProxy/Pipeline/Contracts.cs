@@ -15,7 +15,7 @@ public interface IAudioPreprocessor
     PreprocessResult Process(short[] pcm, bool denoise);
 }
 
-public sealed record SttResult(string Text, string Lang);
+public sealed record SttResult(string Text, string Lang, double? Cost = null);
 
 public interface ISpeechToText
 {
@@ -39,7 +39,7 @@ public interface ITextToSpeech
 public sealed record StageTimes(int PreMs, int SttMs, int MtMs, int TtsMs);
 
 public sealed record PipelineResult(string SourceLang, string TargetLang, string SourceText, string TranslatedText,
-    short[] TtsPcm, short[] CleanPcm, AudioStats Audio, StageTimes Times, string Route = "")
+    short[] TtsPcm, short[] CleanPcm, AudioStats Audio, StageTimes Times, string Route = "", double? Cost = null)
 {
     public bool NoSpeech => SourceText.Length == 0;
 }

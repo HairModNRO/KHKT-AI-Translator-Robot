@@ -2,6 +2,7 @@ using System.Diagnostics;
 using System.Net.WebSockets;
 using System.Text;
 using TranslatorProxy.Audio;
+using TranslatorProxy.Dashboard;
 using TranslatorProxy.History;
 using TranslatorProxy.Notify;
 using TranslatorProxy.Pipeline;
@@ -19,6 +20,7 @@ public sealed class RobotSession(
     UtteranceDump dump,
     ConversationContext context,
     HistoryDb? history,
+    AppEvents events,
     ILogger<RobotSession> log)
 {
     public const int FrameSamples = 512;
@@ -66,6 +68,7 @@ public sealed class RobotSession(
         var stored = await SafeGetAsync(() => store.GetSettingsAsync(robotId));
         _settings = (stored ?? RobotSettings.Default).Clamp(options.MaxVolume);
         await SafeAsync(() => store.SetOnlineAsync(robotId, true, null));
+        events.Online(robotId, true);
         await using var watch = WatchSettingsSafely();
         var heartbeat = HeartbeatAsync(_ct);
         try
@@ -84,6 +87,7 @@ public sealed class RobotSession(
             try { await _processing; }
             catch (Exception ex) { log.LogDebug(ex, "Cau dang xu ly bi huy"); }
             await SafeAsync(() => store.SetOnlineAsync(robotId, false, null));
+            events.Online(robotId, false);
         }
     }
 
@@ -127,6 +131,7 @@ public sealed class RobotSession(
             case "hello":
                 _boot = m.Boot;
                 context.OnHello(robotId, m.Boot);
+                events.Online(robotId, true, m.Fw, m.Boot);
                 if (m.Fw is not null) await SafeAsync(() => store.SetOnlineAsync(robotId, true, m.Fw));
                 _adpcm = m.Codec == AdpcmCodec;
                 var bufferTime = TimeSpan.FromSeconds(m.Buf * 2.0 / Pcm.SampleRate) - BufferMargin;
@@ -203,6 +208,7 @@ public sealed class RobotSession(
                 }
                 catch (Exception ex) { log.LogWarning("Ghi lich su loi: {Message}", ex.Message); }
             }
+            if (!_ct.IsCancellationRequested) events.Utterance(robotId, result, audioMs, DateTimeOffset.UtcNow);
             var utterance = new Utterance(result.SourceLang, result.TargetLang, result.SourceText,
                 result.TranslatedText, DateTimeOffset.UtcNow, audioMs, "ok", null);
             var persist = Task.WhenAll(
@@ -311,6 +317,7 @@ public sealed class RobotSession(
     async Task SetStateAsync(string state)
     {
         await SafeAsync(() => store.SetStateAsync(robotId, state));
+        events.State(robotId, state);
         await SendTextAsync(ServerMessages.State(state));
     }
 

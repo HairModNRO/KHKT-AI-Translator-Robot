@@ -1,0 +1,65 @@
+import 'package:flutter/material.dart';
+
+import '../api/api_client.dart';
+import '../api/connection.dart';
+import '../audio/history_player.dart';
+import '../live/live_events.dart';
+import 'control_screen.dart';
+import 'history_screen.dart';
+import 'live_screen.dart';
+
+class HomeScreen extends StatefulWidget {
+  const HomeScreen({super.key, required this.connection, required this.onDisconnect});
+
+  final Connection connection;
+  final VoidCallback onDisconnect;
+
+  @override
+  State<HomeScreen> createState() => _HomeScreenState();
+}
+
+class _HomeScreenState extends State<HomeScreen> {
+  static const _titles = ['Trực tiếp', 'Lịch sử', 'Điều khiển'];
+
+  late final ApiClient _api = ApiClient(widget.connection);
+  late final LiveEvents _live = LiveEvents(widget.connection)..start();
+  late final HistoryPlayer _player = HistoryPlayer(_api);
+  int _tab = 0;
+
+  @override
+  void dispose() {
+    _live.dispose();
+    _player.dispose();
+    _api.close();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(_titles[_tab]),
+        actions: [
+          IconButton(icon: const Icon(Icons.logout), tooltip: 'Đổi máy chủ', onPressed: widget.onDisconnect),
+        ],
+      ),
+      body: IndexedStack(
+        index: _tab,
+        children: [
+          LiveScreen(live: _live),
+          HistoryScreen(api: _api, play: _player.play),
+          ControlScreen(api: _api),
+        ],
+      ),
+      bottomNavigationBar: NavigationBar(
+        selectedIndex: _tab,
+        onDestinationSelected: (i) => setState(() => _tab = i),
+        destinations: const [
+          NavigationDestination(icon: Icon(Icons.forum_outlined), label: 'Trực tiếp'),
+          NavigationDestination(icon: Icon(Icons.history), label: 'Lịch sử'),
+          NavigationDestination(icon: Icon(Icons.tune), label: 'Điều khiển'),
+        ],
+      ),
+    );
+  }
+}

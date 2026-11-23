@@ -3,6 +3,7 @@ using System.Security.Cryptography;
 using System.Text;
 using Microsoft.Extensions.Options;
 using TranslatorProxy.Audio;
+using TranslatorProxy.Dashboard;
 using TranslatorProxy.History;
 using TranslatorProxy.Notify;
 using TranslatorProxy.Pipeline;
@@ -17,6 +18,7 @@ public sealed class RobotSocketHandler(
     UtteranceDump dump,
     ConversationContext context,
     ILogger<RobotSession> sessionLog,
+    AppEvents events,
     HistoryDb? history = null)
 {
     readonly ConcurrentDictionary<string, RobotSession> _active = new();
@@ -39,7 +41,7 @@ public sealed class RobotSocketHandler(
         }
 
         using var ws = await ctx.WebSockets.AcceptWebSocketAsync();
-        var session = new RobotSession(robotId, ws, pipeline, store, notifier, options.Value, dump, context, history, sessionLog);
+        var session = new RobotSession(robotId, ws, pipeline, store, notifier, options.Value, dump, context, history, events, sessionLog);
         RobotSession? old = null;
         _active.AddOrUpdate(robotId, session, (_, prev) => { old = prev; return session; });
         if (old is not null)

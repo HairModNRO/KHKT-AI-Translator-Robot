@@ -7,5 +7,6 @@ public interface IRobotStore
     Task SetStateAsync(string robotId, string state);
     Task AddUtteranceAsync(string robotId, Utterance utterance);
     Task<RobotSettings> GetSettingsAsync(string robotId);
+    Task UpdateSettingsAsync(string robotId, RobotSettings settings);
     IAsyncDisposable WatchSettings(string robotId, Func<RobotSettings, Task> onChange);
 }
