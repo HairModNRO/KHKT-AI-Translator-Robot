@@ -15,7 +15,7 @@ App Flutter đi kèm robot: theo dõi robot, xem lại hội thoại, điều kh
 ## Thông báo đẩy
 
 Máy chủ gửi qua Firebase Cloud Messaging tới hai kênh: `robot-01-cau` (mỗi câu dịch) và `robot-01-ketnoi`
-(robot mất kết nối quá 20 giây, kết nối lại). Cách cài: `docs/push-setup.md`.
+(robot mất kết nối quá 20 giây, kết nối lại). Máy chủ bật Firebase khi có file `server/secrets/firebase.json`.
 
 ## Chạy trên iPhone
 
