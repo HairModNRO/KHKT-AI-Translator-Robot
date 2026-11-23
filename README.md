@@ -59,7 +59,9 @@ Sơ đồ đấu nối chi tiết: `docs/so-do-ket-noi.md`, sơ đồ nguyên l�
 | `Audio/` | Xử lý âm thanh: PCM, WAV, nén/giải nén IMA ADPCM, đổi tần số lấy mẫu, kéo giãn tốc độ đọc, lọc nhiễu, chuẩn hoá âm lượng cho loa, lưu file âm thanh để phân tích |
 | `Pipeline/SpeechPreprocessor.cs` | Làm sạch âm thanh micro: sửa đoạn bị xén, lọc tần thấp, phát hiện im lặng, cắt khoảng lặng, chuẩn hoá âm lượng |
 | `Pipeline/TranslationPipeline.cs` | Chuỗi xử lý một câu: làm sạch → nhận dạng → dịch → đọc |
-| `Pipeline/Gemini/` | Gọi Gemini: một lần gọi vừa chép lời vừa dịch (trả JSON), và tổng hợp giọng đọc |
+| `Pipeline/OpenRouter/` | Gọi Gemini qua OpenRouter (nhà cung cấp chính): nghe + dịch trong một lần gọi, đọc giọng, tự gửi lại khi mạng chậm |
+| `Pipeline/Fallback.cs` | Tự chuyển sang nhà cung cấp dự phòng (Gemini trực tiếp) khi nhà cung cấp chính lỗi |
+| `Pipeline/Gemini/` | Gọi Gemini trực tiếp: một lần gọi vừa chép lời vừa dịch (trả JSON), và tổng hợp giọng đọc |
 | `Pipeline/Azure/`, `Pipeline/Google/` | Các nhà cung cấp thay thế (Azure Speech, Google Cloud) |
 | `Pipeline/Offline/` | Chế độ mất mạng: tra kho câu có sẵn, gọi sidecar offline, tự chuyển giữa online và offline |
 | `History/` | Ngữ cảnh 20 câu gần nhất cho mỗi robot, lưu lịch sử vào SQLite, cache giọng đọc, học các cặp câu đã dịch |
@@ -84,12 +86,16 @@ Sơ đồ đấu nối chi tiết: `docs/so-do-ket-noi.md`, sơ đồ nguyên l�
 
 ### 1. Máy chủ
 
-Cần .NET SDK 10. Tạo file `server/secrets/gemini.txt` chứa API key Gemini (1 dòng), rồi:
+Cần .NET SDK 10. Tạo trong `server/secrets/` các file chứa API key (mỗi file 1 dòng): `openrouter.txt` (OpenRouter)
+và `gemini.txt` (Gemini, dùng làm dự phòng), rồi:
 
 ```
 cd server
-dotnet run --project src/TranslatorProxy --no-launch-profile -- --Gemini:Enabled=true --History:Enabled=true
+dotnet run --project src/TranslatorProxy --no-launch-profile -- --OpenRouter:Enabled=true --Gemini:Enabled=true --History:Enabled=true
 ```
+
+Máy chủ nghe ở cổng 8000. Khi chạy trên VPS cần mở cổng 8000 (TCP) trên tường lửa và đặt `SERVER_HOST` trong
+`secrets.h` của robot là IP của VPS.
 
 Chạy kiểm thử: `dotnet test tests/TranslatorProxy.Tests`.
 
