@@ -5,7 +5,10 @@ import 'package:translator/api/api_client.dart';
 import 'package:translator/api/connection.dart';
 import 'package:translator/api/models.dart';
 import 'package:translator/screens/connect_screen.dart';
+import 'package:translator/screens/wifi_setup_screen.dart';
 import 'package:translator/storage/connection_store.dart';
+
+import 'helpers.dart';
 
 const robot = RobotInfo(id: 'robot-01', online: true, state: 'idle', volume: 100, direction: 'auto');
 
@@ -71,5 +74,24 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Nhập khoá ứng dụng'), findsOneWidget);
     expect(calls, 0);
+  });
+
+  testWidgets('bluetooth setup button opens the WiFi setup screen', (tester) async {
+    await tester.pumpWidget(MaterialApp(
+      home: ConnectScreen(store: ConnectionStore(), onConnected: (_) {}, ble: FakeRobotBle(found: const [])),
+    ));
+    await tester.ensureVisible(find.byKey(const Key('wifi-setup')));
+    await tester.tap(find.byKey(const Key('wifi-setup')));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 500));
+    expect(find.byType(WifiSetupScreen), findsOneWidget);
+    expect(find.text('Cài WiFi cho robot'), findsOneWidget);
+    await tester.pumpWidget(const SizedBox());
+    await tester.pump(const Duration(seconds: 16));
+  });
+
+  testWidgets('no bluetooth button without ble', (tester) async {
+    await tester.pumpWidget(MaterialApp(home: ConnectScreen(store: ConnectionStore(), onConnected: (_) {})));
+    expect(find.byKey(const Key('wifi-setup')), findsNothing);
   });
 }

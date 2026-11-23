@@ -5,10 +5,11 @@ import '../api/models.dart';
 import '../push/push_settings.dart';
 
 class ControlScreen extends StatefulWidget {
-  const ControlScreen({super.key, required this.api, this.push});
+  const ControlScreen({super.key, required this.api, this.push, this.onWifiSetup});
 
   final ApiClient api;
   final PushSettings? push;
+  final VoidCallback? onWifiSetup;
 
   @override
   State<ControlScreen> createState() => _ControlScreenState();
@@ -163,6 +164,18 @@ class _ControlScreenState extends State<ControlScreen> {
           icon: const Icon(Icons.record_voice_over),
           label: const Text('Robot nói'),
         ),
+        if (widget.onWifiSetup != null) ...[
+          const SizedBox(height: 24),
+          ListTile(
+            key: const Key('wifi-setup'),
+            contentPadding: EdgeInsets.zero,
+            leading: const Icon(Icons.bluetooth),
+            title: const Text('Cài WiFi cho robot'),
+            subtitle: const Text('Qua Bluetooth, khi robot đang ở chế độ cài đặt'),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: widget.onWifiSetup,
+          ),
+        ],
       ],
     );
   }

@@ -3,7 +3,9 @@ import 'package:flutter/material.dart';
 import '../api/api_client.dart';
 import '../api/connection.dart';
 import '../api/models.dart';
+import '../ble/robot_ble.dart';
 import '../storage/connection_store.dart';
+import 'wifi_setup_screen.dart';
 
 typedef ConnectionCheck = Future<RobotInfo> Function(Connection connection);
 
@@ -22,11 +24,13 @@ class ConnectScreen extends StatefulWidget {
     required this.store,
     required this.onConnected,
     this.check = checkConnection,
+    this.ble,
   });
 
   final ConnectionStore store;
   final ValueChanged<Connection> onConnected;
   final ConnectionCheck check;
+  final RobotBle? ble;
 
   @override
   State<ConnectScreen> createState() => _ConnectScreenState();
@@ -100,6 +104,17 @@ class _ConnectScreenState extends State<ConnectScreen> {
             onPressed: _busy ? null : _connect,
             child: Text(_busy ? 'Đang kiểm tra…' : 'Kết nối'),
           ),
+          if (widget.ble != null) ...[
+            const SizedBox(height: 12),
+            OutlinedButton.icon(
+              key: const Key('wifi-setup'),
+              icon: const Icon(Icons.bluetooth),
+              label: const Text('Cài WiFi qua Bluetooth'),
+              onPressed: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(builder: (_) => WifiSetupScreen(ble: widget.ble!)),
+              ),
+            ),
+          ],
         ],
       ),
     );

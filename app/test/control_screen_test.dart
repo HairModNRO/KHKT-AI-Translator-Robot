@@ -100,4 +100,14 @@ void main() {
     expect(push.perSentence, isFalse);
     expect(topics.calls.last, '-robot-01-cau');
   });
+
+  testWidgets('wifi setup tile calls back', (tester) async {
+    var opened = 0;
+    final api = ApiClient(testConnection, client: MockClient((r) async => jsonResponse(robotJson())));
+    await tester.pumpWidget(MaterialApp(home: Scaffold(body: ControlScreen(api: api, onWifiSetup: () => opened++))));
+    await tester.pumpAndSettle();
+    await tester.scrollUntilVisible(find.byKey(const Key('wifi-setup')), 200, scrollable: find.byType(Scrollable).first);
+    await tester.tap(find.byKey(const Key('wifi-setup')));
+    expect(opened, 1);
+  });
 }

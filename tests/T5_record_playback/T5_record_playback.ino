@@ -5,11 +5,14 @@
 #include <esp_wifi.h>
 #include "secrets.h"
 #include "connected_vi.h"
+#include "robot_config.h"
+#include "ble_setup.h"
 
 const int MIC_SCK = 32, MIC_WS = 25, MIC_SD = 33;
 const int SPK_BCLK = 18, SPK_LRC = 19, SPK_DIN = 21;
 const int BTN_A = 26, BTN_B = 27;
 const int LED_RED = 16, LED_GREEN = 17;
+const char* FW_VERSION = "t5-api-5";
 
 const uint32_t FS = 16000;
 const int FRAME = 512;
@@ -22,6 +25,7 @@ const float SPK_CEIL = 1.00f * 32767.0f;
 const int FADE = 80;
 const size_t MIC_FIFO_BYTES = 32768;
 const size_t SPK_FIFO_SIZES[] = {98304, 65536, 32768};
+const size_t SPK_HEAP_RESERVE = 110000;
 const size_t SPK_PREBUF_BYTES = FS * 300 / 1000 / 2;
 const int16_t ADPCM_STEP[89] = {
   7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 19, 21, 23, 25, 28, 31, 34, 37, 41, 45, 50, 55, 60, 66, 73, 80, 88, 97,
@@ -74,6 +78,8 @@ uint32_t recStart = 0, recSamples = 0, ttsBytes = 0, ttsEndMs = 0;
 bool announceDue = false;
 uint32_t wsUpMs = 0;
 char bootId[9] = "";
+RobotConfig cfg;
+bool wifiEverUp = false;
 
 struct Biquad {
   float b0, b1, b2, a1, a2, x1 = 0, x2 = 0, y1 = 0, y2 = 0;
@@ -328,13 +334,13 @@ void onWs(WStype_t type, uint8_t* payload, size_t len) {
       wsUp = true;
       wsUpMs = millis();
       announceDue = true;
-      Serial.printf("[WS] da noi server %s:%d\n", SERVER_HOST, SERVER_PORT);
+      Serial.printf("[WS] da noi server %s:%d\n", cfg.host.c_str(), cfg.port);
       {
         if (!bootId[0]) snprintf(bootId, sizeof(bootId), "%08lx", (unsigned long)esp_random());
         char hello[128];
         snprintf(hello, sizeof(hello),
-                 "{\"type\":\"hello\",\"fw\":\"t5-api-4\",\"codec\":\"ima-adpcm\",\"buf\":%u,\"boot\":\"%s\"}",
-                 (unsigned)spkFifoBytes, bootId);
+                 "{\"type\":\"hello\",\"fw\":\"%s\",\"codec\":\"ima-adpcm\",\"buf\":%u,\"boot\":\"%s\"}",
+                 FW_VERSION, (unsigned)spkFifoBytes, bootId);
         ws.sendTXT(hello);
         Serial.printf("[WS] boot %s\n", bootId);
       }
@@ -404,6 +410,31 @@ void updateLeds() {
   digitalWrite(LED_GREEN, green);
 }
 
+bool heldAtBoot() {
+  if (digitalRead(BTN_A) == HIGH && digitalRead(BTN_B) == HIGH) return false;
+  Serial.println("[NUT] dang giu nut luc bat - giu 3 giay de vao che do cai WiFi");
+  uint32_t t = millis();
+  while (millis() - t < 3000) {
+    if (digitalRead(BTN_A) == HIGH && digitalRead(BTN_B) == HIGH) return false;
+    digitalWrite(LED_RED, (millis() / 100) % 2);
+    delay(10);
+  }
+  return true;
+}
+
+void checkWifiSetup() {
+  if (wifiEverUp) return;
+  if (WiFi.status() == WL_CONNECTED) {
+    wifiEverUp = true;
+    return;
+  }
+  if (millis() < 30000) return;
+  Serial.println("[WIFI] 30 giay chua vao duoc WiFi -> khoi dong lai vao che do cai WiFi qua Bluetooth");
+  setSetupFlag();
+  delay(100);
+  ESP.restart();
+}
+
 void setup() {
   Serial.begin(115200);
   delay(500);
@@ -412,6 +443,21 @@ void setup() {
   pinMode(BTN_B, INPUT_PULLUP);
   pinMode(LED_RED, OUTPUT);
   pinMode(LED_GREEN, OUTPUT);
+  RobotConfig defaults;
+  defaults.ssid = WIFI_SSID;
+  defaults.pass = WIFI_PASS;
+  defaults.host = SERVER_HOST;
+  defaults.port = SERVER_PORT;
+  cfg = loadConfig(defaults);
+  bool flagged = takeSetupFlag();
+  if (flagged || heldAtBoot()) {
+    for (int pin : {SPK_BCLK, SPK_LRC, SPK_DIN}) {
+      pinMode(pin, OUTPUT);
+      digitalWrite(pin, LOW);
+    }
+    runBleSetup(cfg, ROBOT_ID, FW_VERSION, LED_RED, LED_GREEN);
+  }
+  btMemRelease(BT_MODE_BTDM);
 
   mic.setPort(I2S_NUM_0);
   mic.setPins(MIC_SCK, MIC_WS, -1, MIC_SD);
@@ -427,7 +473,10 @@ void setup() {
   }
   micFifo = xStreamBufferCreate(MIC_FIFO_BYTES, 1);
   xTaskCreatePinnedToCore(micTask, "mic", 4096, nullptr, 5, nullptr, 1);
-  for (size_t s : SPK_FIFO_SIZES) {
+  size_t heapBeforeSpk = ESP.getFreeHeap();
+  for (size_t i = 0; i < 3; i++) {
+    size_t s = SPK_FIFO_SIZES[i];
+    if (i < 2 && heapBeforeSpk < s + SPK_HEAP_RESERVE) continue;
     spkFifo = xStreamBufferCreate(s, 1);
     if (spkFifo) { spkFifoBytes = s; break; }
   }
@@ -435,7 +484,7 @@ void setup() {
     Serial.println("LOI: khong du RAM cho dem loa");
     while (true) delay(1000);
   }
-  Serial.printf("[LOA] dem phat %u byte (~%u ms)\n", (unsigned)spkFifoBytes, (unsigned)(spkFifoBytes * 2000 / FS));
+  Serial.printf("[LOA] dem phat %u byte (~%u ms), RAM truoc do %u\n", (unsigned)spkFifoBytes, (unsigned)(spkFifoBytes * 2000 / FS), (unsigned)heapBeforeSpk);
   xTaskCreatePinnedToCore(spkTask, "spk", 4096, nullptr, 4, nullptr, 1);
 
   btStop();
@@ -443,9 +492,9 @@ void setup() {
   WiFi.setSleep(false);
   esp_wifi_set_protocol(WIFI_IF_STA, WIFI_PROTOCOL_11G | WIFI_PROTOCOL_11N);
   esp_wifi_set_bandwidth(WIFI_IF_STA, WIFI_BW_HT20);
-  WiFi.begin(WIFI_SSID, WIFI_PASS);
+  WiFi.begin(cfg.ssid.c_str(), cfg.pass.c_str());
   WiFi.setTxPower(WIFI_POWER_11dBm);
-  Serial.printf("[WIFI] dang noi \"%s\"", WIFI_SSID);
+  Serial.printf("[WIFI] dang noi \"%s\"", cfg.ssid.c_str());
   uint32_t t = millis();
   while (WiFi.status() != WL_CONNECTED && millis() - t < 20000) {
     delay(250);
@@ -459,12 +508,12 @@ void setup() {
   Serial.printf("[RAM] con trong %u byte\n", ESP.getFreeHeap());
 
   String path = String("/ws/robot?id=") + ROBOT_ID;
-  ws.begin(SERVER_HOST, SERVER_PORT, path.c_str());
+  ws.begin(cfg.host.c_str(), cfg.port, path.c_str());
   ws.setExtraHeaders("X-Robot-Key: " ROBOT_KEY);
   ws.onEvent(onWs);
   ws.setReconnectInterval(2000);
   ws.enableHeartbeat(15000, 5000, 2);
-  Serial.printf("[WS] dang noi ws://%s:%d%s\n", SERVER_HOST, SERVER_PORT, path.c_str());
+  Serial.printf("[WS] dang noi ws://%s:%d%s\n", cfg.host.c_str(), cfg.port, path.c_str());
 }
 
 void loop() {
@@ -486,6 +535,7 @@ void loop() {
     announceDue = false;
     playConnected();
   }
+  checkWifiSetup();
   updateLeds();
   adjustTxPower();
   delay(1);
