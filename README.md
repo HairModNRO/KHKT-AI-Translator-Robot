@@ -47,7 +47,10 @@ Sơ đồ đấu nối chi tiết: `docs/so-do-ket-noi.md`, sơ đồ nguyên l�
 | `T3_mic` | Kiểm tra micro INMP441, đo mức âm |
 | `T4_speaker` | Kiểm tra ampli và loa bằng âm sin |
 | `T5_loop_3s` | Thu 3 giây rồi phát lại để thử micro và loa cùng lúc |
-| `T5_record_playback` | **Firmware chính của robot**: kết nối WiFi và máy chủ, giữ nút để thu âm, nén IMA ADPCM, gửi lên máy chủ, nhận và phát bản dịch qua bộ đệm 12 giây, điều khiển đèn, mã `boot` mỗi lần khởi động |
+| `T5_record_playback` | **Firmware chính của robot**: kết nối WiFi và máy chủ, giữ nút để thu âm, nén IMA ADPCM, gửi lên máy chủ, nhận và phát bản dịch qua bộ đệm loa (tự chọn theo RAM còn trống), điều khiển đèn, mã `boot` mỗi lần khởi động; đọc WiFi và địa chỉ máy chủ đã lưu trong bộ nhớ |
+| `T5_record_playback/ble_setup.cpp` | Chế độ cài WiFi qua Bluetooth: giữ nút nói 3 giây lúc cắm điện hoặc 30 giây không vào được WiFi; robot phát tên `Robot-01`, quét WiFi xung quanh, nhận cấu hình từ app, thử kết nối rồi lưu |
+| `T5_record_playback/robot_config.h` | Đọc, kiểm tra và lưu cấu hình WiFi + máy chủ (JSON, bộ nhớ NVS) |
+| `T7_test_cau_hinh` | Sketch tự kiểm tra phần cấu hình, chạy trên bo và in PASS/FAIL |
 
 ### Máy chủ C# (`server/src/TranslatorProxy/`)
 
@@ -80,6 +83,7 @@ Sơ đồ đấu nối chi tiết: `docs/so-do-ket-noi.md`, sơ đồ nguyên l�
 | `lib/screens/history_screen.dart`, `lib/audio/history_player.dart` | Lịch sử hội thoại: tìm kiếm, tải thêm, bấm để nghe lại |
 | `lib/screens/control_screen.dart` | Điều khiển robot: âm lượng, chiều dịch, gõ câu cho robot đọc, bật/tắt thông báo từng câu |
 | `lib/push/` | Nhận thông báo đẩy: xin quyền, đăng ký kênh thông báo của robot |
+| `lib/ble/`, `lib/screens/wifi_setup_screen.dart` | Cài WiFi cho robot qua Bluetooth: tìm `Robot-01`, chọn mạng, gửi mật khẩu (mã hoá), xem kết quả |
 
 ### Sidecar offline (`server/offline/`, Python)
 
@@ -117,8 +121,9 @@ Chạy kiểm thử: `dotnet test tests/TranslatorProxy.Tests`.
 ### 2. Firmware
 
 Chép `tests/T5_record_playback/secrets.h.example` thành `secrets.h`, điền tên WiFi, mật khẩu, IP máy chủ và khoá
-robot. Mở `T5_record_playback.ino` bằng Arduino IDE (board ESP32 Dev Module, thư viện WebSockets của Links2004) và
-nạp vào bo.
+robot (đây là giá trị mặc định; WiFi và máy chủ đổi được sau bằng app qua Bluetooth). Mở `T5_record_playback.ino`
+bằng Arduino IDE: board ESP32 Dev Module, **Partition Scheme: Huge APP (3MB No OTA)**, thư viện WebSockets của
+Links2004 và ArduinoJson 7, rồi nạp vào bo.
 
 ### 3. Ứng dụng iPhone
 
