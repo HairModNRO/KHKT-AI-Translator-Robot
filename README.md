@@ -66,7 +66,7 @@ Sơ đồ đấu nối chi tiết: `docs/so-do-ket-noi.md`, sơ đồ nguyên l�
 | `Pipeline/Offline/` | Chế độ mất mạng: tra kho câu có sẵn, gọi sidecar offline, tự chuyển giữa online và offline |
 | `History/` | Ngữ cảnh 20 câu gần nhất cho mỗi robot, lưu lịch sử vào SQLite, cache giọng đọc, học các cặp câu đã dịch |
 | `Dashboard/` | API cho ứng dụng điện thoại: xác thực khoá app (`X-App-Key`), sự kiện trực tiếp qua `/ws/app`, lịch sử hội thoại và nghe lại giọng đọc, đổi âm lượng / chiều dịch, gửi câu cho robot đọc |
-| `Notify/` | Giao diện gửi thông báo (dự phòng cho ứng dụng điện thoại) |
+| `Notify/` | Thông báo đẩy qua Firebase Cloud Messaging: mỗi câu dịch, robot mất kết nối quá 20 giây và kết nối lại |
 
 ### Ứng dụng iPhone (`app/`, Flutter)
 
@@ -78,7 +78,8 @@ Sơ đồ đấu nối chi tiết: `docs/so-do-ket-noi.md`, sơ đồ nguyên l�
 | `lib/screens/connect_screen.dart` | Màn hình kết nối: nhập địa chỉ máy chủ và khoá app |
 | `lib/screens/live_screen.dart` | Trạng thái robot và hội thoại hiện ngay khi robot dịch |
 | `lib/screens/history_screen.dart`, `lib/audio/history_player.dart` | Lịch sử hội thoại: tìm kiếm, tải thêm, bấm để nghe lại |
-| `lib/screens/control_screen.dart` | Điều khiển robot: âm lượng, chiều dịch, gõ câu cho robot đọc |
+| `lib/screens/control_screen.dart` | Điều khiển robot: âm lượng, chiều dịch, gõ câu cho robot đọc, bật/tắt thông báo từng câu |
+| `lib/push/` | Nhận thông báo đẩy: xin quyền, đăng ký kênh thông báo của robot |
 
 ### Sidecar offline (`server/offline/`, Python)
 
@@ -121,7 +122,8 @@ nạp vào bo.
 
 ### 3. Ứng dụng iPhone
 
-Cần Mac có Xcode và Flutter. Chạy `cd app && flutter run`, chọn Team ký ứng dụng trong Xcode. Mở app, nhập địa chỉ
+Cần Mac có Xcode và Flutter 3.44 trở lên. Chép `GoogleService-Info.plist` của project Firebase vào `app/ios/Runner/`
+(xem `docs/push-setup.md`), rồi chạy `cd app && flutter run`, chọn Team ký ứng dụng trong Xcode. Mở app, nhập địa chỉ
 máy chủ (ví dụ `http://<IP>:<cổng>`) và khoá app trong `server/secrets/app.txt`.
 
 ### 4. Chế độ offline (tuỳ chọn)
