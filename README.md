@@ -65,7 +65,20 @@ Sơ đồ đấu nối chi tiết: `docs/so-do-ket-noi.md`, sơ đồ nguyên l�
 | `Pipeline/Azure/`, `Pipeline/Google/` | Các nhà cung cấp thay thế (Azure Speech, Google Cloud) |
 | `Pipeline/Offline/` | Chế độ mất mạng: tra kho câu có sẵn, gọi sidecar offline, tự chuyển giữa online và offline |
 | `History/` | Ngữ cảnh 20 câu gần nhất cho mỗi robot, lưu lịch sử vào SQLite, cache giọng đọc, học các cặp câu đã dịch |
+| `Dashboard/` | API cho ứng dụng điện thoại: xác thực khoá app (`X-App-Key`), sự kiện trực tiếp qua `/ws/app`, lịch sử hội thoại và nghe lại giọng đọc, đổi âm lượng / chiều dịch, gửi câu cho robot đọc |
 | `Notify/` | Giao diện gửi thông báo (dự phòng cho ứng dụng điện thoại) |
+
+### Ứng dụng iPhone (`app/`, Flutter)
+
+| File | Chức năng |
+|---|---|
+| `lib/api/` | Kết nối máy chủ: địa chỉ, khoá app, gọi API, đọc dữ liệu trả về |
+| `lib/storage/connection_store.dart` | Lưu địa chỉ máy chủ và khoá app an toàn trong Keychain |
+| `lib/live/live_events.dart` | Nhận sự kiện trực tiếp qua WebSocket, tự nối lại khi rớt mạng |
+| `lib/screens/connect_screen.dart` | Màn hình kết nối: nhập địa chỉ máy chủ và khoá app |
+| `lib/screens/live_screen.dart` | Trạng thái robot và hội thoại hiện ngay khi robot dịch |
+| `lib/screens/history_screen.dart`, `lib/audio/history_player.dart` | Lịch sử hội thoại: tìm kiếm, tải thêm, bấm để nghe lại |
+| `lib/screens/control_screen.dart` | Điều khiển robot: âm lượng, chiều dịch, gõ câu cho robot đọc |
 
 ### Sidecar offline (`server/offline/`, Python)
 
@@ -81,6 +94,7 @@ Sơ đồ đấu nối chi tiết: `docs/so-do-ket-noi.md`, sơ đồ nguyên l�
 
 - `FakeRobot`: giả lập robot gửi file WAV lên máy chủ để thử mà không cần phần cứng.
 - `make_connected_clip.py`: tạo câu "Đã kết nối thành công" nạp sẵn vào firmware.
+- `vps/install-service.ps1`, `vps/update.ps1`: cài và cập nhật máy chủ thành Windows Service trên VPS, tự quay về bản cũ nếu bản mới lỗi.
 
 ## Cách chạy
 
@@ -94,8 +108,8 @@ cd server
 dotnet run --project src/TranslatorProxy --no-launch-profile -- --OpenRouter:Enabled=true --Gemini:Enabled=true --History:Enabled=true
 ```
 
-Máy chủ nghe ở cổng 8000. Khi chạy trên VPS cần mở cổng 8000 (TCP) trên tường lửa và đặt `SERVER_HOST` trong
-`secrets.h` của robot là IP của VPS.
+Máy chủ nghe ở cổng 8000. Chạy trên VPS Windows (dạng service, khởi động cùng máy): xem `docs/vps-deploy.md`.
+Đặt `SERVER_HOST` / `SERVER_PORT` trong `secrets.h` của robot là IP và cổng của VPS.
 
 Chạy kiểm thử: `dotnet test tests/TranslatorProxy.Tests`.
 
@@ -105,6 +119,11 @@ Chép `tests/T5_record_playback/secrets.h.example` thành `secrets.h`, điền t
 robot. Mở `T5_record_playback.ino` bằng Arduino IDE (board ESP32 Dev Module, thư viện WebSockets của Links2004) và
 nạp vào bo.
 
-### 3. Chế độ offline (tuỳ chọn)
+### 3. Ứng dụng iPhone
+
+Cần Mac có Xcode và Flutter. Chạy `cd app && flutter run`, chọn Team ký ứng dụng trong Xcode. Mở app, nhập địa chỉ
+máy chủ (ví dụ `http://<IP>:<cổng>`) và khoá app trong `server/secrets/app.txt`.
+
+### 4. Chế độ offline (tuỳ chọn)
 
 Xem `server/offline/README.md`, sau đó chạy máy chủ thêm `--Offline:Enabled=true`.
