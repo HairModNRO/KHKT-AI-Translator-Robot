@@ -14,7 +14,7 @@ public class ConversationSocketTests
     {
         public readonly ConcurrentQueue<int> HistoryCounts = new();
         int _n;
-        public Task<SttResult> TranscribeAsync(short[] pcm, string? lang, IReadOnlyList<ContextTurn> history, CancellationToken ct)
+        public Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<ContextTurn> history, CancellationToken ct)
         {
             HistoryCounts.Enqueue(history.Count);
             return Task.FromResult(new SttResult($"Câu số {Interlocked.Increment(ref _n)}", "vi"));

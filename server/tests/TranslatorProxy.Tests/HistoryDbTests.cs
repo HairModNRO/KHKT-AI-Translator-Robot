@@ -13,6 +13,20 @@ public class HistoryDbTests
         ? new("robot-01", "b1", DateTimeOffset.UtcNow, "vi", vi, "en", en, route, 1200)
         : new("robot-01", "b1", DateTimeOffset.UtcNow, "en", en, "vi", vi, route, 1200);
 
+    [Fact]
+    public async Task ForeignPair_IsStoredButNotLearned()
+    {
+        string path = TempDb();
+        await using (var h = new HistoryDb(path, NullLogger.Instance))
+        {
+            h.Add(new HistoryEntry("robot-01", "b1", DateTimeOffset.UtcNow, "vi", "Xin chào", "ko", "안녕하세요", "openrouter", 1200));
+            h.Add(new HistoryEntry("robot-01", "b1", DateTimeOffset.UtcNow, "ja", "こんにちは", "vi", "Xin chào", "openrouter", 1200));
+            await h.FlushAsync();
+        }
+        Assert.Equal(2, Scalar(path, "SELECT COUNT(*) FROM utterances"));
+        Assert.Equal(0, Scalar(path, "SELECT COUNT(*) FROM phrases"));
+    }
+
     static long Scalar(string path, string sql)
     {
         using var db = new SqliteConnection($"Data Source={path};Pooling=False");

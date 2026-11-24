@@ -5,6 +5,7 @@ import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:translator/api/api_client.dart';
 import 'package:translator/api/connection.dart';
+import 'package:translator/api/models.dart';
 
 import 'helpers.dart';
 
@@ -28,7 +29,8 @@ void main() {
         'online': true,
         'state': 'speaking',
         'volume': 70,
-        'direction': 'vi-en',
+        'direction': 'from-vi',
+        'target': 'ko',
         'fw': '1.2',
         'boot': 'b1',
       });
@@ -39,7 +41,8 @@ void main() {
     expect(info.online, isTrue);
     expect(info.state, 'speaking');
     expect(info.volume, 70);
-    expect(info.direction, 'vi-en');
+    expect(info.direction, 'from-vi');
+    expect(info.target, 'ko');
     expect(info.fw, '1.2');
     expect(info.boot, 'b1');
   });
@@ -92,6 +95,12 @@ void main() {
     );
   });
 
+  test('settings errors have Vietnamese messages', () {
+    expect(const ApiException(400, 'lang_unsupported').message, 'Ngôn ngữ này chưa đọc được ở chế độ hiện tại');
+    expect(const ApiException(400, 'target_invalid').message, 'Ngôn ngữ của khách không hợp lệ');
+    expect(const ApiException(400, 'direction_invalid').message, 'Chiều dịch không hợp lệ');
+  });
+
   test('network failure becomes status 0', () async {
     final api = ApiClient(testConnection, client: MockClient((r) async => throw http.ClientException('down')));
     await expectLater(
@@ -102,20 +111,26 @@ void main() {
     );
   });
 
+  test('RobotInfo without target defaults to English', () {
+    final info = RobotInfo.fromJson({'id': 'robot-01', 'online': true, 'state': 'idle', 'volume': 70, 'direction': 'auto'});
+    expect(info.target, 'en');
+  });
+
   test('putSettings and say send JSON bodies', () async {
     final seen = <http.Request>[];
     final api = ApiClient(testConnection, client: MockClient((r) async {
       seen.add(r);
       return r.method == 'PUT'
-          ? jsonResponse({'volume': 40, 'direction': 'en-vi'})
+          ? jsonResponse({'volume': 40, 'direction': 'to-vi', 'target': 'ko'})
           : jsonResponse({'ok': true, 'ms': 900});
     }));
-    final s = await api.putSettings('robot-01', volume: 40);
+    final s = await api.putSettings('robot-01', volume: 40, target: 'ko');
     expect(s.volume, 40);
-    expect(s.direction, 'en-vi');
+    expect(s.direction, 'to-vi');
+    expect(s.target, 'ko');
     expect(seen[0].method, 'PUT');
     expect(seen[0].url.path, '/api/robots/robot-01/settings');
-    expect(jsonDecode(seen[0].body), {'volume': 40});
+    expect(jsonDecode(seen[0].body), {'volume': 40, 'target': 'ko'});
     await api.say('robot-01', 'Xin chào', 'vi');
     expect(seen[1].method, 'POST');
     expect(seen[1].url.path, '/api/robots/robot-01/say');

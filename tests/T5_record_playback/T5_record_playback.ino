@@ -12,7 +12,7 @@ const int MIC_SCK = 32, MIC_WS = 25, MIC_SD = 33;
 const int SPK_BCLK = 18, SPK_LRC = 19, SPK_DIN = 21;
 const int BTN_A = 26, BTN_B = 27;
 const int LED_RED = 16, LED_GREEN = 17;
-const char* FW_VERSION = "t5-api-5";
+const char* FW_VERSION = "t5-api-6";
 
 const uint32_t FS = 16000;
 const int FRAME = 512;
@@ -80,6 +80,10 @@ uint32_t wsUpMs = 0;
 char bootId[9] = "";
 RobotConfig cfg;
 bool wifiEverUp = false;
+const uint16_t PHONE_PORT = 14445;
+const uint32_t SWITCH_MS = 10000;
+bool usePhone = false;
+uint32_t wsDownMs = 0;
 
 struct Biquad {
   float b0, b1, b2, a1, a2, x1 = 0, x2 = 0, y1 = 0, y2 = 0;
@@ -334,7 +338,7 @@ void onWs(WStype_t type, uint8_t* payload, size_t len) {
       wsUp = true;
       wsUpMs = millis();
       announceDue = true;
-      Serial.printf("[WS] da noi server %s:%d\n", cfg.host.c_str(), cfg.port);
+      Serial.printf("[WS] da noi %s\n", usePhone ? "iPhone" : "VPS");
       {
         if (!bootId[0]) snprintf(bootId, sizeof(bootId), "%08lx", (unsigned long)esp_random());
         char hello[128];
@@ -346,7 +350,10 @@ void onWs(WStype_t type, uint8_t* payload, size_t len) {
       }
       break;
     case WStype_DISCONNECTED:
-      if (wsUp) Serial.println("[WS] mat ket noi, dang thu lai...");
+      if (wsUp) {
+        Serial.println("[WS] mat ket noi, dang thu lai...");
+        wsDownMs = millis();
+      }
       if (recording) needRelease = true;
       wsUp = recording = speaking = false;
       capturing = false;
@@ -366,6 +373,28 @@ void onWs(WStype_t type, uint8_t* payload, size_t len) {
     default:
       break;
   }
+}
+
+void connectServer() {
+  String host = usePhone ? WiFi.gatewayIP().toString() : cfg.host;
+  uint16_t port = usePhone ? PHONE_PORT : cfg.port;
+  String path = String("/ws/robot?id=") + ROBOT_ID;
+  ws.disconnect();
+  ws.begin(host.c_str(), port, path.c_str());
+  ws.setExtraHeaders("X-Robot-Key: " ROBOT_KEY);
+  ws.onEvent(onWs);
+  ws.setReconnectInterval(2000);
+  ws.enableHeartbeat(15000, 5000, 2);
+  wsDownMs = millis();
+  Serial.printf("[WS] dang noi %s ws://%s:%d%s\n", usePhone ? "iPhone" : "VPS", host.c_str(), port, path.c_str());
+}
+
+void switchServer() {
+  if (wsUp) return;
+  if (WiFi.status() != WL_CONNECTED) { wsDownMs = millis(); return; }
+  if (millis() - wsDownMs < SWITCH_MS) return;
+  usePhone = !usePhone;
+  connectServer();
 }
 
 bool buttonPressed() {
@@ -406,7 +435,8 @@ void updateLeds() {
   bool clipFlash = recording && ms - lastClipMs < 300 && (ms / 50) % 2;
   digitalWrite(LED_RED, recording && !clipFlash);
   bool translating = !strcmp(state, "translating");
-  bool green = recording ? false : translating ? (ms / 100) % 2 : (speaking || canStart());
+  bool ready = canStart() && (!usePhone || (ms / 1000) % 2);
+  bool green = recording ? false : translating ? (ms / 100) % 2 : (speaking || ready);
   digitalWrite(LED_GREEN, green);
 }
 
@@ -507,13 +537,7 @@ void setup() {
     Serial.println("\n[WIFI] CHUA NOI DUOC - van chay, se tu thu lai");
   Serial.printf("[RAM] con trong %u byte\n", ESP.getFreeHeap());
 
-  String path = String("/ws/robot?id=") + ROBOT_ID;
-  ws.begin(cfg.host.c_str(), cfg.port, path.c_str());
-  ws.setExtraHeaders("X-Robot-Key: " ROBOT_KEY);
-  ws.onEvent(onWs);
-  ws.setReconnectInterval(2000);
-  ws.enableHeartbeat(15000, 5000, 2);
-  Serial.printf("[WS] dang noi ws://%s:%d%s\n", cfg.host.c_str(), cfg.port, path.c_str());
+  connectServer();
 }
 
 void loop() {
@@ -531,6 +555,7 @@ void loop() {
     }
   }
   ws.loop();
+  switchServer();
   if (announceDue && wsUp && !recording && !speaking && millis() - wsUpMs > 1000) {
     announceDue = false;
     playConnected();

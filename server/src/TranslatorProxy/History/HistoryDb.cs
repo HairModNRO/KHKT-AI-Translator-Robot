@@ -4,6 +4,7 @@ using System.Threading.Channels;
 using Microsoft.Data.Sqlite;
 using TranslatorProxy.Audio;
 using TranslatorProxy.Pipeline.Offline;
+using TranslatorProxy.Robots;
 
 namespace TranslatorProxy.History;
 
@@ -88,7 +89,7 @@ public sealed class HistoryDb : IAsyncDisposable
             cmd.Parameters.AddWithValue("$ms", e.AudioMs);
             cmd.ExecuteNonQuery();
         }
-        if (e.Route is "gemini" or "openrouter") Learn(db, e);
+        if (e.Route is "gemini" or "openrouter" && Languages.IsViEn(e.SourceLang, e.TargetLang)) Learn(db, e);
         tx.Commit();
     });
 

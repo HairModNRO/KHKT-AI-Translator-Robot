@@ -19,6 +19,7 @@ dependencies:
   firebase_core: ^5.2.0
   firebase_messaging: ^17.1.0
   flutter_blue_plus: ^2.3.15
+  unorm_dart: ^0.3.3
 
 dev_dependencies:
   flutter_test:

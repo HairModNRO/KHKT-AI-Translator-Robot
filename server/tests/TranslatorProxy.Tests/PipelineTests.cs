@@ -6,12 +6,12 @@ namespace TranslatorProxy.Tests;
 public class MockProviderTests
 {
     [Theory]
-    [InlineData("vi", "Xin chào, đây là câu thử (1000 ms)", "vi")]
-    [InlineData("en", "Hello, this is a test sentence (1000 ms)", "en")]
-    [InlineData(null, "Xin chào, đây là câu thử (1000 ms)", "vi")]
-    public async Task Stt_ReturnsSampleSentenceWithDuration(string? lang, string expected, string expectedLang)
+    [InlineData("from-vi", "Xin chào, đây là câu thử (1000 ms)", "vi")]
+    [InlineData("to-vi", "Hello, this is a test sentence (1000 ms)", "en")]
+    [InlineData("auto", "Xin chào, đây là câu thử (1000 ms)", "vi")]
+    public async Task Stt_ReturnsSampleSentenceWithDuration(string direction, string expected, string expectedLang)
     {
-        var r = await new MockSpeechToText().TranscribeAsync(new short[16000], lang, [], default);
+        var r = await new MockSpeechToText().TranscribeAsync(new short[16000], new RobotSettings(direction, false, 100), [], default);
         Assert.Equal(new SttResult(expected, expectedLang), r);
     }
 
@@ -20,6 +20,18 @@ public class MockProviderTests
     [InlineData("en", "vi", "[VI] abc")]
     public async Task Translator_PrefixesTargetLang(string from, string to, string expected) =>
         Assert.Equal(new Translation(expected, "mock"), await new MockTranslator().TranslateAsync("abc", from, to, default));
+
+    [Fact]
+    public async Task LegacyProviders_RejectForeignLanguages()
+    {
+        var mt = await Assert.ThrowsAsync<NotSupportedException>(() => new MockTranslator().TranslateAsync("abc", "vi", "ko", default));
+        Assert.Equal("ngôn ngữ ko chưa hỗ trợ ở chế độ này", mt.Message);
+        await Assert.ThrowsAsync<NotSupportedException>(() => new MockTextToSpeech().SynthesizeAsync("abc", "ja", default));
+        var azure = new TranslatorProxy.Pipeline.Azure.AzureSpeechTranslator(
+            Microsoft.Extensions.Options.Options.Create(new TranslatorProxy.Pipeline.Azure.AzureOptions()),
+            Microsoft.Extensions.Logging.Abstractions.NullLogger<TranslatorProxy.Pipeline.Azure.AzureSpeechTranslator>.Instance);
+        await Assert.ThrowsAsync<NotSupportedException>(() => azure.TranslateAsync("abc", "vi", "ko", default));
+    }
 
     [Fact]
     public async Task Tts_BeepPerWord_ThenSilence()
@@ -56,7 +68,7 @@ public class TranslationPipelineTests
 
     sealed class EnglishStt(string lang = "en") : ISpeechToText
     {
-        public Task<SttResult> TranscribeAsync(short[] pcm, string? l, IReadOnlyList<TranslatorProxy.History.ContextTurn> history, CancellationToken ct) =>
+        public Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<TranslatorProxy.History.ContextTurn> history, CancellationToken ct) =>
             Task.FromResult(new SttResult("Hello there", lang));
     }
 
@@ -87,7 +99,7 @@ public class PipelineHistoryTests
     sealed class HistorySpyStt : ISpeechToText
     {
         public IReadOnlyList<TranslatorProxy.History.ContextTurn>? Seen;
-        public Task<SttResult> TranscribeAsync(short[] pcm, string? l, IReadOnlyList<TranslatorProxy.History.ContextTurn> history, CancellationToken ct)
+        public Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<TranslatorProxy.History.ContextTurn> history, CancellationToken ct)
         {
             Seen = history;
             return Task.FromResult(new SttResult("Xin chào", "vi"));
@@ -112,7 +124,7 @@ public class PipelineGateTests
     {
         public int Calls;
         public string Text = "Xin chào";
-        public Task<SttResult> TranscribeAsync(short[] pcm, string? lang, IReadOnlyList<TranslatorProxy.History.ContextTurn> history, CancellationToken ct) { Calls++; return Task.FromResult(new SttResult(Text, "vi")); }
+        public Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<TranslatorProxy.History.ContextTurn> history, CancellationToken ct) { Calls++; return Task.FromResult(new SttResult(Text, "vi")); }
     }
 
     sealed class Tts24k : ITextToSpeech
@@ -161,5 +173,73 @@ public class PipelineGateTests
         double lf = 0; for (int i = 0; i < x.Length; i++) lf += x[i] * Math.Sin(2 * Math.PI * 80 * (i + 8000) / 16000.0);
         double hf = 0; for (int i = 0; i < x.Length; i++) hf += x[i] * Math.Sin(2 * Math.PI * 1000 * (i + 8000) / 16000.0);
         Assert.True(Math.Abs(lf) < Math.Abs(hf) / 10);
+    }
+}
+
+public class PipelineTargetTests
+{
+    sealed class FixedStt(string text, string lang) : ISpeechToText
+    {
+        public Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<TranslatorProxy.History.ContextTurn> history, CancellationToken ct) =>
+            Task.FromResult(new SttResult(text, lang));
+    }
+
+    sealed class SpyMt : ITranslator
+    {
+        public (string From, string To)? Seen;
+
+        public Task<Translation> TranslateAsync(string text, string from, string to, CancellationToken ct)
+        {
+            Seen = (from, to);
+            return Task.FromResult(new Translation($"[{to}] {text}", "spy"));
+        }
+    }
+
+    sealed class AnyTts : ITextToSpeech
+    {
+        public Task<TtsAudio> SynthesizeAsync(string text, string lang, CancellationToken ct) =>
+            Task.FromResult(new TtsAudio(new short[1600], TranslatorProxy.Audio.Pcm.SampleRate));
+    }
+
+    static readonly RobotSettings Korean = new("auto", false, 30, "ko");
+
+    static Task<PipelineResult> Run(string text, string lang, SpyMt mt) =>
+        new TranslationPipeline(new PassthroughPreprocessor(), new FixedStt(text, lang), mt, new AnyTts())
+            .RunAsync(new short[16000], Korean, [], default);
+
+    [Fact]
+    public async Task VietnameseSpeech_GoesToGuestLanguage()
+    {
+        var mt = new SpyMt();
+        var r = await Run("Xin chào", "vi", mt);
+        Assert.Equal(("vi", "ko"), (r.SourceLang, r.TargetLang));
+        Assert.Equal(("vi", "ko"), mt.Seen);
+        Assert.Equal("[ko] Xin chào", r.TranslatedText);
+    }
+
+    [Fact]
+    public async Task ForeignSpeech_GoesToVietnamese()
+    {
+        var mt = new SpyMt();
+        var r = await Run("こんにちは", "ja", mt);
+        Assert.Equal(("ja", "vi"), (r.SourceLang, r.TargetLang));
+        Assert.Equal(("ja", "vi"), mt.Seen);
+    }
+
+    [Fact]
+    public async Task InvalidCode_IsUnd_GoesToVietnamese()
+    {
+        var r = await Run("??", "Japanese", new SpyMt());
+        Assert.Equal(("und", "vi"), (r.SourceLang, r.TargetLang));
+    }
+
+    [Fact]
+    public async Task Silence_FromVi_ReportsGuestTarget()
+    {
+        var pre = new SpeechPreprocessor(Microsoft.Extensions.Options.Options.Create(new TranslatorProxy.Audio.AudioOptions()));
+        var r = await new TranslationPipeline(pre, new FixedStt("x", "vi"), new SpyMt(), new AnyTts())
+            .RunAsync(new short[16000], new RobotSettings("from-vi", false, 30, "ko"), [], default);
+        Assert.True(r.NoSpeech);
+        Assert.Equal(("vi", "ko"), (r.SourceLang, r.TargetLang));
     }
 }

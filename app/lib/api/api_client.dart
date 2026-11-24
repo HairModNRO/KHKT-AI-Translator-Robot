@@ -22,6 +22,9 @@ class ApiException implements Exception {
         (409, _) => 'Robot đang bận',
         (400, 'text_empty') => 'Chưa nhập câu',
         (400, 'text_too_long') => 'Câu quá dài',
+        (400, 'lang_unsupported') => 'Ngôn ngữ này chưa đọc được ở chế độ hiện tại',
+        (400, 'target_invalid') => 'Ngôn ngữ của khách không hợp lệ',
+        (400, 'direction_invalid') => 'Chiều dịch không hợp lệ',
         _ => error.isEmpty ? 'Lỗi máy chủ ($status)' : 'Lỗi máy chủ ($status $error)',
       };
 
@@ -58,13 +61,15 @@ class ApiClient {
   Future<Uint8List> historyAudio(int id) async =>
       (await _send(() => _client.get(connection.api('/api/history/$id/audio'), headers: _headers))).bodyBytes;
 
-  Future<({int volume, String direction})> putSettings(String id, {int? volume, String? direction}) async {
+  Future<({int volume, String direction, String target})> putSettings(String id,
+      {int? volume, String? direction, String? target}) async {
     final body = jsonEncode({
       'volume': ?volume,
       'direction': ?direction,
+      'target': ?target,
     });
     final j = await _json(() => _client.put(connection.api('/api/robots/$id/settings'), headers: _jsonHeaders, body: body));
-    return (volume: j['volume'] as int, direction: j['direction'] as String);
+    return (volume: j['volume'] as int, direction: j['direction'] as String, target: j['target'] as String? ?? 'en');
   }
 
   Future<void> say(String id, String text, String lang) async {

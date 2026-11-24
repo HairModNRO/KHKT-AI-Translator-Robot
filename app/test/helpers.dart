@@ -1,10 +1,12 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:typed_data';
 
 import 'package:http/http.dart' as http;
 import 'package:translator/api/connection.dart';
 import 'package:translator/ble/robot_ble.dart';
 import 'package:translator/live/live_events.dart';
+import 'package:translator/offline/offline_engine.dart';
 import 'package:translator/push/push_topics.dart';
 
 const testConnection = Connection('http://vps:14445', 'k1');
@@ -20,14 +22,16 @@ Map<String, dynamic> utteranceJson({
   String src = 'Xin chào',
   String tgt = 'Hello',
   String robot = 'robot-01',
+  String srcLang = 'vi',
+  String tgtLang = 'en',
 }) =>
     {
       'id': ?id,
       'robot': robot,
       'at': '2026-11-23T10:00:00.1234567+00:00',
-      'srcLang': 'vi',
+      'srcLang': srcLang,
       'srcText': src,
-      'tgtLang': 'en',
+      'tgtLang': tgtLang,
       'tgtText': tgt,
       'route': 'openrouter',
       'audioMs': 1200,
@@ -157,4 +161,76 @@ class FakeRobotBle implements RobotBle {
     connects++;
     return link;
   }
+}
+
+class FakeOfflineEngine implements OfflineEngine {
+  OfflineStatus statusValue = const OfflineStatus(
+      speechVi: 'installed', speechEn: 'installed', translation: 'installed', voiceVi: true, voiceEn: true);
+  Transcript transcript = const Transcript('Xin chào', 'vi');
+  String translation = 'Hello';
+  String? lookupResult;
+  Int16List speech = Int16List(1024);
+  int count = 0;
+  String path = '';
+  Completer<void>? transcribeGate;
+  Object? translateError;
+  final calls = <String>[];
+  final awake = <bool>[];
+  final installs = <String>[];
+  List<String> lastLangs = const [];
+
+  @override
+  Future<OfflineStatus> status() async => statusValue;
+
+  @override
+  Future<void> install(String what) async => installs.add(what);
+
+  @override
+  Future<Transcript> transcribe(Int16List pcm, List<String> langs) async {
+    calls.add('transcribe');
+    lastLangs = langs;
+    await transcribeGate?.future;
+    return transcript;
+  }
+
+  @override
+  Future<String> translate(String text, String from, String to) async {
+    calls.add('translate:$from>$to');
+    final e = translateError;
+    if (e != null) throw e;
+    return translation;
+  }
+
+  @override
+  Future<Int16List> speak(String text, String lang) async {
+    calls.add('speak:$lang');
+    return speech;
+  }
+
+  @override
+  Future<String?> lookup(String norm, String src) async {
+    calls.add('lookup:$norm');
+    return lookupResult;
+  }
+
+  @override
+  Future<String> phrasebookPath() async => path;
+
+  @override
+  Future<int> phrasebookCount() async => count;
+
+  @override
+  Future<void> keepAwake(bool on) async => awake.add(on);
+
+  @override
+  Future<void> recordStart() async => calls.add('recordStart');
+
+  @override
+  Future<Int16List> recordStop() async {
+    calls.add('recordStop');
+    return Int16List(16000);
+  }
+
+  @override
+  Future<void> play(Int16List pcm) async => calls.add('play');
 }

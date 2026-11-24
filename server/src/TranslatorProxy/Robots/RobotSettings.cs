@@ -1,16 +1,30 @@
 namespace TranslatorProxy.Robots;
 
-public sealed record RobotSettings(string Direction, bool Denoise, int Volume)
+public sealed record RobotSettings(string Direction, bool Denoise, int Volume, string Target = "en")
 {
     public static readonly RobotSettings Default = new("auto", false, 100);
 
-    public string? ForcedSourceLang => Direction == "auto" ? null : Direction[..2];
+    public string? ForcedSourceLang => Direction == "from-vi" ? "vi" : null;
 
-    public static string OtherLang(string lang) => lang == "vi" ? "en" : "vi";
+    public string? ViEnSourceLang => Direction switch
+    {
+        "from-vi" => "vi",
+        "to-vi" when Target == "en" => "en",
+        _ => null,
+    };
+
+    public static string? NormalizeDirection(string? direction) => direction switch
+    {
+        "auto" or "from-vi" or "to-vi" => direction,
+        "vi-en" => "from-vi",
+        "en-vi" => "to-vi",
+        _ => null,
+    };
 
     public RobotSettings Clamp(int maxVolume) => this with
     {
-        Direction = Direction is "auto" or "vi-en" or "en-vi" ? Direction : "auto",
+        Direction = NormalizeDirection(Direction) ?? "auto",
+        Target = Languages.IsGuest(Target) ? Target : "en",
         Volume = Math.Clamp(Volume, 0, maxVolume),
     };
 }

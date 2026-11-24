@@ -1,6 +1,7 @@
 using Microsoft.CognitiveServices.Speech;
 using Microsoft.Extensions.Options;
 using TranslatorProxy.Audio;
+using TranslatorProxy.Robots;
 
 namespace TranslatorProxy.Pipeline.Azure;
 
@@ -20,6 +21,7 @@ public sealed class AzureTextToSpeech : ITextToSpeech, IDisposable
 
     public async Task<TtsAudio> SynthesizeAsync(string text, string lang, CancellationToken ct)
     {
+        Languages.RequireViEn(lang);
         string voice = lang == "en" ? _o.VoiceEn : _o.VoiceVi;
         string ssml = $"<speak version='1.0' xml:lang='{AzureOptions.Locale(lang)}'><voice name='{voice}'>" +
                       $"{System.Security.SecurityElement.Escape(text)}</voice></speak>";

@@ -3,6 +3,11 @@ using System.Net.Http.Json;
 using System.Text;
 using System.Text.Json;
 using Microsoft.AspNetCore.Mvc.Testing;
+using System.Collections.Concurrent;
+using Microsoft.AspNetCore.TestHost;
+using Microsoft.Extensions.DependencyInjection;
+using TranslatorProxy.Audio;
+using TranslatorProxy.Pipeline;
 using TranslatorProxy.Robots;
 
 namespace TranslatorProxy.Tests;
@@ -29,29 +34,41 @@ public class RobotControlApiTests
         await using var robot = await RobotAsync(f);
         var http = AppTestHost.Client(f);
 
-        var r = await http.PutAsJsonAsync(Settings, new { volume = 40, direction = "en-vi" });
+        var r = await http.PutAsJsonAsync(Settings, new { volume = 40, direction = "to-vi", target = "ko" });
 
         Assert.Equal(HttpStatusCode.OK, r.StatusCode);
         var body = await BodyAsync(r);
         Assert.Equal(40, body.GetProperty("volume").GetInt32());
-        Assert.Equal("en-vi", body.GetProperty("direction").GetString());
+        Assert.Equal("to-vi", body.GetProperty("direction").GetString());
+        Assert.Equal("ko", body.GetProperty("target").GetString());
         var config = await robot.WaitForAsync("config");
         Assert.Equal(40, config.GetProperty("volume").GetInt32());
-        Assert.Equal("en-vi", config.GetProperty("dir").GetString());
+        Assert.Equal("to-vi", config.GetProperty("dir").GetString());
         var info = await http.GetFromJsonAsync<JsonElement>("/api/robots/robot-01");
         Assert.Equal(40, info.GetProperty("volume").GetInt32());
-        Assert.Equal("en-vi", info.GetProperty("direction").GetString());
+        Assert.Equal("to-vi", info.GetProperty("direction").GetString());
+        Assert.Equal("ko", info.GetProperty("target").GetString());
     }
 
     [Fact]
-    public async Task PutSettings_PartialUpdate_KeepsOtherField()
+    public async Task GetRobot_Defaults_AutoAndEnglish()
+    {
+        await using var f = AppTestHost.Factory();
+        var info = await AppTestHost.Client(f).GetFromJsonAsync<JsonElement>("/api/robots/robot-01");
+        Assert.Equal("auto", info.GetProperty("direction").GetString());
+        Assert.Equal("en", info.GetProperty("target").GetString());
+    }
+
+    [Fact]
+    public async Task PutSettings_PartialUpdate_KeepsOtherFields_MapsLegacyDirection()
     {
         await using var f = AppTestHost.Factory();
         var http = AppTestHost.Client(f);
-        await http.PutAsJsonAsync(Settings, new { volume = 30 });
+        await http.PutAsJsonAsync(Settings, new { volume = 30, target = "ja" });
         var body = await BodyAsync(await http.PutAsJsonAsync(Settings, new { direction = "vi-en" }));
         Assert.Equal(30, body.GetProperty("volume").GetInt32());
-        Assert.Equal("vi-en", body.GetProperty("direction").GetString());
+        Assert.Equal("from-vi", body.GetProperty("direction").GetString());
+        Assert.Equal("ja", body.GetProperty("target").GetString());
     }
 
     [Fact]
@@ -66,6 +83,10 @@ public class RobotControlApiTests
     [InlineData("""{"volume":101}""", "volume_invalid")]
     [InlineData("""{"volume":-1}""", "volume_invalid")]
     [InlineData("""{"direction":"vi-vi"}""", "direction_invalid")]
+    [InlineData("""{"direction":"en-ko"}""", "direction_invalid")]
+    [InlineData("""{"target":"xx"}""", "target_invalid")]
+    [InlineData("""{"target":"vi"}""", "target_invalid")]
+    [InlineData("""{"target":"KO"}""", "target_invalid")]
     public async Task PutSettings_Invalid_Returns400(string json, string error)
     {
         await using var f = AppTestHost.Factory();
@@ -136,5 +157,36 @@ public class RobotControlApiTests
         await using var f = AppTestHost.Factory();
         var r = await AppTestHost.Client(f, "sai").PostAsJsonAsync(Say, new { text = "hi", lang = "en" });
         Assert.Equal(HttpStatusCode.Unauthorized, r.StatusCode);
+    }
+
+    sealed class LangTts : ITextToSpeech
+    {
+        public readonly ConcurrentQueue<string> Langs = new();
+
+        public Task<TtsAudio> SynthesizeAsync(string text, string lang, CancellationToken ct)
+        {
+            Langs.Enqueue(lang);
+            return Task.FromResult(new TtsAudio(new short[1600], Pcm.SampleRate));
+        }
+    }
+
+    [Theory]
+    [InlineData("ko", "ko")]
+    [InlineData("vi", "vi")]
+    [InlineData("ar", "ar")]
+    [InlineData("xx", "en")]
+    [InlineData(null, "en")]
+    public async Task Say_PassesSupportedLangToTts(string? lang, string expected)
+    {
+        var tts = new LangTts();
+        await using var f = AppTestHost.Factory().WithWebHostBuilder(b =>
+            b.ConfigureTestServices(s => s.AddSingleton<ITextToSpeech>(tts)));
+        await using var robot = await RobotAsync(f);
+
+        var r = await AppTestHost.Client(f).PostAsJsonAsync(Say, new { text = "xin chào", lang });
+
+        Assert.Equal(HttpStatusCode.OK, r.StatusCode);
+        Assert.Equal(expected, Assert.Single(tts.Langs));
+        await robot.WaitForAsync("tts_end");
     }
 }

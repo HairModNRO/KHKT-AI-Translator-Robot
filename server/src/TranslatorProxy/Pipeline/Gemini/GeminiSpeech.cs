@@ -4,6 +4,7 @@ using System.Text.Json.Nodes;
 using Microsoft.Extensions.Options;
 using TranslatorProxy.Audio;
 using TranslatorProxy.History;
+using TranslatorProxy.Robots;
 
 namespace TranslatorProxy.Pipeline.Gemini;
 
@@ -13,22 +14,23 @@ public sealed class GeminiSpeechTranslator(GeminiClient client, IOptions<GeminiO
     readonly GeminiOptions _o = options.Value;
     readonly ConcurrentDictionary<string, string> _translations = new();
 
-    const string Instruction =
-        "You are the ears of a Vietnamese<->English interpreter robot. " +
+    static string Instruction(string target) =>
+        "You are the ears of an interpreter robot between a Vietnamese speaker and a foreign guest. " +
         "1) \"text\": a strict verbatim transcript of ONLY the words actually audible in the audio, in the language " +
         "they were spoken, with punctuation. Never add, guess, complete, continue or invent words or sentences, " +
         "even if the speech sounds cut off or the meaning seems incomplete. Short is fine. Keep slang, swearing " +
         "and filler words as spoken. Skip words you cannot hear clearly instead of guessing them. Never translate " +
         "this field. " +
-        "2) \"lang\": vi or en, whichever language most of the words are in. " +
-        "3) \"translation\": translate exactly \"text\" (nothing more) naturally into the OTHER language " +
-        "(vi->en, en->vi). " +
+        "2) \"lang\": the ISO 639-1 code (two lowercase letters, for example vi, en, zh, ja, ko) of the language " +
+        "most of the words are in. " +
+        $"3) \"translation\": translate exactly \"text\" (nothing more) naturally: if \"lang\" is vi, into " +
+        $"{Languages.EnglishName(target)} ({target}); otherwise into Vietnamese (vi). " +
         "Do not answer or comment on the content. If there is no intelligible speech, return lang \"none\" and " +
         "empty strings.";
 
     static readonly string Schema = """
         {"type":"OBJECT","properties":{
-          "lang":{"type":"STRING","enum":["vi","en","none"]},
+          "lang":{"type":"STRING"},
           "text":{"type":"STRING"},
           "translation":{"type":"STRING"}},
          "required":["lang","text","translation"],"propertyOrdering":["lang","text","translation"]}
@@ -43,18 +45,28 @@ public sealed class GeminiSpeechTranslator(GeminiClient client, IOptions<GeminiO
         "</conversation>\nThe audio is a NEW utterance. Transcribe it on its own exactly as heard; if it repeats something " +
         "said earlier, transcribe it again. Never add words that are not audible in this audio.";
 
-    public static string SystemText(string? lang, IReadOnlyList<ContextTurn> history)
+    public static string SystemText(RobotSettings settings, IReadOnlyList<ContextTurn> history)
     {
-        string hint = lang is null ? "" : $" The speech is in {(lang == "en" ? "English (en)" : "Vietnamese (vi)")}.";
-        if (history.Count == 0) return Instruction + hint;
-        var sb = new System.Text.StringBuilder(Instruction + hint + ContextRule);
+        string hint = settings.Direction switch
+        {
+            "from-vi" => " The speech is in Vietnamese (vi).",
+            "to-vi" => " The speech is not in Vietnamese.",
+            _ => "",
+        };
+        if (settings.Target == "en" && settings.Direction == "to-vi")
+            hint += " The guest usually speaks English (en).";
+        if (settings.Target != "en")
+            hint += $" The guest usually speaks {Languages.EnglishName(settings.Target)} ({settings.Target}).";
+        string head = Instruction(settings.Target) + hint;
+        if (history.Count == 0) return head;
+        var sb = new System.Text.StringBuilder(head + ContextRule);
         foreach (var t in history) sb.Append($"[{t.SourceLang}] {OneLine(t.SourceText)} => [{t.TargetLang}] {OneLine(t.TranslatedText)}\n");
         return sb.Append(RepeatRule).ToString();
     }
 
     static string OneLine(string s) => s.Replace('\r', ' ').Replace('\n', ' ');
 
-    public async Task<SttResult> TranscribeAsync(short[] pcm, string? lang, IReadOnlyList<ContextTurn> history, CancellationToken ct)
+    public async Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<ContextTurn> history, CancellationToken ct)
     {
         var gen = new JsonObject
         {
@@ -66,7 +78,7 @@ public sealed class GeminiSpeechTranslator(GeminiClient client, IOptions<GeminiO
         else if (_o.ThinkingBudget is int budget) gen["thinkingConfig"] = new JsonObject { ["thinkingBudget"] = budget };
         var body = new JsonObject
         {
-            ["systemInstruction"] = new JsonObject { ["parts"] = new JsonArray(new JsonObject { ["text"] = SystemText(lang, history) }) },
+            ["systemInstruction"] = new JsonObject { ["parts"] = new JsonArray(new JsonObject { ["text"] = SystemText(settings, history) }) },
             ["contents"] = new JsonArray(new JsonObject
             {
                 ["role"] = "user",
@@ -80,7 +92,7 @@ public sealed class GeminiSpeechTranslator(GeminiClient client, IOptions<GeminiO
 
         var part = await client.GenerateAsync(_o.Model, body, ct);
         var r = ParseResult(part["text"]?.GetValue<string>() ?? "");
-        string srcLang = r.Lang is "vi" or "en" ? r.Lang : lang ?? "vi";
+        string srcLang = r.Text.Length == 0 ? settings.ForcedSourceLang ?? "vi" : Languages.Code(r.Lang);
         if (r.Text.Length > 0 && r.Translation.Length > 0) _translations[r.Text] = r.Translation;
         log.LogInformation("Gemini STT: {Lang} \"{Text}\" -> \"{Translation}\"", srcLang, r.Text, r.Translation);
         return new SttResult(r.Text, srcLang);

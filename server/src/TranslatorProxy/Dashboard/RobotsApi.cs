@@ -5,7 +5,7 @@ using TranslatorProxy.Robots;
 
 namespace TranslatorProxy.Dashboard;
 
-public sealed record SettingsRequest(int? Volume, string? Direction);
+public sealed record SettingsRequest(int? Volume, string? Direction, string? Target);
 
 public sealed record SayRequest(string? Text, string? Lang);
 
@@ -25,6 +25,7 @@ public static class RobotsApi
                 state = status.State,
                 volume = settings.Volume,
                 direction = settings.Direction,
+                target = settings.Target,
                 fw = status.Fw,
                 boot = status.Boot,
             });
@@ -34,12 +35,19 @@ public static class RobotsApi
         {
             if (!options.Value.Keys.ContainsKey(id)) return Results.NotFound(new { error = "robot_unknown" });
             if (req.Volume is { } v && (v < 0 || v > 100)) return Results.BadRequest(new { error = "volume_invalid" });
-            if (req.Direction is { } d && d is not ("auto" or "vi-en" or "en-vi")) return Results.BadRequest(new { error = "direction_invalid" });
+            string? direction = req.Direction is null ? null : RobotSettings.NormalizeDirection(req.Direction);
+            if (req.Direction is not null && direction is null) return Results.BadRequest(new { error = "direction_invalid" });
+            if (req.Target is { } t && !Languages.IsGuest(t)) return Results.BadRequest(new { error = "target_invalid" });
             var current = await store.GetSettingsAsync(id);
-            var next = current with { Volume = req.Volume ?? current.Volume, Direction = req.Direction ?? current.Direction };
+            var next = current with
+            {
+                Volume = req.Volume ?? current.Volume,
+                Direction = direction ?? current.Direction,
+                Target = req.Target ?? current.Target,
+            };
             await store.UpdateSettingsAsync(id, next);
             var shown = next.Clamp(options.Value.MaxVolume);
-            return Results.Json(new { volume = shown.Volume, direction = shown.Direction });
+            return Results.Json(new { volume = shown.Volume, direction = shown.Direction, target = shown.Target });
         });
 
         app.MapPost("/api/robots/{id}/say", (string id, SayRequest req, RobotSocketHandler robots, ITextToSpeech tts,

@@ -1,4 +1,5 @@
 using TranslatorProxy.History;
+using TranslatorProxy.Robots;
 
 namespace TranslatorProxy.Pipeline;
 
@@ -19,7 +20,7 @@ public sealed record SttResult(string Text, string Lang, double? Cost = null);
 
 public interface ISpeechToText
 {
-    Task<SttResult> TranscribeAsync(short[] pcm, string? lang, IReadOnlyList<ContextTurn> history, CancellationToken ct);
+    Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<ContextTurn> history, CancellationToken ct);
 }
 
 public sealed record Translation(string Text, string Route);

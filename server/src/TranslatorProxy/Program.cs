@@ -222,6 +222,7 @@ app.Map("/ws/app", (HttpContext ctx, AppSocketHandler handler) => handler.Handle
 TestSayEndpoint.Map(app);
 RobotsApi.Map(app);
 HistoryApi.Map(app);
+OfflineApi.Map(app, offline.PhraseDb);
 app.Run();
 
 public partial class Program;

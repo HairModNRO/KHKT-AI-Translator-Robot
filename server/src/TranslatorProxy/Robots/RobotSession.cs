@@ -228,7 +228,7 @@ public sealed class RobotSession(
         {
             log.LogError(ex, "Loi xu ly cau cua robot {RobotId}", robotId);
             var failed = new Utterance(settings.ForcedSourceLang ?? "auto",
-                settings.ForcedSourceLang is { } f ? RobotSettings.OtherLang(f) : "auto", "", "",
+                settings.ForcedSourceLang is { } f ? Languages.Destination(f, settings.Target) : "auto", "", "",
                 DateTimeOffset.UtcNow, audioMs, "error", ex.Message);
             await SafeAsync(() => store.AddUtteranceAsync(robotId, failed));
             await SendTextAsync(ServerMessages.Error(ex.Message));

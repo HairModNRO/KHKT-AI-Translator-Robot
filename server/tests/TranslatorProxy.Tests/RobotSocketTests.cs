@@ -82,7 +82,7 @@ public class RobotSocketTests
         var config = await c.WaitForAsync("config");
 
         Assert.Equal(100, config.GetProperty("volume").GetInt32());
-        Assert.Equal("en-vi", config.GetProperty("dir").GetString());
+        Assert.Equal("to-vi", config.GetProperty("dir").GetString());
         Assert.True(config.GetProperty("denoise").GetBoolean());
     }
 
@@ -132,6 +132,25 @@ public class RobotSocketTests
         Assert.Equal(("en", "vi"), (u.SourceLang, u.TargetLang));
         Assert.Equal("Hello, this is a test sentence (1000 ms)", u.SourceText);
         Assert.StartsWith("[VI] ", u.TranslatedText);
+    }
+
+    [Fact]
+    public async Task ForeignTarget_OnMockProviders_SendsUnsupportedError()
+    {
+        await using var f = new WebApplicationFactory<Program>();
+        await using var c = await ConnectAndHelloAsync(f);
+        await Store(f).UpdateSettingsAsync("robot-01", new RobotSettings("from-vi", false, 30, "ko"));
+        await c.WaitForAsync("config");
+
+        await c.SendJsonAsync("""{"type":"start"}""");
+        await c.SendToneAsync(1000);
+        await c.SendJsonAsync("""{"type":"end"}""");
+
+        var error = await c.WaitForAsync("error");
+        Assert.Equal("ngôn ngữ ko chưa hỗ trợ ở chế độ này", error.GetProperty("msg").GetString());
+        await c.WaitForAsync("state", RobotStates.Idle);
+        var u = Assert.Single(Store(f).GetUtterances("robot-01"));
+        Assert.Equal(("error", "vi", "ko"), (u.Status, u.SourceLang, u.TargetLang));
     }
 
     [Fact]
@@ -266,7 +285,7 @@ public class RobotSocketTests
 
     sealed class BrokenStt : ISpeechToText
     {
-        public Task<SttResult> TranscribeAsync(short[] pcm, string? lang, IReadOnlyList<TranslatorProxy.History.ContextTurn> history, CancellationToken ct) =>
+        public Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<TranslatorProxy.History.ContextTurn> history, CancellationToken ct) =>
             throw new InvalidOperationException("stt hong");
     }
 
@@ -366,7 +385,7 @@ public class RobotSocketTests
 
     sealed class TimeoutStt : ISpeechToText
     {
-        public Task<SttResult> TranscribeAsync(short[] pcm, string? lang, IReadOnlyList<TranslatorProxy.History.ContextTurn> history, CancellationToken ct) =>
+        public Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<TranslatorProxy.History.ContextTurn> history, CancellationToken ct) =>
             throw new TaskCanceledException("timeout");
     }
 
@@ -390,7 +409,7 @@ public class RobotSocketTests
 
     sealed class HangingStt : ISpeechToText
     {
-        public async Task<SttResult> TranscribeAsync(short[] pcm, string? lang, IReadOnlyList<TranslatorProxy.History.ContextTurn> history, CancellationToken ct)
+        public async Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<TranslatorProxy.History.ContextTurn> history, CancellationToken ct)
         {
             await Task.Delay(Timeout.Infinite, ct);
             return new SttResult("", "vi");

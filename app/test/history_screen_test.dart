@@ -113,4 +113,17 @@ void main() {
     expect(find.text('Hai'), findsOneWidget);
     expect(find.text('Ba'), findsNothing);
   });
+
+  testWidgets('shows language names instead of codes', (tester) async {
+    final api = ApiClient(testConnection, client: MockClient((r) async => jsonResponse({
+          'items': [utteranceJson(id: 5, src: '안녕하세요', tgt: 'Xin chào', srcLang: 'ko', tgtLang: 'vi')],
+          'next': null,
+        })));
+    await tester.pumpWidget(MaterialApp(
+      home: Scaffold(body: HistoryScreen(api: api, play: (id) async {})),
+    ));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Tiếng Hàn → Tiếng Việt'), findsOneWidget);
+    expect(find.textContaining('KO → VI'), findsNothing);
+  });
 }

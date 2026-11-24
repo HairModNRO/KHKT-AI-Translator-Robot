@@ -1,9 +1,12 @@
+import 'dart:io';
+
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 
 import 'api/connection.dart';
 import 'ble/flutter_blue_robot_ble.dart';
 import 'ble/robot_ble.dart';
+import 'offline/offline_engine.dart';
 import 'push/push_settings.dart';
 import 'push/push_topics.dart';
 import 'screens/connect_screen.dart';
@@ -20,15 +23,21 @@ Future<void> main() async {
   } on Exception {
     push = null;
   }
-  runApp(TranslatorApp(store: ConnectionStore(), push: push, ble: FlutterBlueRobotBle()));
+  runApp(TranslatorApp(
+    store: ConnectionStore(),
+    push: push,
+    ble: FlutterBlueRobotBle(),
+    offline: Platform.isIOS ? ChannelOfflineEngine() : null,
+  ));
 }
 
 class TranslatorApp extends StatefulWidget {
-  const TranslatorApp({super.key, required this.store, this.push, this.ble});
+  const TranslatorApp({super.key, required this.store, this.push, this.ble, this.offline});
 
   final ConnectionStore store;
   final PushSettings? push;
   final RobotBle? ble;
+  final OfflineEngine? offline;
 
   @override
   State<TranslatorApp> createState() => _TranslatorAppState();
@@ -69,7 +78,7 @@ class _TranslatorAppState extends State<TranslatorApp> {
           ? const Scaffold(body: Center(child: CircularProgressIndicator()))
           : connection == null
               ? ConnectScreen(store: widget.store, ble: widget.ble, onConnected: (c) => setState(() => _connection = c))
-              : HomeScreen(connection: connection, onDisconnect: _disconnect, push: widget.push, ble: widget.ble),
+              : HomeScreen(connection: connection, onDisconnect: _disconnect, push: widget.push, ble: widget.ble, offlineEngine: widget.offline),
     );
   }
 }

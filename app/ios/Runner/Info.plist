@@ -4,6 +4,12 @@
 <dict>
 	<key>NSBluetoothAlwaysUsageDescription</key>
 	<string>Dùng Bluetooth để cài WiFi cho robot</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Dùng micro để thử nghe và dịch offline</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Nhận dạng giọng nói ngay trên máy khi không có Internet</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Robot kết nối tới iPhone qua điểm phát WiFi để dịch offline</string>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>CFBundleDevelopmentRegion</key>

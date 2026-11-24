@@ -1,6 +1,7 @@
 using Microsoft.Extensions.Logging.Abstractions;
 using TranslatorProxy.History;
 using TranslatorProxy.Pipeline;
+using TranslatorProxy.Robots;
 
 namespace TranslatorProxy.Tests;
 
@@ -12,7 +13,7 @@ public class FallbackTests
         public bool Hang;
         public int SttCalls, MtCalls, TtsCalls;
 
-        public async Task<SttResult> TranscribeAsync(short[] pcm, string? lang, IReadOnlyList<ContextTurn> history, CancellationToken ct)
+        public async Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<ContextTurn> history, CancellationToken ct)
         {
             SttCalls++;
             if (Hang) await Task.Delay(Timeout.Infinite, ct);
@@ -50,7 +51,7 @@ public class FallbackTests
         var a = new Provider("openrouter");
         var b = new Provider("gemini");
         var f = Stt(a, b);
-        var s = await f.TranscribeAsync([], null, [], default);
+        var s = await f.TranscribeAsync([], RobotSettings.Default, [], default);
         Assert.Equal(new Translation("openrouter: openrouter text", "openrouter"), await f.TranslateAsync(s.Text.Trim(), "vi", "en", default));
         Assert.Equal((1, 0, 0), (a.SttCalls, b.SttCalls, b.MtCalls));
     }
@@ -61,7 +62,7 @@ public class FallbackTests
         var a = new Provider("openrouter") { Fail = new HttpRequestException("402") };
         var b = new Provider("gemini");
         var f = Stt(a, b);
-        var s = await f.TranscribeAsync([], null, [], default);
+        var s = await f.TranscribeAsync([], RobotSettings.Default, [], default);
         Assert.Equal("gemini text", s.Text.Trim());
         Assert.Equal(new Translation("gemini: gemini text", "gemini"), await f.TranslateAsync("gemini text", "vi", "en", default));
         Assert.Equal(0, a.MtCalls);
@@ -73,10 +74,10 @@ public class FallbackTests
         var a = new Provider("openrouter") { Fail = new TaskCanceledException("timeout") };
         var b = new Provider("gemini");
         var f = Stt(a, b);
-        var s = await f.TranscribeAsync([], null, [], default);
+        var s = await f.TranscribeAsync([], RobotSettings.Default, [], default);
         Assert.Equal("gemini text", s.Text.Trim());
         a.Fail = null;
-        var again = await f.TranscribeAsync([], null, [], default);
+        var again = await f.TranscribeAsync([], RobotSettings.Default, [], default);
         Assert.Equal("openrouter text", again.Text.Trim());
         Assert.Equal(2, a.SttCalls);
     }
@@ -88,10 +89,10 @@ public class FallbackTests
         var b = new Provider("gemini");
         using var cts = new CancellationTokenSource(100);
         var f = Stt(a, b);
-        await Assert.ThrowsAnyAsync<OperationCanceledException>(() => f.TranscribeAsync([], null, [], cts.Token));
+        await Assert.ThrowsAnyAsync<OperationCanceledException>(() => f.TranscribeAsync([], RobotSettings.Default, [], cts.Token));
         Assert.Equal(0, b.SttCalls);
         a.Hang = false;
-        await f.TranscribeAsync([], null, [], default);
+        await f.TranscribeAsync([], RobotSettings.Default, [], default);
         Assert.Equal((2, 0), (a.SttCalls, b.SttCalls));
     }
 
@@ -102,18 +103,18 @@ public class FallbackTests
         var a = new Provider("openrouter") { Fail = new HttpRequestException("402") };
         var b = new Provider("gemini");
         var f = Stt(a, b, clock);
-        await f.TranscribeAsync([], null, [], default);
+        await f.TranscribeAsync([], RobotSettings.Default, [], default);
         Assert.Equal((1, 1), (a.SttCalls, b.SttCalls));
         a.Fail = null;
         clock.Now += TimeSpan.FromSeconds(59);
-        var s = await f.TranscribeAsync([], null, [], default);
+        var s = await f.TranscribeAsync([], RobotSettings.Default, [], default);
         Assert.Equal((1, 2), (a.SttCalls, b.SttCalls));
         Assert.Equal("gemini", (await f.TranslateAsync(s.Text.Trim(), "vi", "en", default)).Route);
         clock.Now += TimeSpan.FromSeconds(2);
-        s = await f.TranscribeAsync([], null, [], default);
+        s = await f.TranscribeAsync([], RobotSettings.Default, [], default);
         Assert.Equal((2, 2), (a.SttCalls, b.SttCalls));
         Assert.Equal("openrouter", (await f.TranslateAsync(s.Text.Trim(), "vi", "en", default)).Route);
-        await f.TranscribeAsync([], null, [], default);
+        await f.TranscribeAsync([], RobotSettings.Default, [], default);
         Assert.Equal((3, 2), (a.SttCalls, b.SttCalls));
     }
 
@@ -123,8 +124,8 @@ public class FallbackTests
         var a = new Provider("openrouter");
         var b = new Provider("gemini");
         var f = Stt(a, b, new ManualClock());
-        await f.TranscribeAsync([], null, [], default);
-        await f.TranscribeAsync([], null, [], default);
+        await f.TranscribeAsync([], RobotSettings.Default, [], default);
+        await f.TranscribeAsync([], RobotSettings.Default, [], default);
         Assert.Equal((2, 0), (a.SttCalls, b.SttCalls));
     }
 
@@ -133,7 +134,7 @@ public class FallbackTests
     {
         var a = new Provider("openrouter") { Fail = new InvalidOperationException("a") };
         var b = new Provider("gemini") { Fail = new InvalidOperationException("b") };
-        var ex = await Assert.ThrowsAsync<InvalidOperationException>(() => Stt(a, b).TranscribeAsync([], null, [], default));
+        var ex = await Assert.ThrowsAsync<InvalidOperationException>(() => Stt(a, b).TranscribeAsync([], RobotSettings.Default, [], default));
         Assert.Equal("b", ex.Message);
     }
 

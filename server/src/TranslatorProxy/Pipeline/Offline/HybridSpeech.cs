@@ -23,18 +23,18 @@ public sealed class HybridSpeechTranslator(
         ? throw new ArgumentException("onlineMt is required when onlineStt is set", nameof(onlineMt))
         : onlineMt;
 
-    public async Task<SttResult> TranscribeAsync(short[] pcm, string? lang, IReadOnlyList<ContextTurn> history, CancellationToken ct)
+    public async Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<ContextTurn> history, CancellationToken ct)
     {
         using var onlineCts = CancellationTokenSource.CreateLinkedTokenSource(ct);
         onlineCts.CancelAfter(TimeSpan.FromSeconds(_o.GeminiTimeoutSeconds));
         var onlineToken = onlineCts.Token;
         Task<SttResult>? online = onlineStt is not null && !gate.IsDown
-            ? Task.Run(() => onlineStt.TranscribeAsync(pcm, lang, history, onlineToken), CancellationToken.None)
+            ? Task.Run(() => onlineStt.TranscribeAsync(pcm, settings, history, onlineToken), CancellationToken.None)
             : null;
 
         try
         {
-            var offlineTask = Task.Run(() => offline.TranscribeAsync(pcm, lang, ct), CancellationToken.None);
+            var offlineTask = Task.Run(() => offline.TranscribeAsync(pcm, settings.ViEnSourceLang, ct), CancellationToken.None);
             if (online is not null)
             {
                 await Task.WhenAny(offlineTask, online);
@@ -61,10 +61,11 @@ public sealed class HybridSpeechTranslator(
             }
 
             string localText = local?.Text.Trim() ?? "";
-            if (local is not null && Lookup(phrases, "Tra DB cau loi", localText, local.Lang) is { } hit)
+            bool books = local is not null && Languages.IsViEn(local.Lang, Languages.Destination(local.Lang, settings.Target));
+            if (books && Lookup(phrases, "Tra DB cau loi", localText, local!.Lang) is { } hit)
             {
                 onlineCts.Cancel();
-                if (online is not null && _mt is not null) Drain(online, _mt);
+                if (online is not null && _mt is not null) Drain(online, _mt, settings.Target);
                 Answer("db", hit, localText, local.Lang);
                 return local;
             }
@@ -92,7 +93,7 @@ public sealed class HybridSpeechTranslator(
                     {
                         try
                         {
-                            var answer = await _mt.TranslateAsync(text, r.Lang, RobotSettings.OtherLang(r.Lang), ct);
+                            var answer = await _mt.TranslateAsync(text, r.Lang, Languages.Destination(r.Lang, settings.Target), ct);
                             _answers[(text, r.Lang)] = answer;
                             route = answer.Route;
                         }
@@ -108,7 +109,7 @@ public sealed class HybridSpeechTranslator(
             }
 
             if (local is null) throw new InvalidOperationException("offline_stt_unavailable");
-            if (learned is not null && Lookup(learned, "Tra cau da hoc loi", localText, local.Lang) is { } pair)
+            if (learned is not null && books && Lookup(learned, "Tra cau da hoc loi", localText, local.Lang) is { } pair)
             {
                 Answer("learned", pair, localText, local.Lang);
                 return local;
@@ -129,7 +130,15 @@ public sealed class HybridSpeechTranslator(
     public async Task<Translation> TranslateAsync(string text, string from, string to, CancellationToken ct)
     {
         if (_answers.TryRemove((text, from), out var cached)) return cached;
+        Check(from);
+        Check(to);
         return new Translation(await offline.TranslateAsync(text, from, to, ct), "offline-mt");
+    }
+
+    void Check(string lang)
+    {
+        if (_mt is not null) Languages.RequireViEnOffline(lang);
+        else Languages.RequireViEn(lang);
     }
 
     PhraseMatch? Lookup(IPhraseBook book, string error, string text, string lang)
@@ -154,7 +163,7 @@ public sealed class HybridSpeechTranslator(
             hit.Score >= 1.0 ? route : $"{route} ({hit.Score.ToString("F2", CultureInfo.InvariantCulture)})", lang, text, hit.Translation);
     }
 
-    void Drain(Task<SttResult> online, ITranslator mt) =>
+    void Drain(Task<SttResult> online, ITranslator mt, string target) =>
         _ = online.ContinueWith(async t =>
         {
             if (t.Status != TaskStatus.RanToCompletion)
@@ -166,7 +175,7 @@ public sealed class HybridSpeechTranslator(
             if (text.Length == 0) return;
             try
             {
-                await mt.TranslateAsync(text, t.Result.Lang, RobotSettings.OtherLang(t.Result.Lang), CancellationToken.None);
+                await mt.TranslateAsync(text, t.Result.Lang, Languages.Destination(t.Result.Lang, target), CancellationToken.None);
             }
             catch (Exception ex)
             {
@@ -204,6 +213,8 @@ public sealed class HybridTextToSpeech(
                 log.LogWarning("Gemini TTS loi, dung Piper: {Message}", ex.Message);
             }
         }
+        if (online is not null) Languages.RequireViEnOffline(lang);
+        else Languages.RequireViEn(lang);
         return new TtsAudio(await offline.SynthesizeAsync(text, lang, ct), Pcm.SampleRate);
     }
 }

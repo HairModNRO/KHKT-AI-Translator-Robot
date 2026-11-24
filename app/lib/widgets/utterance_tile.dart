@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../api/languages.dart';
 import '../api/models.dart';
 
 class UtteranceTile extends StatelessWidget {
@@ -17,7 +18,7 @@ class UtteranceTile extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final details = [
-      '${item.srcLang.toUpperCase()} → ${item.tgtLang.toUpperCase()}',
+      '${languageName(item.srcLang)} → ${languageName(item.tgtLang)}',
       stamp(item.at),
       item.route,
       if (item.totalMs != null) '${item.totalMs} ms',

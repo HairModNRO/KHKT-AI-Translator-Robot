@@ -6,6 +6,7 @@ using Google.Protobuf;
 using Microsoft.Extensions.Options;
 using TranslatorProxy.Audio;
 using TranslatorProxy.History;
+using TranslatorProxy.Robots;
 
 namespace TranslatorProxy.Pipeline.Google;
 
@@ -14,8 +15,9 @@ public sealed class GoogleSpeechToText(IOptions<GoogleOptions> options, ILogger<
     readonly GoogleOptions _o = options.Value;
     readonly SpeechClient _client = new SpeechClientBuilder { ApiKey = options.Value.ApiKey }.Build();
 
-    public async Task<SttResult> TranscribeAsync(short[] pcm, string? lang, IReadOnlyList<ContextTurn> history, CancellationToken ct)
+    public async Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<ContextTurn> history, CancellationToken ct)
     {
+        string? lang = settings.ViEnSourceLang;
         var cfg = new RecognitionConfig
         {
             Encoding = RecognitionConfig.Types.AudioEncoding.Linear16,
@@ -44,6 +46,7 @@ public sealed class GoogleTranslator(IOptions<GoogleOptions> options) : ITransla
 
     public async Task<Translation> TranslateAsync(string text, string from, string to, CancellationToken ct)
     {
+        Languages.RequireViEn(to);
         var r = await _client.TranslateTextAsync(text, to, from, cancellationToken: ct);
         return new Translation(r.TranslatedText, "google");
     }
@@ -56,6 +59,7 @@ public sealed class GoogleTextToSpeech(IOptions<GoogleOptions> options) : ITextT
 
     public async Task<TtsAudio> SynthesizeAsync(string text, string lang, CancellationToken ct)
     {
+        Languages.RequireViEn(lang);
         var resp = await _client.SynthesizeSpeechAsync(new SynthesizeSpeechRequest
         {
             Input = new SynthesisInput { Text = text },

@@ -1,15 +1,18 @@
 import 'package:flutter/material.dart';
 
 import '../api/api_client.dart';
+import '../api/languages.dart';
 import '../api/models.dart';
 import '../push/push_settings.dart';
 
 class ControlScreen extends StatefulWidget {
-  const ControlScreen({super.key, required this.api, this.push, this.onWifiSetup});
+  const ControlScreen({super.key, required this.api, this.push, this.onWifiSetup, this.onOfflineCheck, this.onTarget});
 
   final ApiClient api;
   final PushSettings? push;
   final VoidCallback? onWifiSetup;
+  final VoidCallback? onOfflineCheck;
+  final ValueChanged<String>? onTarget;
 
   @override
   State<ControlScreen> createState() => _ControlScreenState();
@@ -19,6 +22,7 @@ class _ControlScreenState extends State<ControlScreen> {
   final _text = TextEditingController();
   double _volume = 100;
   String _direction = 'auto';
+  String _target = 'en';
   String _lang = 'en';
   bool _sending = false;
 
@@ -41,20 +45,24 @@ class _ControlScreenState extends State<ControlScreen> {
       setState(() {
         _volume = info.volume.toDouble();
         _direction = info.direction;
+        _target = info.target;
       });
+      widget.onTarget?.call(info.target);
     } on ApiException catch (e) {
       _show(e.message);
     }
   }
 
-  Future<void> _apply({int? volume, String? direction}) async {
+  Future<void> _apply({int? volume, String? direction, String? target}) async {
     try {
-      final s = await widget.api.putSettings(defaultRobotId, volume: volume, direction: direction);
+      final s = await widget.api.putSettings(defaultRobotId, volume: volume, direction: direction, target: target);
       if (!mounted) return;
       setState(() {
         _volume = s.volume.toDouble();
         _direction = s.direction;
+        _target = s.target;
       });
+      widget.onTarget?.call(s.target);
     } on ApiException catch (e) {
       _show(e.message);
     }
@@ -112,13 +120,24 @@ class _ControlScreenState extends State<ControlScreen> {
           onChangeEnd: (v) => _apply(volume: v.round()),
         ),
         const SizedBox(height: 16),
+        Text('Ngôn ngữ của khách', style: title),
+        DropdownButton<String>(
+          key: const Key('target'),
+          isExpanded: true,
+          value: _target,
+          items: [for (final code in guestLanguages) DropdownMenuItem(value: code, child: Text(languageName(code)))],
+          onChanged: (code) {
+            if (code != null) _apply(target: code);
+          },
+        ),
+        const SizedBox(height: 16),
         Text('Hướng dịch', style: title),
         const SizedBox(height: 8),
         SegmentedButton<String>(
           segments: const [
-            ButtonSegment(value: 'auto', label: Text('Tự động')),
-            ButtonSegment(value: 'vi-en', label: Text('Việt → Anh')),
-            ButtonSegment(value: 'en-vi', label: Text('Anh → Việt')),
+            ButtonSegment(value: 'auto', label: Text('Tự nhận')),
+            ButtonSegment(value: 'from-vi', label: Text('Việt → khách')),
+            ButtonSegment(value: 'to-vi', label: Text('Khách → Việt')),
           ],
           selected: {_direction},
           onSelectionChanged: (s) => _apply(direction: s.first),
@@ -149,13 +168,14 @@ class _ControlScreenState extends State<ControlScreen> {
           decoration: const InputDecoration(hintText: 'Nhập câu', border: OutlineInputBorder()),
         ),
         const SizedBox(height: 8),
-        SegmentedButton<String>(
-          segments: const [
-            ButtonSegment(value: 'vi', label: Text('Tiếng Việt')),
-            ButtonSegment(value: 'en', label: Text('Tiếng Anh')),
-          ],
-          selected: {_lang},
-          onSelectionChanged: (s) => setState(() => _lang = s.first),
+        DropdownButton<String>(
+          key: const Key('say-lang'),
+          isExpanded: true,
+          value: _lang,
+          items: [for (final code in sayLanguages) DropdownMenuItem(value: code, child: Text(languageName(code)))],
+          onChanged: (code) {
+            if (code != null) setState(() => _lang = code);
+          },
         ),
         const SizedBox(height: 8),
         FilledButton.icon(
@@ -176,6 +196,16 @@ class _ControlScreenState extends State<ControlScreen> {
             onTap: widget.onWifiSetup,
           ),
         ],
+        if (widget.onOfflineCheck != null)
+          ListTile(
+            key: const Key('offline-check'),
+            contentPadding: EdgeInsets.zero,
+            leading: const Icon(Icons.wifi_off),
+            title: const Text('Kiểm tra offline'),
+            subtitle: const Text('Nghe, dịch, đọc ngay trên iPhone khi không có Internet'),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: widget.onOfflineCheck,
+          ),
       ],
     );
   }

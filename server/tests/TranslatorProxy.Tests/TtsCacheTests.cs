@@ -22,7 +22,7 @@ public class TtsCacheTests
 
     sealed class FixedStt : ISpeechToText
     {
-        public Task<SttResult> TranscribeAsync(short[] pcm, string? lang, IReadOnlyList<ContextTurn> history, CancellationToken ct) =>
+        public Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<ContextTurn> history, CancellationToken ct) =>
             Task.FromResult(new SttResult("Xin chào", "vi"));
     }
 

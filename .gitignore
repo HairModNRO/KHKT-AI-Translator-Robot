@@ -44,3 +44,4 @@ server/offline/**/__pycache__/
 server/offline/.pytest_cache/
 *.db
 .tmp/
+server/src/TranslatorProxy/Properties/launchSettings.json

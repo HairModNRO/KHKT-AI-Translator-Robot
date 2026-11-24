@@ -1,5 +1,6 @@
 using TranslatorProxy.Audio;
 using TranslatorProxy.History;
+using TranslatorProxy.Robots;
 
 namespace TranslatorProxy.Pipeline;
 
@@ -14,10 +15,10 @@ public sealed class PassthroughPreprocessor : IAudioPreprocessor
 
 public sealed class MockSpeechToText : ISpeechToText
 {
-    public Task<SttResult> TranscribeAsync(short[] pcm, string? lang, IReadOnlyList<ContextTurn> history, CancellationToken ct)
+    public Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<ContextTurn> history, CancellationToken ct)
     {
         int ms = Pcm.DurationMs(pcm.Length);
-        string detected = lang ?? "vi";
+        string detected = settings.Direction == "to-vi" ? "en" : "vi";
         string text = detected == "en"
             ? $"Hello, this is a test sentence ({ms} ms)"
             : $"Xin chào, đây là câu thử ({ms} ms)";
@@ -27,8 +28,11 @@ public sealed class MockSpeechToText : ISpeechToText
 
 public sealed class MockTranslator : ITranslator
 {
-    public Task<Translation> TranslateAsync(string text, string from, string to, CancellationToken ct) =>
-        Task.FromResult(new Translation($"[{to.ToUpperInvariant()}] {text}", "mock"));
+    public Task<Translation> TranslateAsync(string text, string from, string to, CancellationToken ct)
+    {
+        Languages.RequireViEn(to);
+        return Task.FromResult(new Translation($"[{to.ToUpperInvariant()}] {text}", "mock"));
+    }
 }
 
 public sealed class MockTextToSpeech : ITextToSpeech
@@ -40,6 +44,7 @@ public sealed class MockTextToSpeech : ITextToSpeech
 
     public Task<TtsAudio> SynthesizeAsync(string text, string lang, CancellationToken ct)
     {
+        Languages.RequireViEn(lang);
         int words = text.Split(' ', StringSplitOptions.RemoveEmptyEntries).Length;
         var pcm = new short[words * (BeepSamples + GapSamples)];
         for (int w = 0; w < words; w++)

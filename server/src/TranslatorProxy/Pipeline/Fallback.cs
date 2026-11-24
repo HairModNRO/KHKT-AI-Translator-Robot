@@ -1,5 +1,6 @@
 using System.Collections.Concurrent;
 using TranslatorProxy.History;
+using TranslatorProxy.Robots;
 
 namespace TranslatorProxy.Pipeline;
 
@@ -41,20 +42,20 @@ public sealed class FallbackSpeechTranslator(
     readonly ConcurrentDictionary<string, ITranslator> _owner = new();
     readonly PrimarySkip _skip = new(clock ?? TimeProvider.System, log, "Nha cung cap");
 
-    public async Task<SttResult> TranscribeAsync(short[] pcm, string? lang, IReadOnlyList<ContextTurn> history, CancellationToken ct)
+    public async Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<ContextTurn> history, CancellationToken ct)
     {
         if (!_skip.Active)
         {
             try
             {
-                return Remember(await primaryStt.TranscribeAsync(pcm, lang, history, ct), primaryMt);
+                return Remember(await primaryStt.TranscribeAsync(pcm, settings, history, ct), primaryMt);
             }
             catch (Exception ex) when (!ct.IsCancellationRequested)
             {
                 _skip.Failed(ex);
             }
         }
-        return Remember(await secondaryStt.TranscribeAsync(pcm, lang, history, ct), secondaryMt);
+        return Remember(await secondaryStt.TranscribeAsync(pcm, settings, history, ct), secondaryMt);
     }
 
     SttResult Remember(SttResult r, ITranslator mt)

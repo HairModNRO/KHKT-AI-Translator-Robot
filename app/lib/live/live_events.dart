@@ -119,6 +119,13 @@ class LiveEvents extends ChangeNotifier {
     }
   }
 
+  void addLocal(Utterance u) {
+    if (_disposed) return;
+    items.insert(0, u);
+    if (items.length > maxItems) items.removeLast();
+    notifyListeners();
+  }
+
   @override
   void dispose() {
     _disposed = true;

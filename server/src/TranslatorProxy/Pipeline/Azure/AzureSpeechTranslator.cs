@@ -4,6 +4,7 @@ using Microsoft.CognitiveServices.Speech.Audio;
 using Microsoft.CognitiveServices.Speech.Translation;
 using Microsoft.Extensions.Options;
 using TranslatorProxy.Audio;
+using TranslatorProxy.Robots;
 using TranslatorProxy.History;
 
 namespace TranslatorProxy.Pipeline.Azure;
@@ -14,8 +15,9 @@ public sealed class AzureSpeechTranslator(IOptions<AzureOptions> options, ILogge
     readonly AzureOptions _o = options.Value;
     readonly ConcurrentDictionary<string, IReadOnlyDictionary<string, string>> _translations = new();
 
-    public async Task<SttResult> TranscribeAsync(short[] pcm, string? lang, IReadOnlyList<ContextTurn> history, CancellationToken ct)
+    public async Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<ContextTurn> history, CancellationToken ct)
     {
+        string? lang = settings.ViEnSourceLang;
         var cfg = SpeechTranslationConfig.FromEndpoint(
             new Uri(_o.SttEndpoint ?? $"wss://{_o.Region}.stt.speech.microsoft.com/speech/universal/v2"), _o.Key);
         cfg.SpeechRecognitionLanguage = AzureOptions.Locale(lang ?? "vi");
@@ -75,7 +77,9 @@ public sealed class AzureSpeechTranslator(IOptions<AzureOptions> options, ILogge
 
     public Task<Translation> TranslateAsync(string text, string from, string to, CancellationToken ct)
     {
-        if (_translations.TryRemove(text, out var map) && map.TryGetValue(to, out var translated) && translated.Length > 0)
+        var found = _translations.TryRemove(text, out var map);
+        Languages.RequireViEn(to);
+        if (found && map!.TryGetValue(to, out var translated) && translated.Length > 0)
             return Task.FromResult(new Translation(translated, "azure"));
         throw new InvalidOperationException("azure_no_translation");
     }

@@ -7,6 +7,7 @@ class RobotInfo {
     required this.state,
     required this.volume,
     required this.direction,
+    this.target = 'en',
     this.fw,
     this.boot,
   });
@@ -17,6 +18,7 @@ class RobotInfo {
         state: j['state'] as String,
         volume: j['volume'] as int,
         direction: j['direction'] as String,
+        target: j['target'] as String? ?? 'en',
         fw: j['fw'] as String?,
         boot: j['boot'] as String?,
       );
@@ -26,6 +28,7 @@ class RobotInfo {
   final String state;
   final int volume;
   final String direction;
+  final String target;
   final String? fw;
   final String? boot;
 }

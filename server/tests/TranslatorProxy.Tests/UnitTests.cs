@@ -73,8 +73,8 @@ public class ProtocolTests
 public class RobotSettingsTests
 {
     [Fact]
-    public void Default_IsAuto_NoDenoise_70() =>
-        Assert.Equal(new RobotSettings("auto", false, 100), RobotSettings.Default);
+    public void Default_IsAuto_NoDenoise_100_English() =>
+        Assert.Equal(new RobotSettings("auto", false, 100, "en"), RobotSettings.Default);
 
     [Theory]
     [InlineData(80, 30)]
@@ -90,17 +90,112 @@ public class RobotSettingsTests
     public void Clamp_UnknownDirection_FallsBackToAuto(string? dir) =>
         Assert.Equal("auto", new RobotSettings(dir!, false, 10).Clamp(30).Direction);
 
+    [Theory]
+    [InlineData("vi-en", "from-vi")]
+    [InlineData("en-vi", "to-vi")]
+    [InlineData("auto", "auto")]
+    [InlineData("from-vi", "from-vi")]
+    [InlineData("to-vi", "to-vi")]
+    public void Clamp_MapsLegacyDirections(string dir, string expected) =>
+        Assert.Equal(expected, new RobotSettings(dir, false, 10).Clamp(30).Direction);
+
+    [Theory]
+    [InlineData("ko", "ko")]
+    [InlineData("pt", "pt")]
+    [InlineData("vi", "en")]
+    [InlineData("xx", "en")]
+    [InlineData(null, "en")]
+    public void Clamp_UnknownTarget_FallsBackToEnglish(string? target, string expected) =>
+        Assert.Equal(expected, new RobotSettings("auto", false, 10, target!).Clamp(30).Target);
+
     [Fact]
-    public void ForcedSourceLang_NullForAuto_ElseFirstPart()
+    public void ForcedSourceLang_ViOnlyForFromVi()
     {
         Assert.Null(new RobotSettings("auto", false, 10).ForcedSourceLang);
-        Assert.Equal("en", new RobotSettings("en-vi", false, 10).ForcedSourceLang);
+        Assert.Equal("vi", new RobotSettings("from-vi", false, 10).ForcedSourceLang);
+        Assert.Null(new RobotSettings("to-vi", false, 10).ForcedSourceLang);
+    }
+
+    [Theory]
+    [InlineData("auto", "en", null)]
+    [InlineData("auto", "ko", null)]
+    [InlineData("from-vi", "en", "vi")]
+    [InlineData("from-vi", "ko", "vi")]
+    [InlineData("to-vi", "en", "en")]
+    [InlineData("to-vi", "ko", null)]
+    public void ViEnSourceLang_HintsOnlyViEnPaths(string dir, string target, string? expected) =>
+        Assert.Equal(expected, new RobotSettings(dir, false, 10, target).ViEnSourceLang);
+
+}
+
+public class LanguagesTests
+{
+    [Fact]
+    public void Guests_AreTheFourteenSpecLanguages() =>
+        Assert.Equal(new[] { "en", "zh", "ja", "ko", "fr", "de", "es", "ru", "th", "id", "hi", "ar", "it", "pt" }.Order(),
+            Languages.Guests.Keys.Order());
+
+    [Theory]
+    [InlineData("en", true)]
+    [InlineData("ko", true)]
+    [InlineData("vi", false)]
+    [InlineData("KO", false)]
+    [InlineData("xx", false)]
+    [InlineData(null, false)]
+    public void IsGuest(string? code, bool expected) => Assert.Equal(expected, Languages.IsGuest(code));
+
+    [Theory]
+    [InlineData("vi", true)]
+    [InlineData("pt", true)]
+    [InlineData("xx", false)]
+    [InlineData(null, false)]
+    public void IsSpeakable(string? code, bool expected) => Assert.Equal(expected, Languages.IsSpeakable(code));
+
+    [Theory]
+    [InlineData("vi", "vi")]
+    [InlineData("KO", "ko")]
+    [InlineData("en-US", "en")]
+    [InlineData("zh_TW", "zh")]
+    [InlineData("fil", "fil")]
+    [InlineData("vie", "vi")]
+    [InlineData("", "und")]
+    [InlineData("none", "und")]
+    [InlineData("Japanese", "und")]
+    [InlineData("1a", "und")]
+    public void Code_NormalizesOrUnd(string raw, string expected) => Assert.Equal(expected, Languages.Code(raw));
+
+    [Theory]
+    [InlineData("vi", "ko", "ko")]
+    [InlineData("vi", "en", "en")]
+    [InlineData("en", "ko", "vi")]
+    [InlineData("ja", "en", "vi")]
+    [InlineData("und", "en", "vi")]
+    public void Destination_VietnameseGoesToTarget_ElseVietnamese(string source, string target, string expected) =>
+        Assert.Equal(expected, Languages.Destination(source, target));
+
+    [Theory]
+    [InlineData("vi", "en", true)]
+    [InlineData("en", "vi", true)]
+    [InlineData("vi", "ko", false)]
+    [InlineData("ja", "vi", false)]
+    [InlineData("en", "en", false)]
+    public void IsViEn_OnlyForVietnameseEnglishPairs(string source, string target, bool expected) =>
+        Assert.Equal(expected, Languages.IsViEn(source, target));
+
+    [Fact]
+    public void RequireViEn_ThrowsForOtherLanguages()
+    {
+        Languages.RequireViEn("vi");
+        Languages.RequireViEn("en");
+        var ex = Assert.Throws<NotSupportedException>(() => Languages.RequireViEn("ko"));
+        Assert.Equal("ngôn ngữ ko chưa hỗ trợ ở chế độ này", ex.Message);
     }
 
     [Fact]
-    public void OtherLang_Swaps()
+    public void EnglishName_KnownOrCode()
     {
-        Assert.Equal("en", RobotSettings.OtherLang("vi"));
-        Assert.Equal("vi", RobotSettings.OtherLang("en"));
+        Assert.Equal("Korean", Languages.EnglishName("ko"));
+        Assert.Equal("English", Languages.EnglishName("en"));
+        Assert.Equal("xx", Languages.EnglishName("xx"));
     }
 }

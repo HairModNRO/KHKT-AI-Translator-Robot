@@ -6,6 +6,7 @@ using TranslatorProxy.History;
 using TranslatorProxy.Pipeline;
 using TranslatorProxy.Pipeline.Gemini;
 using TranslatorProxy.Pipeline.OpenRouter;
+using TranslatorProxy.Robots;
 
 namespace TranslatorProxy.Tests;
 
@@ -37,7 +38,7 @@ public class OpenRouterSpeechTests
         opt.ChatTimeoutSeconds = 1;
         var o = Options.Create(opt);
         var stt = new OpenRouterSpeechTranslator(new OpenRouterClient(new HttpClient(h), o), o, NullLogger<OpenRouterSpeechTranslator>.Instance);
-        var r = await stt.TranscribeAsync(new short[1600], null, [], default);
+        var r = await stt.TranscribeAsync(new short[1600], RobotSettings.Default, [], default);
         Assert.Equal(new SttResult("Xin chào", "vi"), r);
         Assert.Equal(2, h.Calls);
     }
@@ -62,13 +63,16 @@ public class OpenRouterSpeechTests
     {
         var (stt, _) = Stt("{}");
         ContextTurn[] history = [new("vi", "Chị ơi", "en", "Excuse me")];
+        var settings = new RobotSettings("from-vi", false, 100, "ko");
         var pcm = new short[1600];
-        var body = stt.BuildBody(pcm, "vi", history);
+        var body = stt.BuildBody(pcm, settings, history);
         Assert.Equal("google/gemini-3.1-flash-lite", body["model"]!.GetValue<string>());
         Assert.Equal(0, body["temperature"]!.GetValue<int>());
         var messages = body["messages"]!.AsArray();
         Assert.Equal("system", messages[0]!["role"]!.GetValue<string>());
-        Assert.Equal(GeminiSpeechTranslator.SystemText("vi", history), messages[0]!["content"]!.GetValue<string>());
+        string system = messages[0]!["content"]!.GetValue<string>();
+        Assert.Equal(GeminiSpeechTranslator.SystemText(settings, history), system);
+        Assert.Contains("Korean (ko)", system);
         var part = messages[1]!["content"]![0]!;
         Assert.Equal("input_audio", part["type"]!.GetValue<string>());
         Assert.Equal("wav", part["input_audio"]!["format"]!.GetValue<string>());
@@ -77,6 +81,9 @@ public class OpenRouterSpeechTests
         Assert.Equal("json_schema", format["type"]!.GetValue<string>());
         Assert.True(format["json_schema"]!["strict"]!.GetValue<bool>());
         Assert.Equal(new[] { "lang", "text", "translation" }, format["json_schema"]!["schema"]!["required"]!.AsArray().Select(n => n!.GetValue<string>()));
+        var lang = format["json_schema"]!["schema"]!["properties"]!["lang"]!;
+        Assert.Equal("string", lang["type"]!.GetValue<string>());
+        Assert.Null(lang["enum"]);
         Assert.Equal("minimal", body["reasoning"]!["effort"]!.GetValue<string>());
         Assert.Equal("latency", body["provider"]!["sort"]!.GetValue<string>());
         Assert.True(body["usage"]!["include"]!.GetValue<bool>());
@@ -86,7 +93,7 @@ public class OpenRouterSpeechTests
     public async Task Transcribe_ParsesJson_TranslateReturnsOpenRouterRoute()
     {
         var (stt, h) = Stt("""{"lang":"vi","text":"Xin chào","translation":"Hello"}""");
-        var r = await stt.TranscribeAsync(new short[1600], null, [], default);
+        var r = await stt.TranscribeAsync(new short[1600], RobotSettings.Default, [], default);
         Assert.Equal(new SttResult("Xin chào", "vi", 0.00015), r);
         Assert.Equal(new Translation("Hello", "openrouter"), await stt.TranslateAsync("Xin chào", "vi", "en", default));
         Assert.Single(h.Seen);
@@ -97,8 +104,25 @@ public class OpenRouterSpeechTests
     public async Task Transcribe_NoneLang_ReturnsEmptyText()
     {
         var (stt, _) = Stt("""{"lang":"none","text":"","translation":""}""");
-        var r = await stt.TranscribeAsync(new short[1600], "en", [], default);
-        Assert.Equal(new SttResult("", "en", 0.00015), r);
+        var r = await stt.TranscribeAsync(new short[1600], new RobotSettings("from-vi", false, 100, "ko"), [], default);
+        Assert.Equal(new SttResult("", "vi", 0.00015), r);
+    }
+
+    [Fact]
+    public async Task Transcribe_ForeignLang_KeepsCode()
+    {
+        var (stt, _) = Stt("""{"lang":"ja","text":"こんにちは","translation":"Xin chào"}""");
+        var r = await stt.TranscribeAsync(new short[1600], RobotSettings.Default, [], default);
+        Assert.Equal(new SttResult("こんにちは", "ja", 0.00015), r);
+        Assert.Equal(new Translation("Xin chào", "openrouter"), await stt.TranslateAsync("こんにちは", "ja", "vi", default));
+    }
+
+    [Fact]
+    public async Task Transcribe_InvalidLang_BecomesUnd()
+    {
+        var (stt, _) = Stt("""{"lang":"Japanese","text":"こんにちは","translation":"Xin chào"}""");
+        var r = await stt.TranscribeAsync(new short[1600], RobotSettings.Default, [], default);
+        Assert.Equal("und", r.Lang);
     }
 
     [Fact]

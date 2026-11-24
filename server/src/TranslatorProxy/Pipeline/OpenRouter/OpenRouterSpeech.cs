@@ -4,6 +4,7 @@ using System.Text.Json.Nodes;
 using Microsoft.Extensions.Options;
 using TranslatorProxy.Audio;
 using TranslatorProxy.History;
+using TranslatorProxy.Robots;
 using TranslatorProxy.Pipeline.Gemini;
 
 namespace TranslatorProxy.Pipeline.OpenRouter;
@@ -16,20 +17,20 @@ public sealed class OpenRouterSpeechTranslator(OpenRouterClient client, IOptions
 
     const string Schema = """
         {"type":"object","properties":{
-          "lang":{"type":"string","enum":["vi","en","none"]},
+          "lang":{"type":"string"},
           "text":{"type":"string"},
           "translation":{"type":"string"}},
          "required":["lang","text","translation"],"additionalProperties":false}
         """;
 
-    public JsonObject BuildBody(short[] pcm, string? lang, IReadOnlyList<ContextTurn> history)
+    public JsonObject BuildBody(short[] pcm, RobotSettings settings, IReadOnlyList<ContextTurn> history)
     {
         var body = new JsonObject
         {
             ["model"] = _o.Model,
             ["temperature"] = 0,
             ["messages"] = new JsonArray(
-                new JsonObject { ["role"] = "system", ["content"] = GeminiSpeechTranslator.SystemText(lang, history) },
+                new JsonObject { ["role"] = "system", ["content"] = GeminiSpeechTranslator.SystemText(settings, history) },
                 new JsonObject
                 {
                     ["role"] = "user",
@@ -51,9 +52,9 @@ public sealed class OpenRouterSpeechTranslator(OpenRouterClient client, IOptions
         return body;
     }
 
-    public async Task<SttResult> TranscribeAsync(short[] pcm, string? lang, IReadOnlyList<ContextTurn> history, CancellationToken ct)
+    public async Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<ContextTurn> history, CancellationToken ct)
     {
-        var body = BuildBody(pcm, lang, history);
+        var body = BuildBody(pcm, settings, history);
         ChatReply reply;
         try
         {
@@ -65,7 +66,7 @@ public sealed class OpenRouterSpeechTranslator(OpenRouterClient client, IOptions
             reply = await client.ChatAsync(body, ct);
         }
         var r = GeminiSpeechTranslator.ParseResult(reply.Content);
-        string srcLang = r.Lang is "vi" or "en" ? r.Lang : lang ?? "vi";
+        string srcLang = r.Text.Length == 0 ? settings.ForcedSourceLang ?? "vi" : Languages.Code(r.Lang);
         if (r.Text.Length > 0 && r.Translation.Length > 0) _translations[r.Text] = r.Translation;
         log.LogInformation("OpenRouter STT: {Lang} \"{Text}\" -> \"{Translation}\" (cost ${Cost})", srcLang, r.Text, r.Translation,
             reply.Cost?.ToString("0.000000", CultureInfo.InvariantCulture) ?? "?");

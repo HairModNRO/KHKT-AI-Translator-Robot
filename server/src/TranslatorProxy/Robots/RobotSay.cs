@@ -16,11 +16,18 @@ public static class RobotSay
         var session = robots.Find(robotId);
         if (session is null) return Results.NotFound(new { error = "robot_offline" });
 
-        string l = lang == "vi" ? "vi" : "en";
+        string l = Languages.IsSpeakable(lang) ? lang! : "en";
         var audio = cache?.TryGet(text, l);
         if (audio is null)
         {
-            audio = await tts.SynthesizeAsync(text, l, ct);
+            try
+            {
+                audio = await tts.SynthesizeAsync(text, l, ct);
+            }
+            catch (NotSupportedException ex)
+            {
+                return Results.Json(new { error = "lang_unsupported", message = ex.Message }, statusCode: StatusCodes.Status400BadRequest);
+            }
             cache?.Put(text, l, audio);
         }
         if (audio.SampleRate != Pcm.SampleRate) return Results.Problem($"tts_rate_{audio.SampleRate}");
