@@ -36,7 +36,7 @@ class _HomeScreenState extends State<HomeScreen> {
   late final LiveEvents _live = LiveEvents(widget.connection)..start();
   late final HistoryPlayer _player = HistoryPlayer(_api);
   OfflineHost? _offline;
-  final _target = ValueNotifier<String>('en');
+  final _viEnOnly = ValueNotifier<bool>(true);
   int _tab = 0;
 
   @override
@@ -67,7 +67,7 @@ class _HomeScreenState extends State<HomeScreen> {
     _live.dispose();
     _player.dispose();
     _api.close();
-    _target.dispose();
+    _viEnOnly.dispose();
     super.dispose();
   }
 
@@ -83,11 +83,11 @@ class _HomeScreenState extends State<HomeScreen> {
       body: IndexedStack(
         index: _tab,
         children: [
-          LiveScreen(live: _live, offline: _offline, target: _target),
+          LiveScreen(live: _live, offline: _offline, viEnOnly: _viEnOnly),
           HistoryScreen(api: _api, play: _player.play),
           ControlScreen(
             api: _api,
-            onTarget: (code) => _target.value = code,
+            onSettings: (s) => _viEnOnly.value = s.viEnOnly,
             push: widget.push,
             onWifiSetup: widget.ble == null ? null : _openWifiSetup,
             onOfflineCheck: widget.offlineEngine == null ? null : _openOfflineCheck,

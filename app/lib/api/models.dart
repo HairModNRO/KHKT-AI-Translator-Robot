@@ -8,6 +8,8 @@ class RobotInfo {
     required this.volume,
     required this.direction,
     this.target = 'en',
+    this.pairA = 'vi',
+    this.pairB = 'en',
     this.fw,
     this.boot,
   });
@@ -19,6 +21,8 @@ class RobotInfo {
         volume: j['volume'] as int,
         direction: j['direction'] as String,
         target: j['target'] as String? ?? 'en',
+        pairA: j['pairA'] as String? ?? 'vi',
+        pairB: j['pairB'] as String? ?? 'en',
         fw: j['fw'] as String?,
         boot: j['boot'] as String?,
       );
@@ -29,8 +33,59 @@ class RobotInfo {
   final int volume;
   final String direction;
   final String target;
+  final String pairA;
+  final String pairB;
   final String? fw;
   final String? boot;
+
+  RobotSettings get settings =>
+      RobotSettings(volume: volume, direction: direction, target: target, pairA: pairA, pairB: pairB);
+}
+
+class RobotSettings {
+  const RobotSettings({
+    required this.volume,
+    required this.direction,
+    this.target = 'en',
+    this.pairA = 'vi',
+    this.pairB = 'en',
+  });
+
+  factory RobotSettings.fromJson(Map<String, dynamic> j) => RobotSettings(
+        volume: j['volume'] as int,
+        direction: j['direction'] as String,
+        target: j['target'] as String? ?? 'en',
+        pairA: j['pairA'] as String? ?? 'vi',
+        pairB: j['pairB'] as String? ?? 'en',
+      );
+
+  final int volume;
+  final String direction;
+  final String target;
+  final String pairA;
+  final String pairB;
+
+  bool get viEnOnly => switch (direction) {
+        'from-vi' => target == 'en',
+        'pair' => {pairA, pairB}.containsAll(const ['vi', 'en']),
+        _ => true,
+      };
+}
+
+class TextResult {
+  const TextResult({required this.sourceLang, required this.text, required this.targetLang, required this.translation});
+
+  factory TextResult.fromJson(Map<String, dynamic> j) => TextResult(
+        sourceLang: j['sourceLang'] as String,
+        text: j['text'] as String,
+        targetLang: j['targetLang'] as String,
+        translation: j['translation'] as String,
+      );
+
+  final String sourceLang;
+  final String text;
+  final String targetLang;
+  final String translation;
 }
 
 class RobotStatus {

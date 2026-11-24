@@ -83,16 +83,33 @@ void main() {
   test('server errors become ApiException with a Vietnamese message', () async {
     final api = ApiClient(testConnection, client: MockClient((r) async => jsonResponse({'error': 'busy'}, 409)));
     await expectLater(
-      api.say('robot-01', 'hi', 'en'),
+      api.speakText('robot-01', 'hi'),
       throwsA(isA<ApiException>()
           .having((e) => e.status, 'status', 409)
-          .having((e) => e.message, 'message', 'Robot đang bận')),
+          .having((e) => e.message, 'message', 'Robot đang bận, thử lại sau')),
     );
     final wrongKey = ApiClient(testConnection, client: MockClient((r) async => jsonResponse({'error': 'unauthorized'}, 401)));
     await expectLater(
       wrongKey.getRobot('robot-01'),
       throwsA(isA<ApiException>().having((e) => e.message, 'message', 'Sai khoá ứng dụng')),
     );
+  });
+
+  testWidgets('speakText waits past 10 s but other calls time out at 10 s', (tester) async {
+    final api = ApiClient(testConnection, client: MockClient((r) async {
+      await Future<void>.delayed(const Duration(seconds: 30));
+      return r.url.path.endsWith('/text')
+          ? jsonResponse({'sourceLang': 'vi', 'text': 'a', 'targetLang': 'en', 'translation': 'b'})
+          : jsonResponse({'id': 'robot-01', 'online': true, 'state': 'idle', 'volume': 70, 'direction': 'auto', 'target': 'en', 'fw': '1', 'boot': 'b'});
+    }));
+    TextResult? spoken;
+    Object? robotError;
+    api.speakText('robot-01', 'a').then((v) => spoken = v);
+    api.getRobot('robot-01').then<void>((_) {}, onError: (Object e) => robotError = e);
+    await tester.pump(const Duration(seconds: 31));
+    expect(robotError, isA<ApiException>().having((e) => e.status, 'status', 0));
+    expect(spoken, isNotNull);
+    expect(spoken!.translation, 'b');
   });
 
   test('settings errors have Vietnamese messages', () {
@@ -116,7 +133,7 @@ void main() {
     expect(info.target, 'en');
   });
 
-  test('putSettings and say send JSON bodies', () async {
+  test('putSettings sends JSON body', () async {
     final seen = <http.Request>[];
     final api = ApiClient(testConnection, client: MockClient((r) async {
       seen.add(r);
@@ -131,10 +148,6 @@ void main() {
     expect(seen[0].method, 'PUT');
     expect(seen[0].url.path, '/api/robots/robot-01/settings');
     expect(jsonDecode(seen[0].body), {'volume': 40, 'target': 'ko'});
-    await api.say('robot-01', 'Xin chào', 'vi');
-    expect(seen[1].method, 'POST');
-    expect(seen[1].url.path, '/api/robots/robot-01/say');
-    expect(jsonDecode(seen[1].body), {'text': 'Xin chào', 'lang': 'vi'});
   });
 
   test('historyAudio returns the raw bytes', () async {
@@ -146,5 +159,44 @@ void main() {
     expect(await api.historyAudio(5), [82, 73, 70, 70]);
     expect(seen.url.path, '/api/history/5/audio');
     expect(seen.headers['X-App-Key'], 'k1');
+  });
+
+  test('RobotSettings reads pair fields with defaults and knows Việt–Anh only modes', () {
+    final s = RobotSettings.fromJson({'volume': 40, 'direction': 'pair', 'target': 'ko', 'pairA': 'ko', 'pairB': 'ja'});
+    expect((s.volume, s.direction, s.target, s.pairA, s.pairB), (40, 'pair', 'ko', 'ko', 'ja'));
+    expect(s.viEnOnly, isFalse);
+    final d = RobotSettings.fromJson({'volume': 40, 'direction': 'auto'});
+    expect((d.target, d.pairA, d.pairB), ('en', 'vi', 'en'));
+    expect(d.viEnOnly, isTrue);
+    expect(const RobotSettings(volume: 1, direction: 'from-vi', target: 'en').viEnOnly, isTrue);
+    expect(const RobotSettings(volume: 1, direction: 'from-vi', target: 'ko').viEnOnly, isFalse);
+    expect(const RobotSettings(volume: 1, direction: 'pair', pairA: 'en', pairB: 'vi').viEnOnly, isTrue);
+    final info = RobotInfo.fromJson({'id': 'r', 'online': true, 'state': 'idle', 'volume': 70, 'direction': 'pair', 'pairA': 'zh', 'pairB': 'vi'});
+    expect((info.settings.pairA, info.settings.pairB, info.settings.volume), ('zh', 'vi', 70));
+  });
+
+  test('putSettings sends the pair and speakText posts the text', () async {
+    final seen = <http.Request>[];
+    final api = ApiClient(testConnection, client: MockClient((r) async {
+      seen.add(r);
+      return r.method == 'PUT'
+          ? jsonResponse({'volume': 40, 'direction': 'pair', 'target': 'en', 'pairA': 'ko', 'pairB': 'ja'})
+          : jsonResponse({'sourceLang': 'vi', 'text': 'Xin chào', 'targetLang': 'ko', 'translation': '안녕하세요'});
+    }));
+    final s = await api.putSettings('robot-01', direction: 'pair', pairA: 'ko', pairB: 'ja');
+    expect((s.direction, s.pairA, s.pairB), ('pair', 'ko', 'ja'));
+    expect(jsonDecode(seen[0].body), {'direction': 'pair', 'pairA': 'ko', 'pairB': 'ja'});
+    final r = await api.speakText('robot-01', 'Xin chào');
+    expect(seen[1].method, 'POST');
+    expect(seen[1].url.path, '/api/robots/robot-01/text');
+    expect(jsonDecode(seen[1].body), {'text': 'Xin chào'});
+    expect((r.sourceLang, r.text, r.targetLang, r.translation), ('vi', 'Xin chào', 'ko', '안녕하세요'));
+  });
+
+  test('new error messages', () {
+    expect(const ApiException(409, 'busy').message, 'Robot đang bận, thử lại sau');
+    expect(const ApiException(503, 'offline').message, 'Cần Internet');
+    expect(const ApiException(400, 'pair_invalid').message, 'Hai ngôn ngữ phải khác nhau');
+    expect(const ApiException(400, 'text_invalid').message, 'Câu phải từ 1 đến 500 ký tự');
   });
 }

@@ -6,13 +6,13 @@ import '../api/models.dart';
 import '../push/push_settings.dart';
 
 class ControlScreen extends StatefulWidget {
-  const ControlScreen({super.key, required this.api, this.push, this.onWifiSetup, this.onOfflineCheck, this.onTarget});
+  const ControlScreen({super.key, required this.api, this.push, this.onWifiSetup, this.onOfflineCheck, this.onSettings});
 
   final ApiClient api;
   final PushSettings? push;
   final VoidCallback? onWifiSetup;
   final VoidCallback? onOfflineCheck;
-  final ValueChanged<String>? onTarget;
+  final ValueChanged<RobotSettings>? onSettings;
 
   @override
   State<ControlScreen> createState() => _ControlScreenState();
@@ -20,11 +20,10 @@ class ControlScreen extends StatefulWidget {
 
 class _ControlScreenState extends State<ControlScreen> {
   final _text = TextEditingController();
+  RobotSettings _settings = const RobotSettings(volume: 100, direction: 'auto');
   double _volume = 100;
-  String _direction = 'auto';
-  String _target = 'en';
-  String _lang = 'en';
   bool _sending = false;
+  TextResult? _spoken;
 
   @override
   void initState() {
@@ -38,32 +37,30 @@ class _ControlScreenState extends State<ControlScreen> {
     super.dispose();
   }
 
+  void _set(RobotSettings s) {
+    setState(() {
+      _settings = s;
+      _volume = s.volume.toDouble();
+    });
+    widget.onSettings?.call(s);
+  }
+
   Future<void> _loadRobot() async {
     try {
       final info = await widget.api.getRobot(defaultRobotId);
-      if (!mounted) return;
-      setState(() {
-        _volume = info.volume.toDouble();
-        _direction = info.direction;
-        _target = info.target;
-      });
-      widget.onTarget?.call(info.target);
+      if (mounted) _set(info.settings);
     } on ApiException catch (e) {
       _show(e.message);
     }
   }
 
-  Future<void> _apply({int? volume, String? direction, String? target}) async {
+  Future<void> _apply({int? volume, String? direction, String? target, String? pairA, String? pairB}) async {
     try {
-      final s = await widget.api.putSettings(defaultRobotId, volume: volume, direction: direction, target: target);
-      if (!mounted) return;
-      setState(() {
-        _volume = s.volume.toDouble();
-        _direction = s.direction;
-        _target = s.target;
-      });
-      widget.onTarget?.call(s.target);
+      final s = await widget.api.putSettings(defaultRobotId,
+          volume: volume, direction: direction, target: target, pairA: pairA, pairB: pairB);
+      if (mounted) _set(s);
     } on ApiException catch (e) {
+      if (mounted) setState(() => _volume = _settings.volume.toDouble());
       _show(e.message);
     }
   }
@@ -78,16 +75,16 @@ class _ControlScreenState extends State<ControlScreen> {
     if (!ok) _show('Không đổi được thông báo');
   }
 
-  Future<void> _say() async {
+  Future<void> _speak() async {
     final text = _text.text.trim();
     if (text.isEmpty) {
-      _show('Nhập câu cho robot nói');
+      _show('Nhập câu cần nói');
       return;
     }
     setState(() => _sending = true);
     try {
-      await widget.api.say(defaultRobotId, text, _lang);
-      _show('Đã gửi cho robot');
+      final r = await widget.api.speakText(defaultRobotId, text);
+      if (mounted) setState(() => _spoken = r);
     } on ApiException catch (e) {
       _show(e.message);
     } finally {
@@ -102,9 +99,23 @@ class _ControlScreenState extends State<ControlScreen> {
       ..showSnackBar(SnackBar(content: Text(message)));
   }
 
+  DropdownButton<String> _picker(String key, String value, Iterable<String> codes, ValueChanged<String> onPick) =>
+      DropdownButton<String>(
+        key: Key(key),
+        isExpanded: true,
+        value: value,
+        items: [for (final code in codes) DropdownMenuItem(value: code, child: Text(languageName(code)))],
+        onChanged: (code) {
+          if (code != null && code != value) onPick(code);
+        },
+      );
+
   @override
   Widget build(BuildContext context) {
     final title = Theme.of(context).textTheme.titleMedium;
+    final s = _settings;
+    final fromVi = s.direction == 'from-vi';
+    final pair = s.direction == 'pair';
     return ListView(
       padding: const EdgeInsets.all(16),
       children: [
@@ -120,28 +131,33 @@ class _ControlScreenState extends State<ControlScreen> {
           onChangeEnd: (v) => _apply(volume: v.round()),
         ),
         const SizedBox(height: 16),
-        Text('Ngôn ngữ của khách', style: title),
-        DropdownButton<String>(
-          key: const Key('target'),
-          isExpanded: true,
-          value: _target,
-          items: [for (final code in guestLanguages) DropdownMenuItem(value: code, child: Text(languageName(code)))],
-          onChanged: (code) {
-            if (code != null) _apply(target: code);
-          },
-        ),
-        const SizedBox(height: 16),
         Text('Hướng dịch', style: title),
         const SizedBox(height: 8),
         SegmentedButton<String>(
-          segments: const [
-            ButtonSegment(value: 'auto', label: Text('Tự nhận')),
-            ButtonSegment(value: 'from-vi', label: Text('Việt → khách')),
-            ButtonSegment(value: 'to-vi', label: Text('Khách → Việt')),
+          key: const Key('mode'),
+          segments: [
+            const ButtonSegment(value: 'auto', label: Text('Tự động')),
+            ButtonSegment(value: 'from-vi', label: Text(fromVi ? 'Việt → ${shortLanguageName(s.target)}' : 'Việt → …')),
+            ButtonSegment(
+                value: 'pair',
+                label: Text(pair ? '${shortLanguageName(s.pairA)} ⇄ ${shortLanguageName(s.pairB)}' : '… ⇄ …')),
           ],
-          selected: {_direction},
-          onSelectionChanged: (s) => _apply(direction: s.first),
+          selected: {s.direction},
+          onSelectionChanged: (v) => _apply(direction: v.first),
         ),
+        if (fromVi) ...[
+          const SizedBox(height: 12),
+          Text('Ngôn ngữ của khách', style: title),
+          _picker('target', s.target, guestLanguages, (c) => _apply(target: c)),
+        ],
+        if (pair) ...[
+          const SizedBox(height: 12),
+          Text('Ngôn ngữ 1', style: title),
+          _picker('pair-a', s.pairA, allLanguages.where((c) => c != s.pairB), (c) => _apply(pairA: c)),
+          const SizedBox(height: 8),
+          Text('Ngôn ngữ 2', style: title),
+          _picker('pair-b', s.pairB, allLanguages.where((c) => c != s.pairA), (c) => _apply(pairB: c)),
+        ],
         if (widget.push != null) ...[
           const SizedBox(height: 16),
           ListenableBuilder(
@@ -157,33 +173,29 @@ class _ControlScreenState extends State<ControlScreen> {
           ),
         ],
         const SizedBox(height: 24),
-        Text('Cho robot nói', style: title),
+        Text('Phiên dịch cho người khiếm thính', style: title),
         const SizedBox(height: 8),
         TextField(
-          key: const Key('say-text'),
+          key: const Key('deaf-text'),
           controller: _text,
           minLines: 1,
           maxLines: 4,
           maxLength: 500,
-          decoration: const InputDecoration(hintText: 'Nhập câu', border: OutlineInputBorder()),
-        ),
-        const SizedBox(height: 8),
-        DropdownButton<String>(
-          key: const Key('say-lang'),
-          isExpanded: true,
-          value: _lang,
-          items: [for (final code in sayLanguages) DropdownMenuItem(value: code, child: Text(languageName(code)))],
-          onChanged: (code) {
-            if (code != null) setState(() => _lang = code);
-          },
+          decoration: const InputDecoration(hintText: 'Nhập câu cần nói', border: OutlineInputBorder()),
         ),
         const SizedBox(height: 8),
         FilledButton.icon(
-          key: const Key('say'),
-          onPressed: _sending ? null : _say,
+          key: const Key('speak'),
+          onPressed: _sending ? null : _speak,
           icon: const Icon(Icons.record_voice_over),
           label: const Text('Robot nói'),
         ),
+        if (_spoken != null)
+          Padding(
+            padding: const EdgeInsets.only(top: 8),
+            child: Text('Robot đã đọc (${languageName(_spoken!.targetLang)}): ${_spoken!.translation}',
+                key: const Key('spoken')),
+          ),
         if (widget.onWifiSetup != null) ...[
           const SizedBox(height: 24),
           ListTile(

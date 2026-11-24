@@ -44,3 +44,10 @@ public sealed record PipelineResult(string SourceLang, string TargetLang, string
 {
     public bool NoSpeech => SourceText.Length == 0;
 }
+
+public sealed record TextTranslation(string Lang, string Translation);
+
+public interface ITextInterpreter
+{
+    Task<TextTranslation> InterpretAsync(string text, RobotSettings settings, IReadOnlyList<ContextTurn> history, CancellationToken ct);
+}

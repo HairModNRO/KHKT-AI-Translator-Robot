@@ -194,4 +194,18 @@ public class OpenRouterSpeechTests
         await Assert.ThrowsAnyAsync<OperationCanceledException>(() => tts.SynthesizeAsync("Hi", "vi", default));
         Assert.Equal(1, slow.Calls);
     }
+
+    [Fact]
+    public async Task Interpret_SendsTypedTextWithTextPrompt_ParsesReply()
+    {
+        var (stt, h) = Stt("""{"lang":"vi","translation":"[ko] Xin chào"}""");
+        var settings = new RobotSettings("from-vi", false, 100, "ko");
+        var r = await stt.InterpretAsync("Xin chào", settings, [], default);
+        Assert.Equal(new TextTranslation("vi", "[ko] Xin chào"), r);
+        var body = stt.BuildTextBody("Xin chào", settings, []);
+        Assert.Equal(GeminiSpeechTranslator.TextSystemText(settings, []), body["messages"]![0]!["content"]!.GetValue<string>());
+        Assert.Equal("Xin chào", body["messages"]![1]!["content"]!.GetValue<string>());
+        Assert.Equal("json_schema", body["response_format"]!["type"]!.GetValue<string>());
+        Assert.Single(h.Seen);
+    }
 }

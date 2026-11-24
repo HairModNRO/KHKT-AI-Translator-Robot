@@ -34,7 +34,7 @@ public sealed class HybridSpeechTranslator(
 
         try
         {
-            var offlineTask = Task.Run(() => offline.TranscribeAsync(pcm, settings.ViEnSourceLang, ct), CancellationToken.None);
+            var offlineTask = Task.Run(() => offline.TranscribeAsync(pcm, null, ct), CancellationToken.None);
             if (online is not null)
             {
                 await Task.WhenAny(offlineTask, online);
@@ -61,11 +61,11 @@ public sealed class HybridSpeechTranslator(
             }
 
             string localText = local?.Text.Trim() ?? "";
-            bool books = local is not null && Languages.IsViEn(local.Lang, Languages.Destination(local.Lang, settings.Target));
+            bool books = local is not null && Languages.IsViEn(local.Lang, settings.Destination(local.Lang));
             if (books && Lookup(phrases, "Tra DB cau loi", localText, local!.Lang) is { } hit)
             {
                 onlineCts.Cancel();
-                if (online is not null && _mt is not null) Drain(online, _mt, settings.Target);
+                if (online is not null && _mt is not null) Drain(online, _mt, settings);
                 Answer("db", hit, localText, local.Lang);
                 return local;
             }
@@ -93,7 +93,7 @@ public sealed class HybridSpeechTranslator(
                     {
                         try
                         {
-                            var answer = await _mt.TranslateAsync(text, r.Lang, Languages.Destination(r.Lang, settings.Target), ct);
+                            var answer = await _mt.TranslateAsync(text, r.Lang, settings.Destination(r.Lang), ct);
                             _answers[(text, r.Lang)] = answer;
                             route = answer.Route;
                         }
@@ -163,7 +163,7 @@ public sealed class HybridSpeechTranslator(
             hit.Score >= 1.0 ? route : $"{route} ({hit.Score.ToString("F2", CultureInfo.InvariantCulture)})", lang, text, hit.Translation);
     }
 
-    void Drain(Task<SttResult> online, ITranslator mt, string target) =>
+    void Drain(Task<SttResult> online, ITranslator mt, RobotSettings settings) =>
         _ = online.ContinueWith(async t =>
         {
             if (t.Status != TaskStatus.RanToCompletion)
@@ -175,7 +175,7 @@ public sealed class HybridSpeechTranslator(
             if (text.Length == 0) return;
             try
             {
-                await mt.TranslateAsync(text, t.Result.Lang, Languages.Destination(t.Result.Lang, target), CancellationToken.None);
+                await mt.TranslateAsync(text, t.Result.Lang, settings.Destination(t.Result.Lang), CancellationToken.None);
             }
             catch (Exception ex)
             {

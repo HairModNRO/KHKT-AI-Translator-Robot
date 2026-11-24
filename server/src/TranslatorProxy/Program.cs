@@ -180,6 +180,9 @@ if (offline.Enabled)
         sp.GetRequiredService<IOptions<OfflineOptions>>(),
         sp.GetRequiredService<ILogger<HybridTextToSpeech>>()));
 }
+if (online) builder.Services.AddSingleton<ITextInterpreter>(sp => sp.GetRequiredService<OnlineProviders>().Text);
+else if (azure.Enabled || google.Enabled || offline.Enabled) builder.Services.AddSingleton<ITextInterpreter, NoTextInterpreter>();
+else builder.Services.AddSingleton<ITextInterpreter, MockTextInterpreter>();
 builder.Services.AddSingleton<TranslationPipeline>();
 builder.Services.AddSingleton<IRobotStore, InMemoryRobotStore>();
 var push = builder.Configuration.GetSection("Firebase").Get<PushOptions>() ?? new PushOptions();

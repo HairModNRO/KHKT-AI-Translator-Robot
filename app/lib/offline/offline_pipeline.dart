@@ -35,7 +35,7 @@ class OfflinePipeline {
   final OfflineEngine engine;
 
   static List<String> languagesFor(String direction) => switch (direction) {
-        'vi-en' || 'from-vi' => const ['vi'],
+        'vi-en' => const ['vi'],
         'en-vi' || 'to-vi' => const ['en'],
         _ => const ['vi', 'en'],
       };

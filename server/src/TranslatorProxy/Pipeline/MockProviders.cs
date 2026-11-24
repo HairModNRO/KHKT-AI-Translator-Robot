@@ -1,3 +1,4 @@
+using System.Text.RegularExpressions;
 using TranslatorProxy.Audio;
 using TranslatorProxy.History;
 using TranslatorProxy.Robots;
@@ -18,7 +19,7 @@ public sealed class MockSpeechToText : ISpeechToText
     public Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<ContextTurn> history, CancellationToken ct)
     {
         int ms = Pcm.DurationMs(pcm.Length);
-        string detected = settings.Direction == "to-vi" ? "en" : "vi";
+        string detected = settings.Direction == "pair" && settings.PairA == "en" ? "en" : "vi";
         string text = detected == "en"
             ? $"Hello, this is a test sentence ({ms} ms)"
             : $"Xin chào, đây là câu thử ({ms} ms)";
@@ -55,4 +56,24 @@ public sealed class MockTextToSpeech : ITextToSpeech
         }
         return Task.FromResult(new TtsAudio(pcm, Pcm.SampleRate));
     }
+}
+
+public sealed partial class MockTextInterpreter : ITextInterpreter
+{
+    [GeneratedRegex("[ăâđêôơưàáảãạằắẳẵặầấẩẫậèéẻẽẹềếểễệìíỉĩịòóỏõọồốổỗộờớởỡợùúủũụừứửữựỳýỷỹỵ]", RegexOptions.IgnoreCase)]
+    private static partial Regex Vietnamese();
+
+    public Task<TextTranslation> InterpretAsync(string text, RobotSettings settings, IReadOnlyList<ContextTurn> history, CancellationToken ct)
+    {
+        string lang = Vietnamese().IsMatch(text) ? "vi" : "en";
+        string to = settings.Destination(lang);
+        Languages.RequireViEn(to);
+        return Task.FromResult(new TextTranslation(lang, $"[{to.ToUpperInvariant()}] {text}"));
+    }
+}
+
+public sealed class NoTextInterpreter : ITextInterpreter
+{
+    public Task<TextTranslation> InterpretAsync(string text, RobotSettings settings, IReadOnlyList<ContextTurn> history, CancellationToken ct) =>
+        throw new InvalidOperationException("text_needs_gemini_or_openrouter");
 }

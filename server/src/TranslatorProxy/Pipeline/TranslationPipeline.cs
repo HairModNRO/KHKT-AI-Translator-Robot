@@ -21,14 +21,13 @@ public sealed class TranslationPipeline(
         var sw = Stopwatch.StartNew();
         var pre = preprocessor.Process(pcm, settings.Denoise);
         int preMs = Lap(sw);
-        string forced = settings.ForcedSourceLang ?? "vi";
         if (pre.Stats.NoSpeech)
-            return new(forced, Languages.Destination(forced, settings.Target), "", "", [], pre.Pcm, pre.Stats, new(preMs, 0, 0, 0));
+            return new("vi", settings.Destination("vi"), "", "", [], pre.Pcm, pre.Stats, new(preMs, 0, 0, 0));
 
         var source = await stt.TranscribeAsync(pre.Pcm, settings, history, ct);
         int sttMs = Lap(sw);
         var lang = Languages.Code(source.Lang);
-        var target = Languages.Destination(lang, settings.Target);
+        var target = settings.Destination(lang);
         string text = source.Text.Trim();
         if (text.Length == 0)
             return new(lang, target, "", "", [], pre.Pcm, pre.Stats, new(preMs, sttMs, 0, 0));

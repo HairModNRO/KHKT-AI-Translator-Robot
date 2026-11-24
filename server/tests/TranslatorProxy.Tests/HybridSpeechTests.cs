@@ -114,9 +114,10 @@ public class HybridSpeechTests
 
     static async Task<(SttResult Stt, string Translation)> Run(HybridSpeechTranslator h, string target = "en")
     {
-        var s = await h.TranscribeAsync(new short[16000], RobotSettings.Default with { Target = target }, [], default);
+        var settings = new RobotSettings("from-vi", false, 100, target);
+        var s = await h.TranscribeAsync(new short[16000], settings, [], default);
         string text = s.Text.Trim();
-        return (s, text.Length == 0 ? "" : (await h.TranslateAsync(text, s.Lang, Languages.Destination(s.Lang, target), default)).Text);
+        return (s, text.Length == 0 ? "" : (await h.TranslateAsync(text, s.Lang, settings.Destination(s.Lang), default)).Text);
     }
 
     [Fact]
@@ -291,7 +292,7 @@ public class HybridSpeechTests
     static async Task<Translation> RouteOf(HybridSpeechTranslator h)
     {
         var s = await h.TranscribeAsync(new short[16000], RobotSettings.Default, [], default);
-        return await h.TranslateAsync(s.Text.Trim(), s.Lang, Languages.Destination(s.Lang, "en"), default);
+        return await h.TranslateAsync(s.Text.Trim(), s.Lang, RobotSettings.Default.Destination(s.Lang), default);
     }
 
     sealed class CountingBook(params (string Vi, string En, double Score)[] rows) : IPhraseBook
@@ -330,15 +331,13 @@ public class HybridSpeechTests
         Assert.Equal(0, off.MtCalls);
     }
 
-    [Theory]
-    [InlineData("en", "en")]
-    [InlineData("ko", null)]
-    public async Task ToVi_OfflineSttHint_OnlyForEnglishGuest(string target, string? expected)
+    [Fact]
+    public async Task OfflineStt_NeverGetsALanguageHint()
     {
         var off = new FakeOffline();
         var h = Make(off, new FakeBook(), null, new OnlineGate(new ManualClock(), Opt()));
-        await h.TranscribeAsync(new short[16000], new RobotSettings("to-vi", false, 10, target), [], default);
-        Assert.Equal(expected, off.LastSttLang);
+        await h.TranscribeAsync(new short[16000], new RobotSettings("from-vi", false, 10, "en"), [], default);
+        Assert.Null(off.LastSttLang);
     }
 
     [Fact]

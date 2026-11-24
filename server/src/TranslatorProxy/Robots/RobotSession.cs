@@ -43,10 +43,20 @@ public sealed class RobotSession(
     bool _micAdpcm;
     TimeSpan _lead = PlaybackLead;
     Task _processing = Task.CompletedTask;
+    readonly object _gate = new();
     CancellationToken _ct;
     string? _boot;
 
     public Task Completion => _completion.Task;
+
+    public string? Boot => _boot;
+
+    public bool IsIdle
+    {
+        get { lock (_gate) return Idle(); }
+    }
+
+    bool Idle() => _processing.IsCompleted && !_recording && ws.State == WebSocketState.Open;
 
     public void Abort()
     {
@@ -141,15 +151,23 @@ public sealed class RobotSession(
                 await SendTextAsync(ServerMessages.Config(_settings));
                 break;
             case "start":
-                if (!_processing.IsCompleted)
+                bool claimed;
+                lock (_gate)
+                {
+                    claimed = _processing.IsCompleted;
+                    if (claimed)
+                    {
+                        _audio.SetLength(0);
+                        _utteranceSettings = _settings;
+                        _micAdpcm = _adpcm;
+                        _recording = true;
+                    }
+                }
+                if (!claimed)
                 {
                     await SendTextAsync(ServerMessages.Error("busy"));
                     break;
                 }
-                _audio.SetLength(0);
-                _utteranceSettings = _settings;
-                _micAdpcm = _adpcm;
-                _recording = true;
                 await SetStateAsync(RobotStates.Listening);
                 break;
             case "end":
@@ -172,10 +190,13 @@ public sealed class RobotSession(
     void FinishUtterance()
     {
         if (!_recording) return;
-        _recording = false;
         var bytes = _audio.GetBuffer().AsSpan(0, (int)_audio.Length);
         var pcm = _micAdpcm ? ImaAdpcm.Decode(bytes) : Pcm.FromBytes(bytes);
-        _processing = ProcessAsync(pcm, _utteranceSettings);
+        lock (_gate)
+        {
+            _recording = false;
+            _processing = ProcessAsync(pcm, _utteranceSettings);
+        }
     }
 
     async Task ProcessAsync(short[] pcm, RobotSettings settings)
@@ -227,9 +248,7 @@ public sealed class RobotSession(
         catch (Exception ex) when (!_ct.IsCancellationRequested)
         {
             log.LogError(ex, "Loi xu ly cau cua robot {RobotId}", robotId);
-            var failed = new Utterance(settings.ForcedSourceLang ?? "auto",
-                settings.ForcedSourceLang is { } f ? Languages.Destination(f, settings.Target) : "auto", "", "",
-                DateTimeOffset.UtcNow, audioMs, "error", ex.Message);
+            var failed = new Utterance("auto", "auto", "", "", DateTimeOffset.UtcNow, audioMs, "error", ex.Message);
             await SafeAsync(() => store.AddUtteranceAsync(robotId, failed));
             await SendTextAsync(ServerMessages.Error(ex.Message));
         }
@@ -241,9 +260,12 @@ public sealed class RobotSession(
 
     public bool TrySay(short[] pcm)
     {
-        if (!_processing.IsCompleted || _recording || ws.State != WebSocketState.Open) return false;
-        _processing = SayAsync(pcm);
-        return true;
+        lock (_gate)
+        {
+            if (!Idle()) return false;
+            _processing = SayAsync(pcm);
+            return true;
+        }
     }
 
     async Task SayAsync(short[] pcm)

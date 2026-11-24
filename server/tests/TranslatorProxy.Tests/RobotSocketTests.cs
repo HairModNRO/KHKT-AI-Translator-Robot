@@ -82,7 +82,7 @@ public class RobotSocketTests
         var config = await c.WaitForAsync("config");
 
         Assert.Equal(100, config.GetProperty("volume").GetInt32());
-        Assert.Equal("to-vi", config.GetProperty("dir").GetString());
+        Assert.Equal("auto", config.GetProperty("dir").GetString());
         Assert.True(config.GetProperty("denoise").GetBoolean());
     }
 
@@ -116,11 +116,11 @@ public class RobotSocketTests
     }
 
     [Fact]
-    public async Task ForcedEnVi_FullUtterance()
+    public async Task PairEnVi_FullUtterance()
     {
         await using var f = new WebApplicationFactory<Program>();
         await using var c = await ConnectAndHelloAsync(f);
-        await Store(f).UpdateSettingsAsync("robot-01", new RobotSettings("en-vi", false, 30));
+        await Store(f).UpdateSettingsAsync("robot-01", new RobotSettings("pair", false, 30, "en", "en", "vi"));
         await c.WaitForAsync("config");
 
         await c.SendJsonAsync("""{"type":"start"}""");
@@ -150,7 +150,7 @@ public class RobotSocketTests
         Assert.Equal("ngôn ngữ ko chưa hỗ trợ ở chế độ này", error.GetProperty("msg").GetString());
         await c.WaitForAsync("state", RobotStates.Idle);
         var u = Assert.Single(Store(f).GetUtterances("robot-01"));
-        Assert.Equal(("error", "vi", "ko"), (u.Status, u.SourceLang, u.TargetLang));
+        Assert.Equal(("error", "auto", "auto"), (u.Status, u.SourceLang, u.TargetLang));
     }
 
     [Fact]
@@ -162,7 +162,7 @@ public class RobotSocketTests
         await c.SendJsonAsync("""{"type":"start"}""");
         await c.WaitForAsync("state", RobotStates.Listening);
         await c.SendToneAsync(200);
-        await Store(f).UpdateSettingsAsync("robot-01", new RobotSettings("en-vi", false, 30));
+        await Store(f).UpdateSettingsAsync("robot-01", new RobotSettings("pair", false, 30, "en", "en", "vi"));
         await c.WaitForAsync("config");
         await c.SendJsonAsync("""{"type":"end"}""");
         await c.WaitForAsync("state", RobotStates.Idle);

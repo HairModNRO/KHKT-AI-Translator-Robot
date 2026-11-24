@@ -17,16 +17,15 @@ public sealed class GoogleSpeechToText(IOptions<GoogleOptions> options, ILogger<
 
     public async Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<ContextTurn> history, CancellationToken ct)
     {
-        string? lang = settings.ViEnSourceLang;
         var cfg = new RecognitionConfig
         {
             Encoding = RecognitionConfig.Types.AudioEncoding.Linear16,
             SampleRateHertz = Pcm.SampleRate,
-            LanguageCode = GoogleOptions.Locale(lang ?? "vi"),
+            LanguageCode = GoogleOptions.Locale("vi"),
             Model = _o.SttModel,
             EnableAutomaticPunctuation = true,
         };
-        if (lang is null) cfg.AlternativeLanguageCodes.Add("en-US");
+        cfg.AlternativeLanguageCodes.Add("en-US");
 
         var resp = await _client.RecognizeAsync(cfg, RecognitionAudio.FromBytes(Pcm.ToBytes(pcm)),
             CallSettings.FromCancellationToken(ct).WithTimeout(TimeSpan.FromSeconds(_o.TimeoutSeconds)));
@@ -34,7 +33,7 @@ public sealed class GoogleSpeechToText(IOptions<GoogleOptions> options, ILogger<
         string text = string.Join(' ', resp.Results.Select(r => r.Alternatives.FirstOrDefault()?.Transcript?.Trim())
             .Where(t => !string.IsNullOrEmpty(t))).Trim();
         string? code = resp.Results.Select(r => r.LanguageCode).FirstOrDefault(c => !string.IsNullOrEmpty(c));
-        string srcLang = code is { Length: >= 2 } ? code[..2].ToLowerInvariant() : lang ?? "vi";
+        string srcLang = code is { Length: >= 2 } ? code[..2].ToLowerInvariant() : "vi";
         log.LogInformation("Google STT: {Lang} \"{Text}\"", srcLang, text);
         return new SttResult(text, srcLang);
     }

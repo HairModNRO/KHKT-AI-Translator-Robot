@@ -9,7 +9,8 @@ import 'helpers.dart';
 void main() {
   test('languagesFor understands legacy and new direction values', () {
     expect(OfflinePipeline.languagesFor('vi-en'), ['vi']);
-    expect(OfflinePipeline.languagesFor('from-vi'), ['vi']);
+    expect(OfflinePipeline.languagesFor('from-vi'), ['vi', 'en']);
+    expect(OfflinePipeline.languagesFor('pair'), ['vi', 'en']);
     expect(OfflinePipeline.languagesFor('en-vi'), ['en']);
     expect(OfflinePipeline.languagesFor('to-vi'), ['en']);
     expect(OfflinePipeline.languagesFor('auto'), ['vi', 'en']);

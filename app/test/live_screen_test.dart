@@ -15,7 +15,7 @@ void main() {
   testWidgets('shows connection, robot state and new utterances', (tester) async {
     final fake = FakeConnector();
     final live = LiveEvents(testConnection, connector: fake.call);
-    await tester.pumpWidget(MaterialApp(home: Scaffold(body: LiveScreen(live: live, target: ValueNotifier('ko')))));
+    await tester.pumpWidget(MaterialApp(home: Scaffold(body: LiveScreen(live: live, viEnOnly: ValueNotifier(false)))));
     expect(find.text('Đang kết nối máy chủ…'), findsOneWidget);
     expect(find.text('Chưa có câu nào, hãy nói với robot.'), findsOneWidget);
 
@@ -39,9 +39,9 @@ void main() {
   testWidgets('offline robot shows the offline banner and local utterances', (tester) async {
     final live = LiveEvents(testConnection, connector: FakeConnector().call);
     final engine = FakeOfflineEngine();
-    final target = ValueNotifier('en');
+    final viEnOnly = ValueNotifier(true);
     final host = OfflineHost(engine, onUtterance: live.addLocal, port: 0, address: InternetAddress.loopbackIPv4);
-    await tester.pumpWidget(MaterialApp(home: Scaffold(body: LiveScreen(live: live, offline: host, target: target))));
+    await tester.pumpWidget(MaterialApp(home: Scaffold(body: LiveScreen(live: live, offline: host, viEnOnly: viEnOnly))));
     late WebSocket ws;
     await tester.runAsync(() async {
       await host.start();
@@ -56,7 +56,7 @@ void main() {
     await tester.pump();
     expect(find.text('Offline: robot đang dịch bằng iPhone'), findsOneWidget);
     expect(find.text('Offline chỉ dịch Việt – Anh'), findsNothing);
-    target.value = 'ko';
+    viEnOnly.value = false;
     await tester.pump();
     expect(find.text('Offline chỉ dịch Việt – Anh'), findsOneWidget);
     expect(find.text('Cảm ơn'), findsOneWidget);

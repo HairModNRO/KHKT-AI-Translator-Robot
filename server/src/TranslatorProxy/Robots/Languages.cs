@@ -24,16 +24,21 @@ public static class Languages
 
     public static bool IsSpeakable(string? code) => code == "vi" || IsGuest(code);
 
-    public static string EnglishName(string code) => Guests.GetValueOrDefault(code, code);
+    public static string EnglishName(string code) => code == "vi" ? "Vietnamese" : Guests.GetValueOrDefault(code, code);
+
+    static readonly IReadOnlyDictionary<string, string> Iso639Two = new Dictionary<string, string>
+    {
+        ["vie"] = "vi", ["eng"] = "en", ["zho"] = "zh", ["chi"] = "zh", ["jpn"] = "ja", ["kor"] = "ko",
+        ["fra"] = "fr", ["fre"] = "fr", ["deu"] = "de", ["ger"] = "de", ["spa"] = "es", ["rus"] = "ru",
+        ["tha"] = "th", ["ind"] = "id", ["hin"] = "hi", ["ara"] = "ar", ["ita"] = "it", ["por"] = "pt",
+    };
 
     public static string Code(string lang)
     {
         string c = lang.Split('-', '_')[0].Trim().ToLowerInvariant();
-        if (c == "vie") return "vi";
+        if (Iso639Two.TryGetValue(c, out var two)) return two;
         return c.Length is 2 or 3 && c.All(char.IsAsciiLetterLower) ? c : "und";
     }
-
-    public static string Destination(string source, string target) => source == "vi" ? target : "vi";
 
     public static bool IsViEn(string source, string target) => (source, target) is ("vi", "en") or ("en", "vi");
 

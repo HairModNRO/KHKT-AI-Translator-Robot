@@ -1,6 +1,6 @@
 const guestLanguages = ['en', 'zh', 'ja', 'ko', 'fr', 'de', 'es', 'ru', 'th', 'id', 'hi', 'ar', 'it', 'pt'];
 
-const sayLanguages = ['vi', ...guestLanguages];
+const allLanguages = ['vi', ...guestLanguages];
 
 const _names = {
   'vi': 'Tiếng Việt',
@@ -21,3 +21,5 @@ const _names = {
 };
 
 String languageName(String code) => _names[code] ?? code.toUpperCase();
+
+String shortLanguageName(String code) => languageName(code).replaceFirst('Tiếng ', '');

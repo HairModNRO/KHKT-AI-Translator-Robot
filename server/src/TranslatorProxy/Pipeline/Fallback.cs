@@ -90,3 +90,20 @@ public sealed class FallbackTextToSpeech(ITextToSpeech primary, ITextToSpeech se
         return await secondary.SynthesizeAsync(text, lang, ct);
     }
 }
+
+public sealed class FallbackTextInterpreter(ITextInterpreter primary, ITextInterpreter secondary, ILogger<FallbackTextInterpreter> log)
+    : ITextInterpreter
+{
+    public async Task<TextTranslation> InterpretAsync(string text, RobotSettings settings, IReadOnlyList<ContextTurn> history, CancellationToken ct)
+    {
+        try
+        {
+            return await primary.InterpretAsync(text, settings, history, ct);
+        }
+        catch (Exception ex) when (!ct.IsCancellationRequested)
+        {
+            log.LogWarning("Dich chu chinh loi ({Type}: {Message}) -> dung du phong", ex.GetType().Name, ex.Message);
+            return await secondary.InterpretAsync(text, settings, history, ct);
+        }
+    }
+}

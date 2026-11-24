@@ -18,18 +18,18 @@ String statusText(LiveEvents live) {
 }
 
 class LiveScreen extends StatelessWidget {
-  const LiveScreen({super.key, required this.live, this.offline, this.target});
+  const LiveScreen({super.key, required this.live, this.offline, this.viEnOnly});
 
   final LiveEvents live;
   final OfflineHost? offline;
-  final ValueListenable<String>? target;
+  final ValueListenable<bool>? viEnOnly;
 
   @override
   Widget build(BuildContext context) {
     final host = offline;
-    final guest = target;
+    final mode = viEnOnly;
     return ListenableBuilder(
-      listenable: Listenable.merge([live, ?host, ?guest]),
+      listenable: Listenable.merge([live, ?host, ?mode]),
       builder: (context, _) {
         final scheme = Theme.of(context).colorScheme;
         final viaPhone = host?.robotConnected ?? false;
@@ -44,7 +44,7 @@ class LiveScreen extends StatelessWidget {
                 children: [
                   Text(viaPhone ? 'Offline: robot đang dịch bằng iPhone' : statusText(live),
                       key: const Key('status'), textAlign: TextAlign.center),
-                  if (viaPhone && (guest?.value ?? 'en') != 'en')
+                  if (viaPhone && !(mode?.value ?? true))
                     const Text('Offline chỉ dịch Việt – Anh', key: Key('offline-vi-en'), textAlign: TextAlign.center),
                 ],
               ),

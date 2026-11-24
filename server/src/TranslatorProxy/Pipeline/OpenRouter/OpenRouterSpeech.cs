@@ -10,7 +10,7 @@ using TranslatorProxy.Pipeline.Gemini;
 namespace TranslatorProxy.Pipeline.OpenRouter;
 
 public sealed class OpenRouterSpeechTranslator(OpenRouterClient client, IOptions<OpenRouterOptions> options, ILogger<OpenRouterSpeechTranslator> log)
-    : ISpeechToText, ITranslator
+    : ISpeechToText, ITranslator, ITextInterpreter
 {
     readonly OpenRouterOptions _o = options.Value;
     readonly ConcurrentDictionary<string, string> _translations = new();
@@ -22,6 +22,43 @@ public sealed class OpenRouterSpeechTranslator(OpenRouterClient client, IOptions
           "translation":{"type":"string"}},
          "required":["lang","text","translation"],"additionalProperties":false}
         """;
+
+    const string TextSchema = """
+        {"type":"object","properties":{
+          "lang":{"type":"string"},
+          "translation":{"type":"string"}},
+         "required":["lang","translation"],"additionalProperties":false}
+        """;
+
+    public JsonObject BuildTextBody(string text, RobotSettings settings, IReadOnlyList<ContextTurn> history)
+    {
+        var body = new JsonObject
+        {
+            ["model"] = _o.Model,
+            ["temperature"] = 0,
+            ["messages"] = new JsonArray(
+                new JsonObject { ["role"] = "system", ["content"] = GeminiSpeechTranslator.TextSystemText(settings, history) },
+                new JsonObject { ["role"] = "user", ["content"] = text }),
+            ["response_format"] = new JsonObject
+            {
+                ["type"] = "json_schema",
+                ["json_schema"] = new JsonObject { ["name"] = "text_translation", ["strict"] = true, ["schema"] = JsonNode.Parse(TextSchema) },
+            },
+            ["usage"] = new JsonObject { ["include"] = true },
+        };
+        if (_o.ReasoningEffort is { Length: > 0 } effort) body["reasoning"] = new JsonObject { ["effort"] = effort };
+        if (_o.ProviderSort is { Length: > 0 } sort) body["provider"] = new JsonObject { ["sort"] = sort };
+        return body;
+    }
+
+    public async Task<TextTranslation> InterpretAsync(string text, RobotSettings settings, IReadOnlyList<ContextTurn> history, CancellationToken ct)
+    {
+        var reply = await client.ChatAsync(BuildTextBody(text, settings, history), ct);
+        var r = GeminiSpeechTranslator.ParseText(reply.Content);
+        log.LogInformation("OpenRouter text: {Lang} \"{Text}\" -> \"{Translation}\" (cost ${Cost})", r.Lang, text, r.Translation,
+            reply.Cost?.ToString("0.000000", CultureInfo.InvariantCulture) ?? "?");
+        return r;
+    }
 
     public JsonObject BuildBody(short[] pcm, RobotSettings settings, IReadOnlyList<ContextTurn> history)
     {
@@ -66,7 +103,7 @@ public sealed class OpenRouterSpeechTranslator(OpenRouterClient client, IOptions
             reply = await client.ChatAsync(body, ct);
         }
         var r = GeminiSpeechTranslator.ParseResult(reply.Content);
-        string srcLang = r.Text.Length == 0 ? settings.ForcedSourceLang ?? "vi" : Languages.Code(r.Lang);
+        string srcLang = r.Text.Length == 0 ? "vi" : Languages.Code(r.Lang);
         if (r.Text.Length > 0 && r.Translation.Length > 0) _translations[r.Text] = r.Translation;
         log.LogInformation("OpenRouter STT: {Lang} \"{Text}\" -> \"{Translation}\" (cost ${Cost})", srcLang, r.Text, r.Translation,
             reply.Cost?.ToString("0.000000", CultureInfo.InvariantCulture) ?? "?");

@@ -168,4 +168,27 @@ public class FallbackTests
         Assert.Equal("openrouter", (await tts.SynthesizeAsync("x", "en", default)).Voice);
         Assert.Equal((3, 2), (a.TtsCalls, b.TtsCalls));
     }
+
+    sealed class FixedText(TextTranslation? result) : ITextInterpreter
+    {
+        public int Calls;
+
+        public Task<TextTranslation> InterpretAsync(string text, RobotSettings settings,
+            IReadOnlyList<TranslatorProxy.History.ContextTurn> history, CancellationToken ct)
+        {
+            Calls++;
+            return result is null ? throw new HttpRequestException("down") : Task.FromResult(result);
+        }
+    }
+
+    [Fact]
+    public async Task TextInterpreter_PrimaryFails_UsesSecondary()
+    {
+        var primary = new FixedText(null);
+        var secondary = new FixedText(new TextTranslation("vi", "Hello"));
+        var f = new FallbackTextInterpreter(primary, secondary,
+            Microsoft.Extensions.Logging.Abstractions.NullLogger<FallbackTextInterpreter>.Instance);
+        Assert.Equal(new TextTranslation("vi", "Hello"), await f.InterpretAsync("Xin chào", RobotSettings.Default, [], default));
+        Assert.Equal((1, 1), (primary.Calls, secondary.Calls));
+    }
 }

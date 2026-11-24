@@ -7,104 +7,153 @@ import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:translator/api/api_client.dart';
 import 'package:translator/api/languages.dart';
+import 'package:translator/api/models.dart';
 import 'package:translator/push/push_settings.dart';
 import 'package:translator/screens/control_screen.dart';
 
 import 'helpers.dart';
 
-Map<String, dynamic> robotJson({int volume = 60, bool online = true, String target = 'en'}) => {
+Map<String, dynamic> robotJson({int volume = 60, String direction = 'from-vi', String target = 'ja'}) => {
       'id': 'robot-01',
-      'online': online,
+      'online': true,
       'state': 'idle',
       'volume': volume,
-      'direction': 'auto',
+      'direction': direction,
       'target': target,
+      'pairA': 'vi',
+      'pairB': 'en',
       'fw': '1',
       'boot': 'b',
     };
 
+ApiClient fakeServer(List<http.Request> requests, {Map<String, dynamic>? robot, http.Response Function(http.Request)? onText}) {
+  final state = robot ?? robotJson();
+  return ApiClient(testConnection, client: MockClient((r) async {
+    requests.add(r);
+    if (r.method == 'GET') return jsonResponse(state);
+    if (r.method == 'PUT') {
+      state.addAll(jsonDecode(r.body) as Map<String, dynamic>);
+      return jsonResponse({
+        for (final k in ['volume', 'direction', 'target', 'pairA', 'pairB']) k: state[k],
+      });
+    }
+    return onText!(r);
+  }));
+}
+
 void main() {
-  testWidgets('loads settings, changes target, direction and volume, says text', (tester) async {
+  testWidgets('three modes: pickers follow the mode and send settings', (tester) async {
     final requests = <http.Request>[];
-    final targets = <String>[];
-    final api = ApiClient(testConnection, client: MockClient((r) async {
-      requests.add(r);
-      if (r.method == 'GET') return jsonResponse(robotJson(target: 'ja'));
-      if (r.method == 'PUT') {
-        final b = jsonDecode(r.body) as Map<String, dynamic>;
-        return jsonResponse({'volume': b['volume'] ?? 60, 'direction': b['direction'] ?? 'auto', 'target': b['target'] ?? 'ja'});
-      }
-      return jsonResponse({'ok': true, 'ms': 900});
-    }));
-    await tester.pumpWidget(MaterialApp(home: Scaffold(body: ControlScreen(api: api, onTarget: targets.add))));
+    final seen = <RobotSettings>[];
+    await tester.pumpWidget(MaterialApp(
+        home: Scaffold(body: ControlScreen(api: fakeServer(requests), onSettings: seen.add))));
     await tester.pumpAndSettle();
+
     expect(find.text('Âm lượng: 60%'), findsOneWidget);
+    expect(find.text('Việt → Nhật'), findsOneWidget);
     expect(find.text('Ngôn ngữ của khách'), findsOneWidget);
-    final picker = tester.widget<DropdownButton<String>>(find.byKey(const Key('target')));
-    expect(picker.value, 'ja');
-    expect(picker.items!.map((i) => i.value), guestLanguages);
-    expect(targets, ['ja']);
+    final target = tester.widget<DropdownButton<String>>(find.byKey(const Key('target')));
+    expect(target.value, 'ja');
+    expect(target.items!.map((i) => i.value), guestLanguages);
+    expect(seen.single.viEnOnly, isFalse);
 
     await tester.tap(find.byKey(const Key('target')));
     await tester.pumpAndSettle();
     await tester.tap(find.text('Tiếng Hàn').last);
     await tester.pumpAndSettle();
-    expect(requests.last.method, 'PUT');
     expect(jsonDecode(requests.last.body), {'target': 'ko'});
-    expect(tester.widget<DropdownButton<String>>(find.byKey(const Key('target'))).value, 'ko');
-    expect(targets, ['ja', 'ko']);
+    expect(find.text('Việt → Hàn'), findsOneWidget);
 
-    expect(find.text('Tự nhận'), findsOneWidget);
-    expect(find.text('Việt → khách'), findsOneWidget);
-    await tester.tap(find.text('Khách → Việt'));
+    await tester.tap(find.text('Tự động'));
     await tester.pumpAndSettle();
-    expect(jsonDecode(requests.last.body), {'direction': 'to-vi'});
+    expect(jsonDecode(requests.last.body), {'direction': 'auto'});
+    expect(find.byKey(const Key('target')), findsNothing);
+    expect(find.text('Việt → …'), findsOneWidget);
+    expect(seen.last.viEnOnly, isTrue);
+
+    await tester.tap(find.text('… ⇄ …'));
+    await tester.pumpAndSettle();
+    expect(jsonDecode(requests.last.body), {'direction': 'pair'});
+    expect(find.text('Việt ⇄ Anh'), findsOneWidget);
+    expect(find.text('Ngôn ngữ 1'), findsOneWidget);
+    expect(find.text('Ngôn ngữ 2'), findsOneWidget);
+    final a = tester.widget<DropdownButton<String>>(find.byKey(const Key('pair-a')));
+    expect(a.items!.map((i) => i.value), allLanguages.where((c) => c != 'en'));
+
+    await tester.tap(find.byKey(const Key('pair-a')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Tiếng Hàn').last);
+    await tester.pumpAndSettle();
+    expect(jsonDecode(requests.last.body), {'pairA': 'ko'});
+    expect(find.text('Hàn ⇄ Anh'), findsOneWidget);
+    expect(seen.last.viEnOnly, isFalse);
 
     await tester.drag(find.byKey(const Key('volume')), const Offset(-1000, 0));
     await tester.pumpAndSettle();
     expect(jsonDecode(requests.last.body), {'volume': 0});
     expect(find.text('Âm lượng: 0%'), findsOneWidget);
-
-    await tester.enterText(find.byKey(const Key('say-text')), 'Xin chào các bạn');
-    await tester.ensureVisible(find.byKey(const Key('say-lang')));
-    await tester.pumpAndSettle();
-    expect(tester.widget<DropdownButton<String>>(find.byKey(const Key('say-lang'))).items!.map((i) => i.value), sayLanguages);
-    await tester.tap(find.byKey(const Key('say-lang')));
-    await tester.pumpAndSettle();
-    await tester.tap(find.text('Tiếng Hàn').last);
-    await tester.pumpAndSettle();
-    await tester.ensureVisible(find.byKey(const Key('say')));
-    await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const Key('say')));
-    await tester.pumpAndSettle();
-    expect(requests.last.url.path, '/api/robots/robot-01/say');
-    expect(jsonDecode(requests.last.body), {'text': 'Xin chào các bạn', 'lang': 'ko'});
-    expect(find.text('Đã gửi cho robot'), findsOneWidget);
   });
 
-  testWidgets('say validates the text and shows server errors', (tester) async {
+  testWidgets('longest segment labels fit a 390pt phone', (tester) async {
+    tester.view.physicalSize = const Size(390, 844);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    final robot = robotJson(direction: 'pair')
+      ..['pairA'] = 'id'
+      ..['pairB'] = 'pt';
+    await tester.pumpWidget(MaterialApp(home: Scaffold(body: ControlScreen(api: fakeServer([], robot: robot)))));
+    await tester.pumpAndSettle();
+    expect(find.text('Indonesia ⇄ Bồ Đào Nha'), findsOneWidget);
+    final box = tester.getRect(find.byKey(const Key('mode')));
+    expect(box.left, greaterThanOrEqualTo(0));
+    expect(box.right, lessThanOrEqualTo(390));
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('deaf box: empty input is refused, text is spoken and shown, errors are shown', (tester) async {
     final requests = <http.Request>[];
-    final api = ApiClient(testConnection, client: MockClient((r) async {
-      requests.add(r);
-      if (r.method == 'GET') return jsonResponse(robotJson(online: false));
-      return jsonResponse({'error': 'robot_offline'}, 404);
-    }));
+    var fail = false;
+    final api = fakeServer(requests, onText: (r) => fail
+        ? jsonResponse({'error': 'offline'}, 503)
+        : jsonResponse({'sourceLang': 'vi', 'text': 'Xin chào', 'targetLang': 'ja', 'translation': 'こんにちは'}));
     await tester.pumpWidget(MaterialApp(home: Scaffold(body: ControlScreen(api: api))));
     await tester.pumpAndSettle();
 
-    await tester.ensureVisible(find.byKey(const Key('say')));
+    expect(find.text('Phiên dịch cho người khiếm thính'), findsOneWidget);
+    await tester.ensureVisible(find.byKey(const Key('speak')));
     await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const Key('say')));
+    await tester.tap(find.byKey(const Key('speak')));
     await tester.pumpAndSettle();
-    expect(find.text('Nhập câu cho robot nói'), findsOneWidget);
+    expect(find.descendant(of: find.byType(SnackBar), matching: find.text('Nhập câu cần nói')), findsOneWidget);
     expect(requests.where((r) => r.method == 'POST'), isEmpty);
 
-    await tester.enterText(find.byKey(const Key('say-text')), 'Hello');
-    await tester.ensureVisible(find.byKey(const Key('say')));
+    await tester.enterText(find.byKey(const Key('deaf-text')), 'Xin chào');
+    await tester.ensureVisible(find.byKey(const Key('speak')));
     await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const Key('say')));
+    await tester.tap(find.byKey(const Key('speak')));
     await tester.pumpAndSettle();
-    expect(find.text('Robot đang ngoại tuyến'), findsOneWidget);
+    expect(requests.last.url.path, '/api/robots/robot-01/text');
+    expect(jsonDecode(requests.last.body), {'text': 'Xin chào'});
+    expect(find.text('Robot đã đọc (Tiếng Nhật): こんにちは'), findsOneWidget);
+
+    fail = true;
+    await tester.tap(find.byKey(const Key('speak')));
+    await tester.pumpAndSettle();
+    expect(find.text('Cần Internet'), findsOneWidget);
+  });
+
+  testWidgets('a failed change keeps the previous mode', (tester) async {
+    final api = ApiClient(testConnection, client: MockClient((r) async {
+      if (r.method == 'GET') return jsonResponse(robotJson());
+      return jsonResponse({'error': 'direction_invalid'}, 400);
+    }));
+    await tester.pumpWidget(MaterialApp(home: Scaffold(body: ControlScreen(api: api))));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Tự động'));
+    await tester.pumpAndSettle();
+    expect(find.text('Chiều dịch không hợp lệ'), findsOneWidget);
+    expect(find.text('Việt → Nhật'), findsOneWidget);
+    expect(find.byKey(const Key('target')), findsOneWidget);
   });
 
   testWidgets('hides the notification switch without push', (tester) async {

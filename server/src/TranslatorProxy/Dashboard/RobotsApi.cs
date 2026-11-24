@@ -5,7 +5,7 @@ using TranslatorProxy.Robots;
 
 namespace TranslatorProxy.Dashboard;
 
-public sealed record SettingsRequest(int? Volume, string? Direction, string? Target);
+public sealed record SettingsRequest(int? Volume, string? Direction, string? Target, string? PairA, string? PairB);
 
 public sealed record SayRequest(string? Text, string? Lang);
 
@@ -26,6 +26,8 @@ public static class RobotsApi
                 volume = settings.Volume,
                 direction = settings.Direction,
                 target = settings.Target,
+                pairA = settings.PairA,
+                pairB = settings.PairB,
                 fw = status.Fw,
                 boot = status.Boot,
             });
@@ -38,20 +40,39 @@ public static class RobotsApi
             string? direction = req.Direction is null ? null : RobotSettings.NormalizeDirection(req.Direction);
             if (req.Direction is not null && direction is null) return Results.BadRequest(new { error = "direction_invalid" });
             if (req.Target is { } t && !Languages.IsGuest(t)) return Results.BadRequest(new { error = "target_invalid" });
-            var current = await store.GetSettingsAsync(id);
+            var current = (await store.GetSettingsAsync(id)).Clamp(100);
+            string pairA = req.PairA ?? current.PairA;
+            string pairB = req.PairB ?? current.PairB;
+            if ((req.PairA is not null || req.PairB is not null) && !RobotSettings.IsPair(pairA, pairB))
+                return Results.BadRequest(new { error = "pair_invalid" });
             var next = current with
             {
                 Volume = req.Volume ?? current.Volume,
                 Direction = direction ?? current.Direction,
-                Target = req.Target ?? current.Target,
+                Target = req.Target ?? (req.Direction == "vi-en" ? "en" : current.Target),
+                PairA = pairA,
+                PairB = pairB,
             };
             await store.UpdateSettingsAsync(id, next);
             var shown = next.Clamp(options.Value.MaxVolume);
-            return Results.Json(new { volume = shown.Volume, direction = shown.Direction, target = shown.Target });
+            return Results.Json(new
+            {
+                volume = shown.Volume,
+                direction = shown.Direction,
+                target = shown.Target,
+                pairA = shown.PairA,
+                pairB = shown.PairB,
+            });
         });
 
         app.MapPost("/api/robots/{id}/say", (string id, SayRequest req, RobotSocketHandler robots, ITextToSpeech tts,
                 IServiceProvider sp, ILogger<SayRequest> log, CancellationToken ct) =>
             RobotSay.SayAsync(id, req.Text, req.Lang, robots, tts, sp.GetService<TtsCache>(), log, ct));
+
+        app.MapPost("/api/robots/{id}/text", (string id, TextRequest req, RobotSocketHandler robots, IRobotStore store,
+                IOptions<RobotOptions> options, ITextInterpreter interpreter, ITextToSpeech tts, ConversationContext context,
+                AppEvents events, IServiceProvider sp, ILogger<TextRequest> log, CancellationToken ct) =>
+            RobotText.SpeakAsync(id, req.Text, robots, store, options.Value, interpreter, tts, context, events,
+                sp.GetService<HistoryDb>(), sp.GetService<TtsCache>(), log, ct));
     }
 }

@@ -5,13 +5,18 @@ namespace TranslatorProxy.Tests;
 
 public class MockProviderTests
 {
-    [Theory]
-    [InlineData("from-vi", "Xin chào, đây là câu thử (1000 ms)", "vi")]
-    [InlineData("to-vi", "Hello, this is a test sentence (1000 ms)", "en")]
-    [InlineData("auto", "Xin chào, đây là câu thử (1000 ms)", "vi")]
-    public async Task Stt_ReturnsSampleSentenceWithDuration(string direction, string expected, string expectedLang)
+    public static TheoryData<RobotSettings, string, string> MockSttCases => new()
     {
-        var r = await new MockSpeechToText().TranscribeAsync(new short[16000], new RobotSettings(direction, false, 100), [], default);
+        { new RobotSettings("from-vi", false, 100), "Xin chào, đây là câu thử (1000 ms)", "vi" },
+        { new RobotSettings("pair", false, 100, "en", "en", "vi"), "Hello, this is a test sentence (1000 ms)", "en" },
+        { new RobotSettings("auto", false, 100), "Xin chào, đây là câu thử (1000 ms)", "vi" },
+    };
+
+    [Theory]
+    [MemberData(nameof(MockSttCases))]
+    public async Task Stt_ReturnsSampleSentenceWithDuration(RobotSettings settings, string expected, string expectedLang)
+    {
+        var r = await new MockSpeechToText().TranscribeAsync(new short[16000], settings, [], default);
         Assert.Equal(new SttResult(expected, expectedLang), r);
     }
 
@@ -201,7 +206,7 @@ public class PipelineTargetTests
             Task.FromResult(new TtsAudio(new short[1600], TranslatorProxy.Audio.Pcm.SampleRate));
     }
 
-    static readonly RobotSettings Korean = new("auto", false, 30, "ko");
+    static readonly RobotSettings Korean = new("from-vi", false, 30, "ko");
 
     static Task<PipelineResult> Run(string text, string lang, SpyMt mt) =>
         new TranslationPipeline(new PassthroughPreprocessor(), new FixedStt(text, lang), mt, new AnyTts())
@@ -231,6 +236,19 @@ public class PipelineTargetTests
     {
         var r = await Run("??", "Japanese", new SpyMt());
         Assert.Equal(("und", "vi"), (r.SourceLang, r.TargetLang));
+    }
+
+    [Theory]
+    [InlineData("ko", "ja")]
+    [InlineData("ja", "ko")]
+    [InlineData("vi", "ko")]
+    public async Task Pair_TranslatesBetweenTheTwo_ThirdGoesToFirst(string source, string expected)
+    {
+        var mt = new SpyMt();
+        var r = await new TranslationPipeline(new PassthroughPreprocessor(), new FixedStt("x", source), mt, new AnyTts())
+            .RunAsync(new short[16000], new RobotSettings("pair", false, 30, "en", "ko", "ja"), [], default);
+        Assert.Equal((source, expected), (r.SourceLang, r.TargetLang));
+        Assert.Equal((source, expected), mt.Seen);
     }
 
     [Fact]

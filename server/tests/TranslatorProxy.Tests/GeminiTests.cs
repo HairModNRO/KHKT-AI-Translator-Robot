@@ -87,19 +87,11 @@ public class GeminiTests
     }
 
     [Fact]
-    public void SystemText_ToVi_EnglishGuest_HintsEnglish()
-    {
-        string text = GeminiSpeechTranslator.SystemText(new RobotSettings("to-vi", false, 10, "en"), []);
-        Assert.Contains("The guest usually speaks English (en).", text);
-        Assert.DoesNotContain("guest usually speaks", GeminiSpeechTranslator.SystemText(new RobotSettings("auto", false, 10, "en"), []));
-    }
-
-    [Fact]
     public void SystemText_AddsContextBlock_OnlyWhenHistoryExists()
     {
         string plain = GeminiSpeechTranslator.SystemText(RobotSettings.Default, []);
         Assert.DoesNotContain("<conversation>", plain);
-        Assert.Equal(plain + " The speech is in Vietnamese (vi).", GeminiSpeechTranslator.SystemText(FromVi, []));
+        Assert.Equal(plain + " The guest usually speaks English (en).", GeminiSpeechTranslator.SystemText(FromVi, []));
 
         TranslatorProxy.History.ContextTurn[] history =
         [
@@ -107,7 +99,7 @@ public class GeminiTests
             new("en", "It is 200 thousand.", "vi", "200 nghìn ạ."),
         ];
         string text = GeminiSpeechTranslator.SystemText(FromVi, history);
-        Assert.StartsWith(plain, text.Replace(" The speech is in Vietnamese (vi).", ""));
+        Assert.StartsWith(plain, text.Replace(" The guest usually speaks English (en).", ""));
         Assert.Contains("never copy", text);
         int open = text.IndexOf("\n<conversation>\n", StringComparison.Ordinal);
         int first = text.IndexOf("[vi] Chị ơi, cái áo này bao nhiêu? => [en] Excuse me, how much is this shirt?\n", StringComparison.Ordinal);
@@ -130,31 +122,55 @@ public class GeminiTests
     }
 
     [Fact]
-    public void SystemText_TranslatesVietnameseIntoTarget_OthersIntoVietnamese()
+    public void SystemText_Auto_VietnameseToEnglish_IgnoresTarget()
     {
-        string en = GeminiSpeechTranslator.SystemText(RobotSettings.Default, []);
-        Assert.Contains("ISO 639-1", en);
-        Assert.Contains("if \"lang\" is vi, into English (en); otherwise into Vietnamese (vi)", en);
-        string ko = GeminiSpeechTranslator.SystemText(RobotSettings.Default with { Target = "ko" }, []);
-        Assert.Contains("if \"lang\" is vi, into Korean (ko); otherwise into Vietnamese (vi)", ko);
-        Assert.DoesNotContain("English (en)", ko);
+        string text = GeminiSpeechTranslator.SystemText(RobotSettings.Default with { Target = "ko" }, []);
+        Assert.Contains("ISO 639-1", text);
+        Assert.Contains("if \"lang\" is vi, into English (en); otherwise into Vietnamese (vi).", text);
+        Assert.DoesNotContain("Korean", text);
+        Assert.DoesNotContain("usually", text);
     }
 
     [Fact]
-    public void SystemText_HintsGuestLanguage_OnlyWhenNotEnglish()
+    public void SystemText_FromVi_VietnameseToTarget_HintsGuest()
     {
-        string ko = GeminiSpeechTranslator.SystemText(RobotSettings.Default with { Target = "ko" }, []);
-        Assert.Contains("The guest usually speaks Korean (ko).", ko);
-        string en = GeminiSpeechTranslator.SystemText(RobotSettings.Default, []);
-        Assert.DoesNotContain("The guest usually speaks", en);
+        string text = GeminiSpeechTranslator.SystemText(new RobotSettings("from-vi", false, 100, "ko"), []);
+        Assert.Contains("if \"lang\" is vi, into Korean (ko); otherwise into Vietnamese (vi).", text);
+        Assert.EndsWith(" The guest usually speaks Korean (ko).", text);
     }
 
     [Fact]
-    public void SystemText_ToVi_HintsSpeechIsNotVietnamese()
+    public void SystemText_Pair_TranslatesBothWays_ThirdIntoFirst()
     {
-        string plain = GeminiSpeechTranslator.SystemText(RobotSettings.Default, []);
-        Assert.EndsWith("empty strings.", plain);
-        Assert.Equal(plain + " The speech is not in Vietnamese. The guest usually speaks English (en).",
-            GeminiSpeechTranslator.SystemText(new RobotSettings("to-vi", false, 100), []));
+        string text = GeminiSpeechTranslator.SystemText(new RobotSettings("pair", false, 100, "en", "ko", "ja"), []);
+        Assert.Contains("if \"lang\" is ko, into Japanese (ja); if \"lang\" is ja, into Korean (ko); otherwise into Korean (ko).", text);
+        Assert.EndsWith(" The speech is usually in Korean (ko) or Japanese (ja).", text);
+    }
+
+    [Fact]
+    public void SystemText_Pair_NamesVietnamese()
+    {
+        string text = GeminiSpeechTranslator.SystemText(new RobotSettings("pair", false, 100, "en", "vi", "zh"), []);
+        Assert.Contains("if \"lang\" is vi, into Chinese (zh); if \"lang\" is zh, into Vietnamese (vi); otherwise into Vietnamese (vi).", text);
+    }
+
+    [Fact]
+    public void TextSystemText_UsesModeRule_AndContext()
+    {
+        var pair = new RobotSettings("pair", false, 100, "en", "ko", "ja");
+        string plain = GeminiSpeechTranslator.TextSystemText(pair, []);
+        Assert.Contains("typed", plain);
+        Assert.Contains(GeminiSpeechTranslator.TranslationRule(pair), plain);
+        Assert.EndsWith(GeminiSpeechTranslator.Hint(pair), plain);
+        Assert.DoesNotContain("<conversation>", plain);
+        string text = GeminiSpeechTranslator.TextSystemText(pair, [new("ko", "안녕", "ja", "こんにちは")]);
+        Assert.Contains("<conversation>\n[ko] 안녕 => [ja] こんにちは\n</conversation>", text);
+    }
+
+    [Fact]
+    public void ParseText_ReadsLangAndTranslation()
+    {
+        Assert.Equal(new TranslatorProxy.Pipeline.TextTranslation("vi", "Hello"),
+            GeminiSpeechTranslator.ParseText("""{"lang":" VI ","translation":" Hello "}"""));
     }
 }

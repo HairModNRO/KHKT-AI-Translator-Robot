@@ -91,15 +91,6 @@ public class RobotSettingsTests
         Assert.Equal("auto", new RobotSettings(dir!, false, 10).Clamp(30).Direction);
 
     [Theory]
-    [InlineData("vi-en", "from-vi")]
-    [InlineData("en-vi", "to-vi")]
-    [InlineData("auto", "auto")]
-    [InlineData("from-vi", "from-vi")]
-    [InlineData("to-vi", "to-vi")]
-    public void Clamp_MapsLegacyDirections(string dir, string expected) =>
-        Assert.Equal(expected, new RobotSettings(dir, false, 10).Clamp(30).Direction);
-
-    [Theory]
     [InlineData("ko", "ko")]
     [InlineData("pt", "pt")]
     [InlineData("vi", "en")]
@@ -108,23 +99,50 @@ public class RobotSettingsTests
     public void Clamp_UnknownTarget_FallsBackToEnglish(string? target, string expected) =>
         Assert.Equal(expected, new RobotSettings("auto", false, 10, target!).Clamp(30).Target);
 
-    [Fact]
-    public void ForcedSourceLang_ViOnlyForFromVi()
+    [Theory]
+    [InlineData("vi-en", "from-vi")]
+    [InlineData("en-vi", "auto")]
+    [InlineData("to-vi", "auto")]
+    [InlineData("auto", "auto")]
+    [InlineData("from-vi", "from-vi")]
+    [InlineData("pair", "pair")]
+    public void Clamp_MapsLegacyDirections(string dir, string expected) =>
+        Assert.Equal(expected, new RobotSettings(dir, false, 10).Clamp(30).Direction);
+
+    [Theory]
+    [InlineData("ko", "ja", "ko", "ja")]
+    [InlineData("vi", "pt", "vi", "pt")]
+    [InlineData("ko", "ko", "vi", "en")]
+    [InlineData("xx", "en", "vi", "en")]
+    [InlineData("vi", null, "vi", "en")]
+    public void Clamp_InvalidPair_FallsBackToVietnameseEnglish(string a, string? b, string expectedA, string expectedB)
     {
-        Assert.Null(new RobotSettings("auto", false, 10).ForcedSourceLang);
-        Assert.Equal("vi", new RobotSettings("from-vi", false, 10).ForcedSourceLang);
-        Assert.Null(new RobotSettings("to-vi", false, 10).ForcedSourceLang);
+        var s = new RobotSettings("pair", false, 10, "en", a, b!).Clamp(30);
+        Assert.Equal((expectedA, expectedB), (s.PairA, s.PairB));
     }
 
     [Theory]
-    [InlineData("auto", "en", null)]
-    [InlineData("auto", "ko", null)]
+    [InlineData("auto", "vi", "en")]
+    [InlineData("auto", "ko", "vi")]
+    [InlineData("auto", "und", "vi")]
+    [InlineData("from-vi", "vi", "ko")]
+    [InlineData("from-vi", "ja", "vi")]
     [InlineData("from-vi", "en", "vi")]
-    [InlineData("from-vi", "ko", "vi")]
-    [InlineData("to-vi", "en", "en")]
-    [InlineData("to-vi", "ko", null)]
-    public void ViEnSourceLang_HintsOnlyViEnPaths(string dir, string target, string? expected) =>
-        Assert.Equal(expected, new RobotSettings(dir, false, 10, target).ViEnSourceLang);
+    [InlineData("pair", "ko", "ja")]
+    [InlineData("pair", "ja", "ko")]
+    [InlineData("pair", "vi", "ko")]
+    [InlineData("pair", "und", "ko")]
+    public void Destination_FollowsMode(string dir, string source, string expected) =>
+        Assert.Equal(expected, new RobotSettings(dir, false, 10, "ko", "ko", "ja").Destination(source));
+
+    [Theory]
+    [InlineData("ko", "ja", true)]
+    [InlineData("vi", "en", true)]
+    [InlineData("ko", "ko", false)]
+    [InlineData("xx", "en", false)]
+    [InlineData("vi", null, false)]
+    public void IsPair_NeedsTwoDifferentKnownLanguages(string? a, string? b, bool expected) =>
+        Assert.Equal(expected, RobotSettings.IsPair(a, b));
 
 }
 
@@ -158,20 +176,31 @@ public class LanguagesTests
     [InlineData("zh_TW", "zh")]
     [InlineData("fil", "fil")]
     [InlineData("vie", "vi")]
+    [InlineData("eng", "en")]
+    [InlineData("zho", "zh")]
+    [InlineData("chi", "zh")]
+    [InlineData("jpn", "ja")]
+    [InlineData("kor", "ko")]
+    [InlineData("fra", "fr")]
+    [InlineData("fre", "fr")]
+    [InlineData("deu", "de")]
+    [InlineData("ger", "de")]
+    [InlineData("spa", "es")]
+    [InlineData("rus", "ru")]
+    [InlineData("tha", "th")]
+    [InlineData("ind", "id")]
+    [InlineData("hin", "hi")]
+    [InlineData("ara", "ar")]
+    [InlineData("ita", "it")]
+    [InlineData("por", "pt")]
     [InlineData("", "und")]
     [InlineData("none", "und")]
     [InlineData("Japanese", "und")]
     [InlineData("1a", "und")]
     public void Code_NormalizesOrUnd(string raw, string expected) => Assert.Equal(expected, Languages.Code(raw));
 
-    [Theory]
-    [InlineData("vi", "ko", "ko")]
-    [InlineData("vi", "en", "en")]
-    [InlineData("en", "ko", "vi")]
-    [InlineData("ja", "en", "vi")]
-    [InlineData("und", "en", "vi")]
-    public void Destination_VietnameseGoesToTarget_ElseVietnamese(string source, string target, string expected) =>
-        Assert.Equal(expected, Languages.Destination(source, target));
+    [Fact]
+    public void EnglishName_KnowsVietnamese() => Assert.Equal("Vietnamese", Languages.EnglishName("vi"));
 
     [Theory]
     [InlineData("vi", "en", true)]

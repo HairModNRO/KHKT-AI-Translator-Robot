@@ -3,7 +3,7 @@ using TranslatorProxy.Pipeline.OpenRouter;
 
 namespace TranslatorProxy.Pipeline;
 
-public sealed record OnlineProviders(ISpeechToText Stt, ITranslator Mt, ITextToSpeech Tts)
+public sealed record OnlineProviders(ISpeechToText Stt, ITranslator Mt, ITextToSpeech Tts, ITextInterpreter Text)
 {
     public static OnlineProviders Create(IServiceProvider sp, bool gemini, bool openRouter)
     {
@@ -14,14 +14,15 @@ public sealed record OnlineProviders(ISpeechToText Stt, ITranslator Mt, ITextToS
             var stt = new FallbackSpeechTranslator(or, or, g, g, sp.GetRequiredService<ILogger<FallbackSpeechTranslator>>());
             var tts = new FallbackTextToSpeech(sp.GetRequiredService<OpenRouterTextToSpeech>(), sp.GetRequiredService<GeminiTextToSpeech>(),
                 sp.GetRequiredService<ILogger<FallbackTextToSpeech>>());
-            return new(stt, stt, tts);
+            var text = new FallbackTextInterpreter(or, g, sp.GetRequiredService<ILogger<FallbackTextInterpreter>>());
+            return new(stt, stt, tts, text);
         }
         if (openRouter)
         {
             var or = sp.GetRequiredService<OpenRouterSpeechTranslator>();
-            return new(or, or, sp.GetRequiredService<OpenRouterTextToSpeech>());
+            return new(or, or, sp.GetRequiredService<OpenRouterTextToSpeech>(), or);
         }
         var gm = sp.GetRequiredService<GeminiSpeechTranslator>();
-        return new(gm, gm, sp.GetRequiredService<GeminiTextToSpeech>());
+        return new(gm, gm, sp.GetRequiredService<GeminiTextToSpeech>(), gm);
     }
 }

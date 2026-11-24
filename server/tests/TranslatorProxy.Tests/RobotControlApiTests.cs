@@ -34,19 +34,19 @@ public class RobotControlApiTests
         await using var robot = await RobotAsync(f);
         var http = AppTestHost.Client(f);
 
-        var r = await http.PutAsJsonAsync(Settings, new { volume = 40, direction = "to-vi", target = "ko" });
+        var r = await http.PutAsJsonAsync(Settings, new { volume = 40, direction = "from-vi", target = "ko" });
 
         Assert.Equal(HttpStatusCode.OK, r.StatusCode);
         var body = await BodyAsync(r);
         Assert.Equal(40, body.GetProperty("volume").GetInt32());
-        Assert.Equal("to-vi", body.GetProperty("direction").GetString());
+        Assert.Equal("from-vi", body.GetProperty("direction").GetString());
         Assert.Equal("ko", body.GetProperty("target").GetString());
         var config = await robot.WaitForAsync("config");
         Assert.Equal(40, config.GetProperty("volume").GetInt32());
-        Assert.Equal("to-vi", config.GetProperty("dir").GetString());
+        Assert.Equal("from-vi", config.GetProperty("dir").GetString());
         var info = await http.GetFromJsonAsync<JsonElement>("/api/robots/robot-01");
         Assert.Equal(40, info.GetProperty("volume").GetInt32());
-        Assert.Equal("to-vi", info.GetProperty("direction").GetString());
+        Assert.Equal("from-vi", info.GetProperty("direction").GetString());
         Assert.Equal("ko", info.GetProperty("target").GetString());
     }
 
@@ -57,6 +57,8 @@ public class RobotControlApiTests
         var info = await AppTestHost.Client(f).GetFromJsonAsync<JsonElement>("/api/robots/robot-01");
         Assert.Equal("auto", info.GetProperty("direction").GetString());
         Assert.Equal("en", info.GetProperty("target").GetString());
+        Assert.Equal("vi", info.GetProperty("pairA").GetString());
+        Assert.Equal("en", info.GetProperty("pairB").GetString());
     }
 
     [Fact]
@@ -68,7 +70,35 @@ public class RobotControlApiTests
         var body = await BodyAsync(await http.PutAsJsonAsync(Settings, new { direction = "vi-en" }));
         Assert.Equal(30, body.GetProperty("volume").GetInt32());
         Assert.Equal("from-vi", body.GetProperty("direction").GetString());
-        Assert.Equal("ja", body.GetProperty("target").GetString());
+        Assert.Equal("en", body.GetProperty("target").GetString());
+    }
+
+    [Fact]
+    public async Task PutSettings_Pair_SendsConfigAndGetShowsIt()
+    {
+        await using var f = AppTestHost.Factory();
+        await using var robot = await RobotAsync(f);
+        var http = AppTestHost.Client(f);
+
+        var body = await BodyAsync(await http.PutAsJsonAsync(Settings, new { direction = "pair", pairA = "ko", pairB = "ja" }));
+
+        Assert.Equal("pair", body.GetProperty("direction").GetString());
+        Assert.Equal(("ko", "ja"), (body.GetProperty("pairA").GetString(), body.GetProperty("pairB").GetString()));
+        Assert.Equal("pair", (await robot.WaitForAsync("config")).GetProperty("dir").GetString());
+        var info = await http.GetFromJsonAsync<JsonElement>("/api/robots/robot-01");
+        Assert.Equal(("ko", "ja"), (info.GetProperty("pairA").GetString(), info.GetProperty("pairB").GetString()));
+        var one = await BodyAsync(await http.PutAsJsonAsync(Settings, new { pairB = "vi" }));
+        Assert.Equal(("ko", "vi"), (one.GetProperty("pairA").GetString(), one.GetProperty("pairB").GetString()));
+    }
+
+    [Theory]
+    [InlineData("to-vi")]
+    [InlineData("en-vi")]
+    public async Task PutSettings_LegacyGuestDirections_BecomeAuto(string direction)
+    {
+        await using var f = AppTestHost.Factory();
+        var body = await BodyAsync(await AppTestHost.Client(f).PutAsJsonAsync(Settings, new { direction }));
+        Assert.Equal("auto", body.GetProperty("direction").GetString());
     }
 
     [Fact]
@@ -87,6 +117,10 @@ public class RobotControlApiTests
     [InlineData("""{"target":"xx"}""", "target_invalid")]
     [InlineData("""{"target":"vi"}""", "target_invalid")]
     [InlineData("""{"target":"KO"}""", "target_invalid")]
+    [InlineData("""{"pairA":"xx"}""", "pair_invalid")]
+    [InlineData("""{"pairB":"vi"}""", "pair_invalid")]
+    [InlineData("""{"pairA":"en","pairB":"en"}""", "pair_invalid")]
+    [InlineData("""{"direction":"pair-x"}""", "direction_invalid")]
     public async Task PutSettings_Invalid_Returns400(string json, string error)
     {
         await using var f = AppTestHost.Factory();
@@ -120,6 +154,21 @@ public class RobotControlApiTests
         await robot.WaitForAsync("tts_end");
         await robot.WaitForAsync("state", RobotStates.Idle);
         Assert.True(robot.BinaryBytes > 0);
+    }
+
+    [Fact]
+    public async Task Say_ConcurrentRequests_ExactlyOneWins()
+    {
+        await using var f = AppTestHost.Factory();
+        await using var robot = await RobotAsync(f);
+        var http = AppTestHost.Client(f);
+
+        var results = await Task.WhenAll(Enumerable.Range(0, 8)
+            .Select(_ => Task.Run(() => http.PostAsJsonAsync(Say, new { text = "one two three four five six", lang = "en" }))));
+
+        Assert.Equal(1, results.Count(r => r.StatusCode == HttpStatusCode.OK));
+        Assert.Equal(7, results.Count(r => r.StatusCode == HttpStatusCode.Conflict));
+        await robot.WaitForAsync("state", RobotStates.Idle);
     }
 
     [Fact]
@@ -188,5 +237,96 @@ public class RobotControlApiTests
         Assert.Equal(HttpStatusCode.OK, r.StatusCode);
         Assert.Equal(expected, Assert.Single(tts.Langs));
         await robot.WaitForAsync("tts_end");
+    }
+
+    const string Text = "/api/robots/robot-01/text";
+
+    [Fact]
+    public async Task Text_TranslatesSpeaksAndRemembers_ThenBusy()
+    {
+        await using var f = AppTestHost.Factory();
+        await using var robot = await RobotAsync(f);
+        var http = AppTestHost.Client(f);
+
+        var first = await http.PostAsJsonAsync(Text, new { text = "  Xin chào các bạn  " });
+        var second = await http.PostAsJsonAsync(Text, new { text = "Hello" });
+
+        Assert.Equal(HttpStatusCode.OK, first.StatusCode);
+        var body = await BodyAsync(first);
+        Assert.Equal("vi", body.GetProperty("sourceLang").GetString());
+        Assert.Equal("Xin chào các bạn", body.GetProperty("text").GetString());
+        Assert.Equal("en", body.GetProperty("targetLang").GetString());
+        Assert.Equal("[EN] Xin chào các bạn", body.GetProperty("translation").GetString());
+        Assert.Equal(HttpStatusCode.Conflict, second.StatusCode);
+        Assert.Equal("busy", (await BodyAsync(second)).GetProperty("error").GetString());
+        await robot.WaitForAsync("tts_start");
+        await robot.WaitForAsync("tts_end");
+        await robot.WaitForAsync("state", RobotStates.Idle);
+        Assert.True(robot.BinaryBytes > 0);
+        var turn = Assert.Single(f.Services.GetRequiredService<TranslatorProxy.History.ConversationContext>().Recent("robot-01"));
+        Assert.Equal(new TranslatorProxy.History.ContextTurn("vi", "Xin chào các bạn", "en", "[EN] Xin chào các bạn"), turn);
+    }
+
+    [Fact]
+    public async Task Text_FollowsPairMode()
+    {
+        await using var f = AppTestHost.Factory();
+        await using var robot = await RobotAsync(f);
+        var http = AppTestHost.Client(f);
+        await http.PutAsJsonAsync(Settings, new { direction = "pair", pairA = "en", pairB = "vi" });
+        await robot.WaitForAsync("config");
+
+        var body = await BodyAsync(await http.PostAsJsonAsync(Text, new { text = "Hello" }));
+
+        Assert.Equal(("en", "vi"), (body.GetProperty("sourceLang").GetString(), body.GetProperty("targetLang").GetString()));
+        Assert.Equal("[VI] Hello", body.GetProperty("translation").GetString());
+    }
+
+    [Fact]
+    public async Task Text_UnsupportedTargetOnMock_Returns400()
+    {
+        await using var f = AppTestHost.Factory();
+        await using var robot = await RobotAsync(f);
+        var http = AppTestHost.Client(f);
+        await http.PutAsJsonAsync(Settings, new { direction = "from-vi", target = "ko" });
+        await robot.WaitForAsync("config");
+
+        var r = await http.PostAsJsonAsync(Text, new { text = "Xin chào" });
+
+        Assert.Equal(HttpStatusCode.BadRequest, r.StatusCode);
+        Assert.Equal("lang_unsupported", (await BodyAsync(r)).GetProperty("error").GetString());
+    }
+
+    [Theory]
+    [InlineData("   ")]
+    [InlineData(null)]
+    public async Task Text_Empty_Returns400(string? text)
+    {
+        await using var f = AppTestHost.Factory();
+        await using var robot = await RobotAsync(f);
+        var r = await AppTestHost.Client(f).PostAsJsonAsync(Text, new { text });
+        Assert.Equal(HttpStatusCode.BadRequest, r.StatusCode);
+        Assert.Equal("text_invalid", (await BodyAsync(r)).GetProperty("error").GetString());
+    }
+
+    [Fact]
+    public async Task Text_TooLong_Returns400()
+    {
+        await using var f = AppTestHost.Factory();
+        await using var robot = await RobotAsync(f);
+        var r = await AppTestHost.Client(f).PostAsJsonAsync(Text, new { text = new string('a', 501) });
+        Assert.Equal("text_invalid", (await BodyAsync(r)).GetProperty("error").GetString());
+    }
+
+    [Fact]
+    public async Task Text_RobotNotConnected_Returns503_UnknownRobot404()
+    {
+        await using var f = AppTestHost.Factory();
+        var http = AppTestHost.Client(f);
+        var r = await http.PostAsJsonAsync(Text, new { text = "Hello" });
+        Assert.Equal(HttpStatusCode.ServiceUnavailable, r.StatusCode);
+        Assert.Equal("offline", (await BodyAsync(r)).GetProperty("error").GetString());
+        var unknown = await http.PostAsJsonAsync("/api/robots/khong-co/text", new { text = "Hello" });
+        Assert.Equal(HttpStatusCode.NotFound, unknown.StatusCode);
     }
 }

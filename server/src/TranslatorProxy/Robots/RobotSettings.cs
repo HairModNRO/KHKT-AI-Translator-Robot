@@ -1,30 +1,36 @@
 namespace TranslatorProxy.Robots;
 
-public sealed record RobotSettings(string Direction, bool Denoise, int Volume, string Target = "en")
+public sealed record RobotSettings(string Direction, bool Denoise, int Volume, string Target = "en", string PairA = "vi", string PairB = "en")
 {
     public static readonly RobotSettings Default = new("auto", false, 100);
 
-    public string? ForcedSourceLang => Direction == "from-vi" ? "vi" : null;
-
-    public string? ViEnSourceLang => Direction switch
-    {
-        "from-vi" => "vi",
-        "to-vi" when Target == "en" => "en",
-        _ => null,
-    };
-
     public static string? NormalizeDirection(string? direction) => direction switch
     {
-        "auto" or "from-vi" or "to-vi" => direction,
+        "auto" or "from-vi" or "pair" => direction,
         "vi-en" => "from-vi",
-        "en-vi" => "to-vi",
+        "en-vi" or "to-vi" => "auto",
         _ => null,
     };
 
-    public RobotSettings Clamp(int maxVolume) => this with
+    public static bool IsPair(string? a, string? b) => Languages.IsSpeakable(a) && Languages.IsSpeakable(b) && a != b;
+
+    public string Destination(string source) => Direction switch
     {
-        Direction = NormalizeDirection(Direction) ?? "auto",
-        Target = Languages.IsGuest(Target) ? Target : "en",
-        Volume = Math.Clamp(Volume, 0, maxVolume),
+        "from-vi" => source == "vi" ? Target : "vi",
+        "pair" => source == PairA ? PairB : PairA,
+        _ => source == "vi" ? "en" : "vi",
     };
+
+    public RobotSettings Clamp(int maxVolume)
+    {
+        bool pair = IsPair(PairA, PairB);
+        return this with
+        {
+            Direction = NormalizeDirection(Direction) ?? "auto",
+            Target = Languages.IsGuest(Target) ? Target : "en",
+            PairA = pair ? PairA : "vi",
+            PairB = pair ? PairB : "en",
+            Volume = Math.Clamp(Volume, 0, maxVolume),
+        };
+    }
 }

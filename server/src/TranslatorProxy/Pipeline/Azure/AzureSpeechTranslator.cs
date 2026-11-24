@@ -17,18 +17,15 @@ public sealed class AzureSpeechTranslator(IOptions<AzureOptions> options, ILogge
 
     public async Task<SttResult> TranscribeAsync(short[] pcm, RobotSettings settings, IReadOnlyList<ContextTurn> history, CancellationToken ct)
     {
-        string? lang = settings.ViEnSourceLang;
         var cfg = SpeechTranslationConfig.FromEndpoint(
             new Uri(_o.SttEndpoint ?? $"wss://{_o.Region}.stt.speech.microsoft.com/speech/universal/v2"), _o.Key);
-        cfg.SpeechRecognitionLanguage = AzureOptions.Locale(lang ?? "vi");
+        cfg.SpeechRecognitionLanguage = AzureOptions.Locale("vi");
         cfg.AddTargetLanguage("en");
         cfg.AddTargetLanguage("vi");
 
         using var push = AudioInputStream.CreatePushStream(AudioStreamFormat.GetWaveFormatPCM(Pcm.SampleRate, 16, 1));
         using var audio = AudioConfig.FromStreamInput(push);
-        using var rec = lang is null
-            ? new TranslationRecognizer(cfg, AutoDetectSourceLanguageConfig.FromLanguages(["vi-VN", "en-US"]), audio)
-            : new TranslationRecognizer(cfg, audio);
+        using var rec = new TranslationRecognizer(cfg, AutoDetectSourceLanguageConfig.FromLanguages(["vi-VN", "en-US"]), audio);
 
         var source = new List<string>();
         var targets = new Dictionary<string, List<string>> { ["en"] = [], ["vi"] = [] };
@@ -68,7 +65,7 @@ public sealed class AzureSpeechTranslator(IOptions<AzureOptions> options, ILogge
         if (error is not null) throw new InvalidOperationException($"azure_stt {error}");
 
         string text = string.Join(' ', source).Trim();
-        string srcLang = detected is { Length: > 0 } ? detected[..2].ToLowerInvariant() : lang ?? "vi";
+        string srcLang = detected is { Length: > 0 } ? detected[..2].ToLowerInvariant() : "vi";
         if (text.Length > 0)
             _translations[text] = targets.ToDictionary(kv => kv.Key, kv => string.Join(' ', kv.Value).Trim());
         log.LogInformation("Azure STT: {Lang} \"{Text}\"", srcLang, text);
