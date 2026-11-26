@@ -113,17 +113,22 @@ final class OfflineEngine {
   }
 
   static func speechStatus(_ lang: String) async -> (SpeechEngine, String) {
+    var pending: SpeechEngine?
     if #available(iOS 26, *) {
       if await SpeechTranscriber.supportedLocale(equivalentTo: locale(lang)) != nil {
         let state = await assetStatus([transcriber(lang)])
-        if state != "unsupported" { return (.speech, state) }
+        if state == "installed" { return (.speech, state) }
+        if state == "supported" { pending = .speech }
       }
-      if await DictationTranscriber.supportedLocale(equivalentTo: locale(lang)) != nil {
+      if pending == nil, await DictationTranscriber.supportedLocale(equivalentTo: locale(lang)) != nil {
         let state = await assetStatus([dictation(lang)])
-        if state != "unsupported" { return (.dictation, state) }
+        if state == "installed" { return (.dictation, state) }
+        if state == "supported" { pending = .dictation }
       }
     }
-    return legacyOnDevice(lang) ? (.legacy, "installed") : (.unavailable, "unsupported")
+    if legacyOnDevice(lang) { return (.legacy, "installed") }
+    if let pending { return (pending, "supported") }
+    return (.unavailable, "unsupported")
   }
 
   @available(iOS 26, *)

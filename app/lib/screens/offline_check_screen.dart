@@ -5,10 +5,10 @@ import '../offline/phrase_text.dart';
 import '../offline/phrasebook_downloader.dart';
 
 class OfflineCheckScreen extends StatefulWidget {
-  const OfflineCheckScreen({super.key, required this.engine, required this.downloader});
+  const OfflineCheckScreen({super.key, required this.engine, this.downloader});
 
   final OfflineEngine engine;
-  final PhrasebookDownloader downloader;
+  final PhrasebookDownloader? downloader;
 
   @override
   State<OfflineCheckScreen> createState() => _OfflineCheckScreenState();
@@ -129,6 +129,10 @@ class _OfflineCheckScreenState extends State<OfflineCheckScreen> {
   @override
   Widget build(BuildContext context) {
     final s = _status;
+    final installSpeech = TextButton(
+        key: const Key('install-speech'),
+        onPressed: _busy || _recording ? null : () => _run(() => widget.engine.install('speech')),
+        child: const Text('Tải'));
     return Scaffold(
       appBar: AppBar(title: const Text('Kiểm tra offline')),
       body: s == null
@@ -137,14 +141,17 @@ class _OfflineCheckScreenState extends State<OfflineCheckScreen> {
               padding: const EdgeInsets.all(16),
               children: [
                 const Text('Bật chế độ máy bay (vẫn bật WiFi) rồi kiểm tra từng dòng.'),
-                _row('Nghe tiếng Việt: ${_pack(s.speechVi)}${_engine(s.speechViEngine)}', s.speechVi == 'installed'),
+                _row('Nghe tiếng Việt: ${_pack(s.speechVi)}${_engine(s.speechViEngine)}', s.speechVi == 'installed',
+                    action: s.speechVi == 'supported' ? installSpeech : null),
+                if (s.speechVi != 'installed')
+                  const Padding(
+                    key: Key('speech-vi-hint'),
+                    padding: EdgeInsets.only(left: 16, bottom: 8),
+                    child: Text('Nếu không tải được: Cài đặt › Cài đặt chung › Bàn phím › bật Đọc chính tả và thêm bàn phím '
+                        'Tiếng Việt, chờ iPhone tải xong rồi mở lại màn này.'),
+                  ),
                 _row('Nghe tiếng Anh: ${_pack(s.speechEn)}${_engine(s.speechEnEngine)}', s.speechEn == 'installed',
-                    action: s.speechVi == 'supported' || s.speechEn == 'supported'
-                        ? TextButton(
-                            key: const Key('install-speech'),
-                            onPressed: _busy || _recording ? null : () => _run(() => widget.engine.install('speech')),
-                            child: const Text('Tải'))
-                        : null),
+                    action: s.speechVi != 'supported' && s.speechEn == 'supported' ? installSpeech : null),
                 _row('Gói dịch Việt ↔ Anh: ${_pack(s.translation)}', s.translation == 'installed',
                     action: s.translation == 'supported'
                         ? TextButton(
@@ -153,12 +160,20 @@ class _OfflineCheckScreenState extends State<OfflineCheckScreen> {
                             child: const Text('Tải'))
                         : null),
                 _row('Giọng đọc Việt: ${s.voiceVi ? 'có' : 'không có'}', s.voiceVi),
+                if (!s.voiceVi)
+                  const Padding(
+                    key: Key('voice-vi-hint'),
+                    padding: EdgeInsets.only(left: 16, bottom: 8),
+                    child: Text('Tải giọng Việt: Cài đặt › Trợ năng › Nội dung được đọc › Giọng nói › Tiếng Việt.'),
+                  ),
                 _row('Giọng đọc Anh: ${s.voiceEn ? 'có' : 'không có'}', s.voiceEn),
                 _row(_count > 0 ? 'Kho câu: $_count câu' : 'Kho câu: chưa tải', _count > 0,
-                    action: TextButton(
-                        key: const Key('download-phrasebook'),
-                        onPressed: _busy || _recording ? null : () => _run(() async => _count = await widget.downloader.download()),
-                        child: Text(_count > 0 ? 'Tải lại' : 'Tải'))),
+                    action: widget.downloader == null
+                        ? null
+                        : TextButton(
+                            key: const Key('download-phrasebook'),
+                            onPressed: _busy || _recording ? null : () => _run(() async => _count = await widget.downloader!.download()),
+                            child: Text(_count > 0 ? 'Tải lại' : 'Tải'))),
                 const Divider(),
                 FilledButton.icon(
                   key: const Key('record'),

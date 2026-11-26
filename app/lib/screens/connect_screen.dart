@@ -4,7 +4,9 @@ import '../api/api_client.dart';
 import '../api/connection.dart';
 import '../api/models.dart';
 import '../ble/robot_ble.dart';
+import '../offline/offline_engine.dart';
 import '../storage/connection_store.dart';
+import 'offline_mode_screen.dart';
 import 'wifi_setup_screen.dart';
 
 typedef ConnectionCheck = Future<RobotInfo> Function(Connection connection);
@@ -25,12 +27,14 @@ class ConnectScreen extends StatefulWidget {
     required this.onConnected,
     this.check = checkConnection,
     this.ble,
+    this.offlineEngine,
   });
 
   final ConnectionStore store;
   final ValueChanged<Connection> onConnected;
   final ConnectionCheck check;
   final RobotBle? ble;
+  final OfflineEngine? offlineEngine;
 
   @override
   State<ConnectScreen> createState() => _ConnectScreenState();
@@ -112,6 +116,17 @@ class _ConnectScreenState extends State<ConnectScreen> {
               label: const Text('Cài WiFi qua Bluetooth'),
               onPressed: () => Navigator.of(context).push(
                 MaterialPageRoute<void>(builder: (_) => WifiSetupScreen(ble: widget.ble!)),
+              ),
+            ),
+          ],
+          if (widget.offlineEngine != null) ...[
+            const SizedBox(height: 12),
+            OutlinedButton.icon(
+              key: const Key('offline-mode'),
+              icon: const Icon(Icons.wifi_off),
+              label: const Text('Chế độ offline (không cần máy chủ)'),
+              onPressed: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(builder: (_) => OfflineModeScreen(engine: widget.offlineEngine!, ble: widget.ble)),
               ),
             ),
           ],

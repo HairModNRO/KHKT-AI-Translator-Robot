@@ -188,4 +188,14 @@ void main() {
     await tester.tap(find.byKey(const Key('wifi-setup')));
     expect(opened, 1);
   });
+
+  testWidgets('offline mode tile calls back', (tester) async {
+    var opened = 0;
+    final api = ApiClient(testConnection, client: MockClient((r) async => jsonResponse(robotJson())));
+    await tester.pumpWidget(MaterialApp(home: Scaffold(body: ControlScreen(api: api, onOfflineMode: () => opened++))));
+    await tester.pumpAndSettle();
+    await tester.scrollUntilVisible(find.byKey(const Key('offline-mode')), 200, scrollable: find.byType(Scrollable).first);
+    await tester.tap(find.byKey(const Key('offline-mode')));
+    expect(opened, 1);
+  });
 }

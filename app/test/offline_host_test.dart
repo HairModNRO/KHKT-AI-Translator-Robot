@@ -41,6 +41,7 @@ void main() {
     expect(got.single.route, 'apple');
     expect(got.single.robot, defaultRobotId);
     expect(got.single.audioMs, 100);
+    expect(host.recent.single.srcText, 'Xin chào');
 
     await ws.close();
     await Future<void>.delayed(const Duration(milliseconds: 200));

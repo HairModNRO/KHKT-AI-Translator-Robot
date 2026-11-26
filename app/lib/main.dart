@@ -77,7 +77,7 @@ class _TranslatorAppState extends State<TranslatorApp> {
       home: _loading
           ? const Scaffold(body: Center(child: CircularProgressIndicator()))
           : connection == null
-              ? ConnectScreen(store: widget.store, ble: widget.ble, onConnected: (c) => setState(() => _connection = c))
+              ? ConnectScreen(store: widget.store, ble: widget.ble, offlineEngine: widget.offline, onConnected: (c) => setState(() => _connection = c))
               : HomeScreen(connection: connection, onDisconnect: _disconnect, push: widget.push, ble: widget.ble, offlineEngine: widget.offline),
     );
   }

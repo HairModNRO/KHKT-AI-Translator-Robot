@@ -6,11 +6,12 @@ import '../api/models.dart';
 import '../push/push_settings.dart';
 
 class ControlScreen extends StatefulWidget {
-  const ControlScreen({super.key, required this.api, this.push, this.onWifiSetup, this.onOfflineCheck, this.onSettings});
+  const ControlScreen({super.key, required this.api, this.push, this.onWifiSetup, this.onOfflineMode, this.onOfflineCheck, this.onSettings});
 
   final ApiClient api;
   final PushSettings? push;
   final VoidCallback? onWifiSetup;
+  final VoidCallback? onOfflineMode;
   final VoidCallback? onOfflineCheck;
   final ValueChanged<RobotSettings>? onSettings;
 
@@ -208,6 +209,16 @@ class _ControlScreenState extends State<ControlScreen> {
             onTap: widget.onWifiSetup,
           ),
         ],
+        if (widget.onOfflineMode != null)
+          ListTile(
+            key: const Key('offline-mode'),
+            contentPadding: EdgeInsets.zero,
+            leading: const Icon(Icons.wifi_tethering),
+            title: const Text('Chế độ offline'),
+            subtitle: const Text('Dịch Việt – Anh bằng iPhone qua hotspot, không cần Internet'),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: widget.onOfflineMode,
+          ),
         if (widget.onOfflineCheck != null)
           ListTile(
             key: const Key('offline-check'),

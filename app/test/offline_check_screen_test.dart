@@ -28,6 +28,12 @@ void main() {
     expect(find.text('Gói dịch Việt ↔ Anh: chưa tải'), findsOneWidget);
     expect(find.text('Giọng đọc Anh: không có'), findsOneWidget);
     expect(find.text('Kho câu: chưa tải'), findsOneWidget);
+    expect(
+        find.descendant(
+            of: find.widgetWithText(ListTile, 'Nghe tiếng Việt: chưa tải'), matching: find.byKey(const Key('install-speech'))),
+        findsOneWidget);
+    expect(find.byKey(const Key('speech-vi-hint')), findsOneWidget);
+    expect(find.byKey(const Key('voice-vi-hint')), findsNothing);
     await tester.tap(find.byKey(const Key('install-speech')));
     await tester.pumpAndSettle();
     await tester.tap(find.byKey(const Key('install-translation')));
@@ -48,6 +54,20 @@ void main() {
     await pumpScreen(tester, engine);
     expect(find.text('Nghe tiếng Việt: sẵn sàng (bộ đọc chính tả)'), findsOneWidget);
     expect(find.text('Nghe tiếng Anh: sẵn sàng'), findsOneWidget);
+    expect(find.byKey(const Key('speech-vi-hint')), findsNothing);
+  });
+
+  testWidgets('missing Vietnamese voice shows where to download it', (tester) async {
+    final engine = FakeOfflineEngine()
+      ..statusValue = const OfflineStatus(
+          speechVi: 'installed', speechEn: 'supported', translation: 'installed', voiceVi: false, voiceEn: true);
+    await pumpScreen(tester, engine);
+    expect(find.text('Giọng đọc Việt: không có'), findsOneWidget);
+    expect(find.byKey(const Key('voice-vi-hint')), findsOneWidget);
+    expect(
+        find.descendant(
+            of: find.widgetWithText(ListTile, 'Nghe tiếng Anh: chưa tải'), matching: find.byKey(const Key('install-speech'))),
+        findsOneWidget);
   });
 
   testWidgets('try-out records, transcribes, translates, speaks and plays', (tester) async {

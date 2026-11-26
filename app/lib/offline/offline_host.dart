@@ -18,6 +18,7 @@ class OfflineHost extends ChangeNotifier with WidgetsBindingObserver {
   late final RobotServer server;
   String? error;
   String? lastError;
+  final List<Utterance> recent = [];
   bool _disposed = false;
   bool _observing = false;
   Future<void>? _stopping;
@@ -72,7 +73,7 @@ class OfflineHost extends ChangeNotifier with WidgetsBindingObserver {
       lastError = null;
       if (!_disposed) notifyListeners();
     }
-    onUtterance(Utterance(
+    final u = Utterance(
       robot: defaultRobotId,
       at: DateTime.now(),
       srcLang: r.srcLang,
@@ -82,7 +83,11 @@ class OfflineHost extends ChangeNotifier with WidgetsBindingObserver {
       route: r.route,
       audioMs: audioMs,
       totalMs: r.sttMs + r.mtMs + r.ttsMs,
-    ));
+    );
+    recent.insert(0, u);
+    if (recent.length > 20) recent.removeLast();
+    if (!_disposed) notifyListeners();
+    onUtterance(u);
   }
 
   @override

@@ -5,6 +5,7 @@ import 'package:translator/api/api_client.dart';
 import 'package:translator/api/connection.dart';
 import 'package:translator/api/models.dart';
 import 'package:translator/screens/connect_screen.dart';
+import 'package:translator/screens/offline_mode_screen.dart';
 import 'package:translator/screens/wifi_setup_screen.dart';
 import 'package:translator/storage/connection_store.dart';
 
@@ -93,5 +94,19 @@ void main() {
   testWidgets('no bluetooth button without ble', (tester) async {
     await tester.pumpWidget(MaterialApp(home: ConnectScreen(store: ConnectionStore(), onConnected: (_) {})));
     expect(find.byKey(const Key('wifi-setup')), findsNothing);
+    expect(find.byKey(const Key('offline-mode')), findsNothing);
+  });
+
+  testWidgets('offline button opens offline mode without a server', (tester) async {
+    await tester.pumpWidget(MaterialApp(
+      home: ConnectScreen(store: ConnectionStore(), onConnected: (_) {}, offlineEngine: FakeOfflineEngine()),
+    ));
+    await tester.ensureVisible(find.byKey(const Key('offline-mode')));
+    await tester.tap(find.byKey(const Key('offline-mode')));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 500));
+    expect(find.byType(OfflineModeScreen), findsOneWidget);
+    expect(find.text('Đang chờ robot nối iPhone…'), findsOneWidget);
+    await tester.pumpWidget(const SizedBox());
   });
 }

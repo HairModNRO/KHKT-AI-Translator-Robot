@@ -14,6 +14,7 @@ import 'control_screen.dart';
 import 'history_screen.dart';
 import 'live_screen.dart';
 import 'offline_check_screen.dart';
+import 'offline_mode_screen.dart';
 import 'wifi_setup_screen.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -61,6 +62,17 @@ class _HomeScreenState extends State<HomeScreen> {
     ));
   }
 
+  void _openOfflineMode() {
+    Navigator.of(context).push(MaterialPageRoute<void>(
+      builder: (_) => OfflineModeScreen(
+        engine: widget.offlineEngine!,
+        host: _offline,
+        ble: widget.ble,
+        downloader: PhrasebookDownloader(widget.connection, widget.offlineEngine!),
+      ),
+    ));
+  }
+
   @override
   void dispose() {
     _offline?.dispose();
@@ -90,6 +102,7 @@ class _HomeScreenState extends State<HomeScreen> {
             onSettings: (s) => _viEnOnly.value = s.viEnOnly,
             push: widget.push,
             onWifiSetup: widget.ble == null ? null : _openWifiSetup,
+            onOfflineMode: widget.offlineEngine == null ? null : _openOfflineMode,
             onOfflineCheck: widget.offlineEngine == null ? null : _openOfflineCheck,
           ),
         ],
