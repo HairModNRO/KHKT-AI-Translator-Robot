@@ -114,6 +114,12 @@ class _OfflineCheckScreenState extends State<OfflineCheckScreen> {
         _ => 'không hỗ trợ',
       };
 
+  String _engine(String v) => switch (v) {
+        'dictation' => ' (bộ đọc chính tả)',
+        'legacy' => ' (bộ nghe cũ)',
+        _ => '',
+      };
+
   Widget _row(String text, bool ok, {Widget? action}) => ListTile(
         leading: Icon(ok ? Icons.check_circle : Icons.cancel, color: ok ? Colors.green : Colors.red),
         title: Text(text),
@@ -131,8 +137,8 @@ class _OfflineCheckScreenState extends State<OfflineCheckScreen> {
               padding: const EdgeInsets.all(16),
               children: [
                 const Text('Bật chế độ máy bay (vẫn bật WiFi) rồi kiểm tra từng dòng.'),
-                _row('Nghe tiếng Việt: ${_pack(s.speechVi)}', s.speechVi == 'installed'),
-                _row('Nghe tiếng Anh: ${_pack(s.speechEn)}', s.speechEn == 'installed',
+                _row('Nghe tiếng Việt: ${_pack(s.speechVi)}${_engine(s.speechViEngine)}', s.speechVi == 'installed'),
+                _row('Nghe tiếng Anh: ${_pack(s.speechEn)}${_engine(s.speechEnEngine)}', s.speechEn == 'installed',
                     action: s.speechVi == 'supported' || s.speechEn == 'supported'
                         ? TextButton(
                             key: const Key('install-speech'),

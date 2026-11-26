@@ -16,6 +16,8 @@ class OfflineStatus {
     required this.translation,
     required this.voiceVi,
     required this.voiceEn,
+    this.speechViEngine = '',
+    this.speechEnEngine = '',
   });
 
   factory OfflineStatus.fromMap(Map<Object?, Object?> m) => OfflineStatus(
@@ -24,6 +26,8 @@ class OfflineStatus {
         translation: m['translation'] as String? ?? 'unsupported',
         voiceVi: m['voice_vi'] as bool? ?? false,
         voiceEn: m['voice_en'] as bool? ?? false,
+        speechViEngine: m['speech_vi_engine'] as String? ?? '',
+        speechEnEngine: m['speech_en_engine'] as String? ?? '',
       );
 
   final String speechVi;
@@ -31,6 +35,8 @@ class OfflineStatus {
   final String translation;
   final bool voiceVi;
   final bool voiceEn;
+  final String speechViEngine;
+  final String speechEnEngine;
 
   bool get ready =>
       speechVi == 'installed' && speechEn == 'installed' && translation == 'installed' && voiceVi && voiceEn;

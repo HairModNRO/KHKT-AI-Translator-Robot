@@ -35,6 +35,21 @@ void main() {
     expect(engine.installs, ['speech', 'translation']);
   });
 
+  testWidgets('names the fallback speech engine', (tester) async {
+    final engine = FakeOfflineEngine()
+      ..statusValue = const OfflineStatus(
+          speechVi: 'installed',
+          speechEn: 'installed',
+          translation: 'installed',
+          voiceVi: true,
+          voiceEn: true,
+          speechViEngine: 'dictation',
+          speechEnEngine: 'speech');
+    await pumpScreen(tester, engine);
+    expect(find.text('Nghe tiếng Việt: sẵn sàng (bộ đọc chính tả)'), findsOneWidget);
+    expect(find.text('Nghe tiếng Anh: sẵn sàng'), findsOneWidget);
+  });
+
   testWidgets('try-out records, transcribes, translates, speaks and plays', (tester) async {
     final engine = FakeOfflineEngine()..count = 250000;
     await pumpScreen(tester, engine);

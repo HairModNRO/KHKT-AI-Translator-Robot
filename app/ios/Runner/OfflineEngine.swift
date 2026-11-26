@@ -7,6 +7,11 @@ import SwiftUI
 import Translation
 import UIKit
 
+enum SpeechEngine: String {
+  case speech, dictation, legacy
+  case unavailable = "none"
+}
+
 enum OfflineError: Error {
   case missing(String)
   case convert
@@ -95,16 +100,35 @@ final class OfflineEngine {
     }
     var out: [String: Any] = ["translation": await translationStatus()]
     for lang in ["vi", "en"] {
-      out["speech_\(lang)"] = await speechStatus(lang)
+      let (engine, state) = await Self.speechStatus(lang)
+      out["speech_\(lang)"] = state
+      out["speech_\(lang)_engine"] = engine.rawValue
       out["voice_\(lang)"] = AVSpeechSynthesisVoice.speechVoices().contains { $0.language.hasPrefix(lang) }
     }
     return out
   }
 
-  private func speechStatus(_ lang: String) async -> String {
-    guard #available(iOS 26, *) else { return "unsupported" }
-    guard await SpeechTranscriber.supportedLocale(equivalentTo: Self.locale(lang)) != nil else { return "unsupported" }
-    switch await AssetInventory.status(forModules: [Self.transcriber(lang)]) {
+  static func legacyOnDevice(_ lang: String) -> Bool {
+    SFSpeechRecognizer(locale: locale(lang))?.supportsOnDeviceRecognition == true
+  }
+
+  static func speechStatus(_ lang: String) async -> (SpeechEngine, String) {
+    if #available(iOS 26, *) {
+      if await SpeechTranscriber.supportedLocale(equivalentTo: locale(lang)) != nil {
+        let state = await assetStatus([transcriber(lang)])
+        if state != "unsupported" { return (.speech, state) }
+      }
+      if await DictationTranscriber.supportedLocale(equivalentTo: locale(lang)) != nil {
+        let state = await assetStatus([dictation(lang)])
+        if state != "unsupported" { return (.dictation, state) }
+      }
+    }
+    return legacyOnDevice(lang) ? (.legacy, "installed") : (.unavailable, "unsupported")
+  }
+
+  @available(iOS 26, *)
+  static func assetStatus(_ modules: [any SpeechModule]) async -> String {
+    switch await AssetInventory.status(forModules: modules) {
     case .installed: return "installed"
     case .unsupported: return "unsupported"
     default: return "supported"
@@ -127,13 +151,23 @@ final class OfflineEngine {
     SpeechTranscriber(locale: locale(lang), transcriptionOptions: [], reportingOptions: [], attributeOptions: [.transcriptionConfidence])
   }
 
+  @available(iOS 26, *)
+  static func dictation(_ lang: String) -> DictationTranscriber {
+    DictationTranscriber(locale: locale(lang), preset: .shortDictation)
+  }
+
   @MainActor
   private func install(_ what: String) async throws {
     guard #available(iOS 26, *) else { throw OfflineError.unsupported }
     if what == "speech" {
       for lang in ["vi", "en"] {
-        if await speechStatus(lang) == "unsupported" { continue }
-        if let request = try await AssetInventory.assetInstallationRequest(supporting: [Self.transcriber(lang)]) {
+        let modules: [any SpeechModule]
+        switch await Self.speechStatus(lang).0 {
+        case .speech: modules = [Self.transcriber(lang)]
+        case .dictation: modules = [Self.dictation(lang)]
+        default: continue
+        }
+        if let request = try await AssetInventory.assetInstallationRequest(supporting: modules) {
           try await request.downloadAndInstall()
         }
       }
@@ -179,16 +213,20 @@ final class OfflineEngine {
   private func transcribe(_ data: Data, _ langs: [String]) async throws -> (String, String) {
     guard #available(iOS 26, *) else { throw OfflineError.unsupported }
     let pcm = try Self.buffer(data)
+    var engines: [String: SpeechEngine] = [:]
     for lang in langs {
-      switch await speechStatus(lang) {
-      case "installed": break
+      let (engine, state) = await Self.speechStatus(lang)
+      switch state {
+      case "installed": engines[lang] = engine
       case "supported": throw OfflineError.missing("speech-\(lang)")
       default: throw OfflineError.unsupported
       }
     }
+    let comparable = Set(engines.values).count == 1 && engines.values.first != .dictation
     let results = try await withThrowingTaskGroup(of: (String, String, Double).self) { group in
       for lang in langs {
-        group.addTask { let (t, c) = try await Self.transcribeOne(pcm, lang); return (lang, t, c) }
+        let engine = engines[lang] ?? .unavailable
+        group.addTask { let (t, c) = try await Self.transcribeOne(pcm, lang, engine); return (lang, t, c) }
       }
       var all: [(String, String, Double)] = []
       for try await r in group { all.append(r) }
@@ -196,7 +234,7 @@ final class OfflineEngine {
     }
     let spoken = results.filter { !$0.1.isEmpty }.sorted { $0.2 > $1.2 }
     guard let best = spoken.first else { return ("", langs[0]) }
-    if spoken.count == 1 || best.2 - spoken[1].2 >= 0.1 { return (best.1, best.0) }
+    if spoken.count == 1 || (comparable && best.2 - spoken[1].2 >= 0.1) { return (best.1, best.0) }
     let picked = spoken.max { Self.languageScore($0.1, $0.0) < Self.languageScore($1.1, $1.0) }!
     return (picked.1, picked.0)
   }
@@ -209,25 +247,31 @@ final class OfflineEngine {
   }
 
   @available(iOS 26, *)
-  static func transcribeOne(_ pcm: AVAudioPCMBuffer, _ lang: String) async throws -> (String, Double) {
-    let module = transcriber(lang)
-    let input: AVAudioPCMBuffer
-    if let format = await SpeechAnalyzer.bestAvailableAudioFormat(compatibleWith: [module]) {
-      input = try convert(pcm, to: format)
-    } else {
-      input = pcm
+  static func transcribeOne(_ pcm: AVAudioPCMBuffer, _ lang: String, _ engine: SpeechEngine) async throws -> (String, Double) {
+    switch engine {
+    case .speech: return try await transcribeSpeech(pcm, lang)
+    case .dictation: return try await transcribeDictation(pcm, lang)
+    case .legacy: return try await transcribeLegacy(pcm, lang)
+    case .unavailable: throw OfflineError.unsupported
     }
-    let analyzer = SpeechAnalyzer(modules: [module])
+  }
+
+  static func append(_ text: inout String, _ segment: String) {
+    if let last = text.last, let first = segment.first, !last.isWhitespace, !first.isWhitespace {
+      text += " "
+    }
+    text += segment
+  }
+
+  @available(iOS 26, *)
+  static func transcribeSpeech(_ pcm: AVAudioPCMBuffer, _ lang: String) async throws -> (String, Double) {
+    let module = transcriber(lang)
     let collect = Task { () async throws -> (String, Double) in
       var text = ""
       var sum = 0.0
       var n = 0
       for try await r in module.results {
-        let segment = String(r.text.characters)
-        if let last = text.last, let first = segment.first, !last.isWhitespace, !first.isWhitespace {
-          text += " "
-        }
-        text += segment
+        append(&text, String(r.text.characters))
         for run in r.text.runs {
           if let c = run.transcriptionConfidence {
             sum += c
@@ -237,6 +281,31 @@ final class OfflineEngine {
       }
       return (text.trimmingCharacters(in: .whitespacesAndNewlines), n == 0 ? 0 : sum / Double(n))
     }
+    return try await analyze(pcm, module, collect)
+  }
+
+  @available(iOS 26, *)
+  static func transcribeDictation(_ pcm: AVAudioPCMBuffer, _ lang: String) async throws -> (String, Double) {
+    let module = dictation(lang)
+    let collect = Task { () async throws -> (String, Double) in
+      var text = ""
+      for try await r in module.results {
+        append(&text, String(r.text.characters))
+      }
+      return (text.trimmingCharacters(in: .whitespacesAndNewlines), 0)
+    }
+    return try await analyze(pcm, module, collect)
+  }
+
+  @available(iOS 26, *)
+  static func analyze(_ pcm: AVAudioPCMBuffer, _ module: any SpeechModule, _ collect: Task<(String, Double), Error>) async throws -> (String, Double) {
+    let input: AVAudioPCMBuffer
+    if let format = await SpeechAnalyzer.bestAvailableAudioFormat(compatibleWith: [module]) {
+      input = try convert(pcm, to: format)
+    } else {
+      input = pcm
+    }
+    let analyzer = SpeechAnalyzer(modules: [module])
     let (stream, cont) = AsyncStream<AnalyzerInput>.makeStream()
     cont.yield(AnalyzerInput(buffer: input))
     cont.finish()
@@ -248,6 +317,32 @@ final class OfflineEngine {
       throw error
     }
     return try await collect.value
+  }
+
+  static func transcribeLegacy(_ pcm: AVAudioPCMBuffer, _ lang: String) async throws -> (String, Double) {
+    guard let recognizer = SFSpeechRecognizer(locale: locale(lang)), recognizer.isAvailable else {
+      throw OfflineError.unsupported
+    }
+    let request = SFSpeechAudioBufferRecognitionRequest()
+    request.requiresOnDeviceRecognition = true
+    request.shouldReportPartialResults = false
+    request.append(try convert(pcm, to: float16k))
+    request.endAudio()
+    return await withCheckedContinuation { (cont: CheckedContinuation<(String, Double), Never>) in
+      var done = false
+      _ = recognizer.recognitionTask(with: request) { result, error in
+        guard !done else { return }
+        if let result, result.isFinal {
+          done = true
+          let segments = result.bestTranscription.segments
+          let conf = segments.isEmpty ? 0 : segments.map { Double($0.confidence) }.reduce(0, +) / Double(segments.count)
+          cont.resume(returning: (result.bestTranscription.formattedString, conf))
+        } else if error != nil {
+          done = true
+          cont.resume(returning: ("", 0))
+        }
+      }
+    }
   }
 
   private func translate(_ text: String, _ from: String, _ to: String) async throws -> String {

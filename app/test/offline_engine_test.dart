@@ -56,7 +56,24 @@ void main() {
     final s = await ChannelOfflineEngine().status();
     expect(s.speechVi, 'installed');
     expect(s.speechEn, 'supported');
+    expect(s.speechViEngine, '');
     expect(s.ready, isFalse);
+  });
+
+  test('status carries the speech engine used per language', () async {
+    handle((call) async => {
+          'speech_vi': 'installed',
+          'speech_en': 'installed',
+          'speech_vi_engine': 'dictation',
+          'speech_en_engine': 'speech',
+          'translation': 'installed',
+          'voice_vi': true,
+          'voice_en': true,
+        });
+    final s = await ChannelOfflineEngine().status();
+    expect(s.speechViEngine, 'dictation');
+    expect(s.speechEnEngine, 'speech');
+    expect(s.ready, isTrue);
   });
 
   test('missing pack becomes OfflineMissing', () async {
