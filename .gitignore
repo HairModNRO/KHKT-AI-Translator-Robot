@@ -45,3 +45,5 @@ server/offline/.pytest_cache/
 *.db
 .tmp/
 server/src/TranslatorProxy/Properties/launchSettings.json
+firmware_v2/robot_v2/secrets.h*
+firmware_v2/.build/
